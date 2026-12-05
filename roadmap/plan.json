@@ -67,7 +67,7 @@
       "acceptance": ["Obtain separate consumer-change authorization", "Record framework pin, scope, profile, extensions and check route", "Carry one accepted contract change through implementation and newest evidence", "Preserve Nordverk-owned backlog, rights and native sources"]
     },
     {
-      "id": "EF-009", "title": "Adopt shared guidance in SkyView without duplicating tool policy", "capability": "C04", "milestone": "v0.3.0", "dependsOn": ["EF-001", "EF-007", "EF-012", "EF-013"], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/11",
+      "id": "EF-009", "title": "Decide whether SkyView maintainers adopt framework guidance", "capability": "C04", "milestone": "v0.3.0", "dependsOn": ["EF-001"], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/11",
       "acceptance": ["Obtain separate consumer-change and public-distribution authorization as needed", "Retain native language/tool qualification in SkyView", "Resolve active-branch policy versus merged baseline before pinning adoption", "Link roadmap #102 and tool backlog; framework roadmap does not replace them"]
     },
     {

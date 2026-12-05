@@ -14,7 +14,7 @@ This is a dependency/release plan, not live issue Status or proof of completion.
 | v0.2.0 | Architecture and model contracts | EF-007: Qualify the SkyView native model and view interface | EF-001 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/7) |
 | v0.2.0 | Versioned adoption | EF-008: Pilot Nordverk adoption on one authorized slice | EF-001, EF-007, EF-012 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/9) |
 | v0.2.0 | Versioned adoption | EF-012: Prove reviewed baseline update and rollback | EF-005 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/8) |
-| v0.3.0 | Versioned adoption | EF-009: Adopt shared guidance in SkyView without duplicating tool policy | EF-001, EF-007, EF-012, EF-013 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/11) |
+| v0.3.0 | Versioned adoption | EF-009: Decide whether SkyView maintainers adopt framework guidance | EF-001 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/11) |
 | v0.3.0 | Versioned adoption | EF-010: Pilot Homelab infrastructure tailoring | EF-008, EF-013 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/12) |
 | v0.3.0 | Versioned adoption | EF-011: Pilot Eron software and contract governance | EF-008 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/13) |
 | v0.3.0 | Security, rights and supply chain | EF-013: Approve a sanitized public-consumer distribution | EF-006, EF-005 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/10) |
