@@ -1,0 +1,28 @@
+name: Engineering change
+description: One bounded capability, improvement, qualification or adoption outcome
+title: "[Change] "
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome and scope
+      description: Who needs what, why now, and what is included?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance and verification
+      description: Observable criteria, affected subjects/contracts and evidence needed.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact and dependencies
+      description: Capability/parent, prerequisites, consumers, rights/security and rollback.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Current evidence and gaps
+      description: Links, inputs, latest results and exact unfinished obligations.

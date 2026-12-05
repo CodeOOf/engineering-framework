@@ -1,0 +1,78 @@
+# Common engineering core
+
+Use this core for every adopted project. Add profiles only where their engineering questions apply.
+Scale the work to uncertainty, impact and risk; one engineer can hold several named responsibilities.
+
+## Contents
+
+- [Engineering loop](#engineering-loop)
+- [Ownership](#ownership)
+- [Architecture and transformations](#architecture-and-transformations)
+- [Tailoring](#tailoring)
+
+## Engineering loop
+
+| Activity | Why and when | Minimum useful result |
+| --- | --- | --- |
+| Frame | At intake or when scope changes, understand the problem before choosing a product | Subject, boundary, stakeholders, goal/scenario and observable outcome |
+| Explore | Where uncertainty or alternatives matter, test assumptions cheaply | Focused model, analysis or prototype; assumptions and rationale |
+| Specify | When an obligation must constrain alternatives | Few clear, testable guardrails; responsible subject and acceptance criterion |
+| Design | Before changing a boundary or behavior, establish responsibilities and interactions | Relevant logical/solution contracts and affected consumers |
+| Realize | Implement one useful slice against accepted intent | Connected code/IaC/configuration, generated artifacts and operating path |
+| Verify and validate | On each change, check contract correctness and usefulness in context | Current evidence against every applicable criterion; explicit gaps |
+| Baseline and learn | At integration/release, preserve a reproducible state | Reviewed change, pinned inputs, evidence, decision and next useful increment |
+
+These activities iterate and recurse; they are not sequential approval boards. Work from scenarios
+directly when no additional requirement is needed. A requirement exists for an essential obligation,
+not to restate every function, ticket, implementation step or chosen product.
+
+SYSMOD v5 supplies the methodological backbone: context and stakeholders; problem, needs and objectives;
+specification; functional/logical/product architecture as useful; and verification/validation. CodeOOf
+uses short connected increments rather than requiring every artifact before implementation. This is
+tailoring, not a claim of SYSMOD library or standards conformance. See [standards](standards.md).
+
+## Ownership
+
+| Information | Authoritative owner |
+| --- | --- |
+| Shared method, rules and reusable templates | A released framework revision |
+| Project scope, variation and exceptions | Project adoption record and local governance |
+| Accepted modeled intent | Native SysML v2 sources for the adopted modeled scope |
+| Existing unmodeled contract | Its current owning specification/schema until a reviewed migration |
+| Selected implementation and operational inputs | Owning code, IaC and versioned configuration; secrets external |
+| Work outcome, acceptance and discussion | GitHub issue; PR links the implementation/evidence |
+| Significant choice and rationale | Decision record or native model documentation with status/review trigger |
+| Observed result | Evidence bound to tested inputs, scope and attempt |
+| Roadmap dependencies and release intent | Versioned roadmap linked to issues and milestones |
+
+Keep README short, detailed guides in `docs/`, and legal/governance files at the root. Give each fact
+one home. Do not duplicate model semantics in hand-authored JSON, tables or drawings. Layout, external
+bindings and observations have separate supporting roles. Preserve established consumer organization
+until a bounded migration is authorized.
+
+## Architecture and transformations
+
+Start with the overall system and descend by subsystem ownership. Separate logical responsibilities
+and interfaces from the selected solution and its deployment/assembly. Use concept-first names and
+stable identities; products appear where an actual realization choice matters.
+
+For a modeled scope, author native `.sysml` under `architecture/models/` and derive portable SVGs and
+Markdown matrices under `architecture/generated/`, mirroring ownership. Put only native sources in
+model folders; keep tooling and evidence outside the browsing tree. The architecture root supplies
+the entry point. Choose each view for one engineering question and connect views through shared IDs.
+
+Before a model-to-code/IaC or graphical-to-Git transformation, declare source and output ownership,
+supported constructs, pinned tools, conflict detection and protected project inputs. Reconcile proposals
+against their originating baseline. Preview and review changes; reject ambiguous mappings and drift.
+Regenerate only owned output paths. Prove a meaningful contract change through consumers and checks.
+
+Native parser acceptance, semantic correctness, source preservation, view fidelity, generated-output
+reproducibility and implemented behavior are separate claims. SkyView is the primary modeling environment;
+Git remains the accepted project baseline. A live server, diagram or trace is not proof of synchronization.
+
+## Tailoring
+
+Record selected profiles, baseline version/full commit, scope, owners, check entry points and exceptions
+in one project adoption record. An exception states rationale, affected obligations, compensating check,
+owner and review trigger. Keep unadopted scope visible without demanding a repository-wide migration.
+Changes in safety, external obligations, shared contracts or operating context trigger renewed review.

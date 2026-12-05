@@ -1,0 +1,19 @@
+name: Foundation
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  foundation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify foundation
+        run: python3 tools/check.py
+      - name: Verify candidate bundle behavior
+        run: python3 -m unittest discover -s tests -p 'test_*.py'

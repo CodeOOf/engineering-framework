@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "files": [
+    ".github/ISSUE_TEMPLATE/change.yml",
+    ".github/ISSUE_TEMPLATE/config.yml",
+    ".github/pull_request_template.md",
+    "RIGHTS.md",
+    "distribution/README.md",
+    "docs/core.md",
+    "docs/standards.md",
+    "docs/verification.md",
+    "profiles/infrastructure.md",
+    "profiles/software.md",
+    "profiles/systems.md",
+    "templates/AGENTS.md",
+    "templates/README.md",
+    "templates/adoption.md",
+    "templates/decision.md",
+    "templates/verification.md"
+  ]
+}
