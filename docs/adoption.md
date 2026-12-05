@@ -2,10 +2,30 @@
 
 ## Contents
 
+- [Method, agent guidance and tool independence](#method-agent-guidance-and-tool-independence)
 - [Selected approach](#selected-approach)
 - [Alternatives](#alternatives)
 - [Adopt and update](#adopt-and-update)
 - [Public consumers](#public-consumers)
+
+## Method, agent guidance and tool independence
+
+CodeOOf's framework owns the shared company engineering method and reusable templates.
+[Rexus/codex-guidance](https://github.com/Rexus/codex-guidance) owns the maintainer's personal Codex
+preferences and skills across projects. Each project owns its local engineering decisions and agent
+instructions. Personal guidance may reference an accepted framework baseline for relevant authorized
+work; it does not install or impose the company method in every repository.
+
+SkyView is an independent general-purpose engineering tool for engineers and companies using their own
+methods, governance and agents. Neither this framework nor personal Codex guidance is required to build,
+run, use or contribute to SkyView. Its generic modeling, view and validation capabilities may support
+CodeOOf's method as one workflow. Company-specific process choices stay in the adopting project.
+
+Qualifying SkyView for CodeOOf's needs is separate from changing SkyView's maintainer instructions.
+Any proposed framework adoption in the SkyView repository concerns an optional maintainer workflow,
+with its own authorization and rights review. Independently authored SkyView instructions remain a
+project-owned choice; they do not require a framework distribution grant. Product independence does
+not depend on completing the optional public framework distribution or snapshot-updater work.
 
 ## Selected approach
 
