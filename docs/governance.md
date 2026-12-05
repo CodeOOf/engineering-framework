@@ -54,6 +54,9 @@ the configured signing workflow. Require owner acceptance, without a second-huma
 These are desired controls, not claims that GitHub has enabled them. Plan/permission limits must be
 recorded with the actual fallback. Restrict release creation and prevent moved/deleted version tags.
 
+`VERSION` owns the intended release version; `CHANGELOG.md` has a matching version heading. The
+foundation gate rejects disagreement and release-tag/version mismatch. It never writes commits or tags.
+
 Framework releases use `vMAJOR.MINOR.PATCH`; pre-1.0 minor changes may break adoption contracts and require
 explicit migration notes. Patch changes preserve the declared consumption contract. A tag names an
 immutable reviewed commit, not a floating branch. Keep full commit and bundle hashes in the consumer lock.

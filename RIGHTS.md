@@ -8,7 +8,11 @@ This private repository may contain practice summaries derived from authorized r
 Research records and consumer references are excluded from distribution bundles. Do not copy consumer
 implementation, operational data or confidential rationale into shared templates.
 
-CodeOOf project use and any use at an employer must be authorized by the relevant rights holder.
+For v0.1.0, the owner authorized private use and internal distribution of original allowlisted
+framework material within CodeOOf-owned projects on 2026-12-05. The selected files remain those in
+`distribution/files.json`. Public redistribution and unrelated employer/client use need separate
+rights-holder authorization. Existing third-party rights and notices remain applicable.
+
 Before distribution outside the private authorized context, the owner must select the exact files,
 check their provenance and third-party obligations, and record a suitable scoped grant. A public
 consumer must not publish closed-source framework material or depend on access to this private repo.

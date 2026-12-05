@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import os
 import re
 import subprocess
 import sys
@@ -111,7 +112,7 @@ def unique_json(pairs):
     return value
 
 
-def check(root: Path) -> int:
+def check(root: Path, tag: str | None = None) -> int:
     errors = []
 
     def fail(message):
@@ -175,8 +176,14 @@ def check(root: Path) -> int:
         version = (root / "VERSION").read_text(encoding="utf-8").strip()
         if not SEMVER.fullmatch(version):
             fail("VERSION: expected a semantic version without a v prefix")
+        else:
+            changelog = (root / "CHANGELOG.md").read_text(encoding="utf-8")
+            if not re.search(rf"^## {re.escape(version)}[ \t]*$", prose(changelog), re.M):
+                fail(f"CHANGELOG.md: expected a '## {version}' entry for VERSION")
+            if tag is not None and tag != f"v{version}":
+                fail(f"Release tag {tag!r} does not match VERSION (expected v{version})")
     except OSError:
-        fail("VERSION: missing version file")
+        fail("VERSION/CHANGELOG.md: version metadata file is missing")
 
     plan = json_files.get("roadmap/plan.json")
     work_count = 0
@@ -301,5 +308,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1],
                         help="foundation root (defaults to this script's repository)")
+    github_ref = os.environ.get("GITHUB_REF", "")
+    parser.add_argument("--tag", default=github_ref.removeprefix("refs/tags/")
+                        if github_ref.startswith("refs/tags/") else None,
+                        help="release tag to compare with VERSION; defaults to a GitHub tag ref")
     arguments = parser.parse_args()
-    sys.exit(check(arguments.root.resolve()))
+    sys.exit(check(arguments.root.resolve(), arguments.tag))
