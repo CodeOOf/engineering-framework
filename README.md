@@ -26,7 +26,7 @@ python3 tools/check.py
 
 - [Research and consolidation](docs/research/README.md): inspected project practices and unresolved differences.
 - [Adoption roadmap](docs/roadmap.md): capabilities, increments and project exit criteria.
-- [v0.1.0 acceptance](docs/releases/v0.1.0.md): first release scope and evidence still needed.
+- [v0.1.0 acceptance](docs/releases/v0.1.0.md): first release scope, gates and publication evidence.
 - [Changelog](CHANGELOG.md): unreleased and published changes.
 - [Establishment record](docs/establishment.md): actual local/hosted state and access blockers.
 - [Agent instructions](AGENTS.md), [contributing](CONTRIBUTING.md),

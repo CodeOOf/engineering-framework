@@ -1,168 +1,157 @@
 # Establishment record
 
-Snapshot: 2026-12-05. Observed evidence is separate from the [release criteria](releases/v0.1.0.md).
-The signed foundation is published and its hosted checks pass. The owner has accepted the v0.1.0
-method, private CodeOOf distribution and manual controls. Release metadata is prepared; publication
-still awaits the signed release commit and the [release gates](releases/v0.1.0.md#release-gates).
+Snapshot: 2026-12-05. The private [v0.1.0 release](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.1.0)
+is published. Its signed source/tag, tag-triggered CI and all four downloaded asset hashes are verified.
+The six foundation issues and release milestone are closed. Consumer adoption and tool qualification
+remain later work; no standards compliance or public redistribution is implied.
 
 ## Contents
 
 - [Published baseline](#published-baseline)
-- [Signed commit verification](#signed-commit-verification)
 - [Hosted CI verification](#hosted-ci-verification)
-- [Distribution rehearsal](#distribution-rehearsal)
+- [Published distribution](#published-distribution)
 - [Backlog and governance](#backlog-and-governance)
-- [Owner acceptance and preparation](#owner-acceptance-and-preparation)
-- [Release readiness](#release-readiness)
-- [Current local change](#current-local-change)
+- [Release acceptance](#release-acceptance)
+- [Retained evidence and history](#retained-evidence-and-history)
+- [Next adoption work](#next-adoption-work)
 
 ## Published baseline
 
-- Working checkout moved to `C:/Users/vhaka/source/engineering-framework`; branch `main` tracks `origin/main`.
-- Origin remains `https://github.com/CodeOOf/engineering-framework.git`.
-- GitHub repository metadata confirms `private: true` and default branch `main`.
-- Local HEAD, tracking ref and a live `git ls-remote` read agree on
-  `842b88a6b1c148aa80999d187753bdeee39e9713`.
-- The user committed and pushed the initial 41-file foundation. The agent did not commit or push.
-- The published foundation contains `VERSION` = `0.1.0-dev`. The prepared working tree now contains
-  `0.1.0` and its changelog entry. No tag or release was created by this preparation.
-
-## Signed commit verification
-
-[Foundation commit](https://github.com/CodeOOf/engineering-framework/commit/842b88a6b1c148aa80999d187753bdeee39e9713):
-`feat: establish CodeOOf engineering framework foundation`.
-
-- `git verify-commit --raw 842b88a6b1c148aa80999d187753bdeee39e9713` succeeded with `GOODSIG` and `VALIDSIG`.
-- Signing fingerprint: `06F3E2572518F16E23481927AFC7CBB63E06B5AA`, matching the existing signing key.
-- Git's signature status is `G`; the local key trust result is ultimate. Trust is local configuration,
-  separate from the cryptographic signature result.
-- GitHub's commit API independently reports `verified: true`, reason `valid`, verified at
-  `2026-12-05T12:44:24Z` (13:44:24 Europe/Stockholm).
-
-The GitHub connector still returns 404 for this private repository, and the built-in browser session
-was signed out. Read-only API verification therefore used the existing Git authentication without
-saving or exposing credentials, broadening app access or operating a personal browser.
+- Checkout: `C:/Users/vhaka/source/engineering-framework`; `main` tracks `origin/main` at
+  `https://github.com/CodeOOf/engineering-framework.git`.
+- GitHub metadata confirms private visibility and default branch `main`.
+- Released source: [0418b8405516755d13ee821f2a63c705f3bf665d](https://github.com/CodeOOf/engineering-framework/commit/0418b8405516755d13ee821f2a63c705f3bf665d),
+  `chore(release): prepare v0.1.0`; `VERSION` is `0.1.0` with a matching changelog entry.
+- Local HEAD, tracking ref and live remote `main` agreed on that full SHA at release verification.
+- Both local commit verification and GitHub's commit API report a valid signature. GitHub recorded
+  verification at `2026-12-05T13:38:02Z`.
+- Annotated signed tag `v0.1.0`: object `acbc7f4f735c5ddda14f83896e31e8b041acf031`, peeled commit
+  `0418b8405516755d13ee821f2a63c705f3bf665d`. Local `git verify-tag --raw` returned `GOODSIG`/`VALIDSIG`;
+  GitHub independently reports `verified: true`, reason `valid`, at `2026-12-05T14:18:27Z`.
+- Commit/tag signer fingerprint: `06F3E2572518F16E23481927AFC7CBB63E06B5AA`, matching the existing key.
+  Local key trust is separate from the cryptographic result.
+- The user signed and pushed the source commit and tag. The agent published the release after the
+  explicitly authorized verification. This closeout changes documentation after the release; it does
+  not alter the signed source, tag or published artifacts.
 
 ## Hosted CI verification
 
-[Foundation run #1](https://github.com/CodeOOf/engineering-framework/actions/runs/47521256358),
-run ID `47521256358`, attempt 1, is the sole run returned for this exact foundation SHA.
-The push-triggered run is completed with conclusion `success`.
+Both runs identify the exact released source above, attempt 1, push event and successful completion:
 
-[Job `foundation`](https://github.com/CodeOOf/engineering-framework/actions/runs/47521256358/job/145677916221),
-ID `145677916221`, ran on `ubuntu-24.04`, from `12:44:31Z` to `12:44:36Z` on 2026-12-05.
-Every returned step completed successfully, including checkout, both verification steps and cleanup.
+| Run | Ref | Evidence |
+| --- | --- | --- |
+| [47526062597](https://github.com/CodeOOf/engineering-framework/actions/runs/47526062597) | `main` | Foundation check and all 13 bundle/version tests passed |
+| [47529621298](https://github.com/CodeOOf/engineering-framework/actions/runs/47529621298) | `v0.1.0` | Independent tag-triggered foundation check and all 13 tests passed |
 
-| Hosted step | Actual log evidence |
-| --- | --- |
-| Verify foundation | `python3 tools/check.py`: 29 Markdown files, 80 local links, 2 JSON files, 13 work items, 16 export files; passed |
-| Verify candidate bundle behavior | `python3 -m unittest discover -s tests -p 'test_*.py'`: ran 9 tests, `OK` |
+Tag job `foundation` (`145703668831`) completed every returned step successfully. Its actual logs report
+29 Markdown files, 103 local links, 2 JSON files, 13 work items and 16 export files; `Ran 13 tests`, `OK`.
+The exact-source local Linux check also passed. Logs and receipts are retained below; hosted log access
+follows GitHub retention. No separate durable test-report artifact is uploaded by this workflow.
 
-These are hosted results for the signed foundation commit, not a local rehearsal or evidence for a
-later uncommitted edit. Logs were read through the job log endpoint; their continued availability
-follows GitHub retention. The workflow does not upload a separate durable test-report artifact.
+Retained negative controls reject broken links, unknown dependencies, dependency cycles and stale
+roadmaps. Bundle/version tests cover unsafe paths, symlinks, invalid pins, duplicate/missing inputs,
+changed payloads, overwrite refusal and version/changelog/tag mismatch. These are foundation checks;
+consumer tests, native SysML semantics and the local SkyView server were not exercised for this release.
 
-Earlier local evidence remains applicable to the unchanged tooling: four negative fixture controls
-rejected a broken link, unknown dependency, dependency cycle and stale roadmap; bundle safety tests
-covered changed inputs, unsafe paths/private research, invalid pins, symlinks, duplicate entries,
-missing inputs and overwrites. Consumer tests and the local SkyView server were not exercised.
+## Published distribution
 
-## Distribution rehearsal
+GitHub release ID `470383216` was published at `2026-12-05T14:23:42Z` (15:23:42 Europe/Stockholm).
+Read-back confirms `draft: false`, `prerelease: false`, tag `v0.1.0` and private repository visibility.
+All four prepared assets were uploaded, downloaded again and checked against both local SHA-256 values
+and GitHub digests. The [release](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.1.0)
+provides these exact assets:
 
-Two local private development bundles were built in AlmaLinux from `git archive` of the exact signed
-foundation commit, before editing this record. No working-tree edits entered that source snapshot.
-Both identify the real full commit and `v0.1.0-dev`; they are not final release or owner-approved artifacts.
+| Asset | Bytes | SHA-256 |
+| --- | --- | --- |
+| `codeoof-engineering-framework-v0.1.0.tar` | 51200 | `549bdd0dd4b37b42dea6f54af86ca35f495fdb691c5d275a9ccabb43e8a3b3af` |
+| `manifest.json` | 2751 | `2b37ea5af8b9d7d322a2b442d82cc545c3a940b12185a3f67d350591563c4522` |
+| `release-evidence.json` | 1871 | `86e2f81a4dd7287d89d28ead7b154c7274e8abe98ea51c452e1ea50b7f6c0033` |
+| `SHA256SUMS` | 275 | `d6c6d159c6d7c5bb9c65d5eaacf9980b93f232893ded49ff24982f387f127ee1` |
 
-- Exports are byte-identical; all 16 allowlisted payloads match the committed source snapshot, recorded
-  lengths and SHA-256 values. Archive membership is exactly the manifest plus the selected files.
-- Manifest confirms private visibility and `public_redistribution_grant: false`.
-- Candidate archive SHA-256:
-  `c74869659e97a1c2d4512b31d00e342495648cab96858c9f93da40953470c68f`.
-- Manifest SHA-256:
-  `fe4f3d8e9171393fa18347ccd4b2cc0a28bf2d930bca7fd703bc5d0969839141`.
-- Source archive SHA-256:
-  `a91958ae7b94e3db27775caa1d150cd8e58dac736be9659bf2411f45f2659f0d`.
+Two exports from `git archive` of the signed source are byte-identical. The archive has exactly
+17 normalized regular members: manifest plus the 16 allowlisted payloads. Every payload matches its
+source blob, length and hash; all 23 selected-file local links resolve. Manifest source/version match
+the signed release, with private visibility and `public_redistribution_grant: false`.
 
-Local evidence is retained under the ignored directory `artifacts/release-readiness/842b88a/`:
-`source.tar`, `guidance-1.tar`, `guidance-2.tar`, `manifest.json` and `verification.json`.
-These local artifacts are not uploaded or part of the repository's published files. The hashes above
-preserve the observed result in this record; the final accepted release commit must be exported again.
-The earlier bundle navigation review found all 23 local links resolve within the 16-file selection.
+The published `release-evidence.json` is intentionally the original pre-tag snapshot. Later actual-tag,
+CI and publication receipts supplement it; none of the four published assets was rewritten after tagging.
+GitHub reports `immutable: false`. Preservation is the accepted manual control, not server enforcement.
 
 ## Backlog and governance
 
-The API rechecked 13 open issues, all six capability labels and three open milestones, with no issues
-closed. [Milestone v0.1.0](https://github.com/CodeOOf/engineering-framework/milestone/1) has 6 open issues;
-[v0.2.0](https://github.com/CodeOOf/engineering-framework/milestone/2) has 3;
-[v0.3.0](https://github.com/CodeOOf/engineering-framework/milestone/3) has 4.
-The [versioned plan](../roadmap/plan.json) holds actual issue/milestone links and release dependencies;
-hosted issues own subsequent acceptance and discussion.
+Closeout read-back at `2026-12-05T16:11:21Z` confirms:
 
-Bootstrap read-back verified native Backlog on every issue and open choices Backlog, Todo, In progress
-and In review. Framework Ready maps to Todo. No Project fallback or lifecycle labels were needed;
-closed-status transitions were not exercised. This check reconfirmed issue state/counts, not every
-native Status value. No issues, statuses or consuming repositories were changed during this verification.
+| Milestone | Actual issue state | Milestone state |
+| --- | --- | --- |
+| [v0.1.0](https://github.com/CodeOOf/engineering-framework/milestone/1) | [#1](https://github.com/CodeOOf/engineering-framework/issues/1)–[#6](https://github.com/CodeOOf/engineering-framework/issues/6) closed as completed; native Status `Done` | Closed |
+| [v0.2.0](https://github.com/CodeOOf/engineering-framework/milestone/2) | #7–#9 remain open, native `Backlog` | Open |
+| [v0.3.0](https://github.com/CodeOOf/engineering-framework/milestone/3) | #10–#13 remain open, native `Backlog` | Open |
 
-The earlier [rulesets UI inspection](https://github.com/CodeOOf/engineering-framework/settings/rules)
-showed no rules and stated that enforcement on this private repository requires GitHub Team. The
-current rulesets API read returns 403, so active enforcement is not claimed. Manual signed review and
-handoff remains the documented operating procedure; the owner explicitly accepted that fallback
-for v0.1.0 on 2026-12-05. The limitation is tracked in [governance issue #2](https://github.com/CodeOOf/engineering-framework/issues/2).
-Existing product qualification work remains linked from [issue #7](https://github.com/CodeOOf/engineering-framework/issues/7).
+Every completed issue now has checked criteria and source-pinned release evidence. Remaining issues
+reference the published baseline without claiming their own criteria passed. SkyView adoption
+[#11](https://github.com/CodeOOf/engineering-framework/issues/11) carries the concrete next-step outline.
+All six capability labels and 13 unique issue URLs remain present. Native Ready maps to Todo; no Project
+fallback or lifecycle labels are needed. The [versioned plan](../roadmap/plan.json) retains release intent
+and dependencies; its original bootstrap acceptance bodies remain frozen rather than becoming a second
+status database.
 
-## Owner acceptance and preparation
+The milestone API rollup still returned 6 open / 0 closed for v0.1.0 at closeout, despite individual
+read-back showing all six member issues closed/completed/Done. The receipt preserves this discrepancy;
+individual issue state and the independently read-back closed milestone establish the closeout.
 
-The owner explicitly accepted the engineering method, private CodeOOf distribution and manual controls
-for v0.1.0 on 2026-12-05. The authoritative [acceptance record](releases/v0.1.0.md#owner-acceptance)
-scopes this to the reviewed method/profiles and unchanged 16-file selection. `RIGHTS.md` now carries
-that private-use permission into the package, changing its payload bytes while preserving the 16-path
-selection. The old foundation bundle hashes cannot attest these new bytes. Public and unrelated
-employer/client use remain separate. Acceptance is not requested again for this scope; material changes or the next minor release trigger review.
+The GitHub connector can now read this repository and updated the issues. It does not expose milestone
+management; the milestone was closed through the API using the existing Git sign-in, without saving or
+exposing credentials. No consumer files, issues or permissions were changed.
 
-Prepared changes set `VERSION` to `0.1.0`, write its changelog entry, separate pre-tag and publication
-checks, and add read-only version/changelog/tag consistency to the same local/CI entry point. The
-[SkyView assessment](releases/v0.1.0.md#skyview-automation-fit) records the source-pinned precedent and
-why unattended signing credentials and the bot writer remain a future option under current manual controls.
+The earlier [rulesets inspection](https://github.com/CodeOOf/engineering-framework/settings/rules)
+reported that enforcement on this private repository requires GitHub Team; the rulesets API returned
+403. No active enforcement is claimed. The owner accepted manual signed review/check/tag controls for
+v0.1.0. Review before the next minor release, more contributors or automated signing, or material changes
+to method, selected files, rights, recipients or control needs. Closing governance issue #2 accepts that
+bounded fallback; it does not claim that server protection or an unattended signer was installed.
 
-Prepared-tree verification in AlmaLinux on 2026-12-05 passed `python3 tools/check.py` and all 13
-bundle/version tests. New controls rejected a different explicit tag, a mismatched GitHub tag ref and a
-missing current-version changelog entry. The matching version/changelog/tag case also passed.
-The final documentation check after recording these results passed as well.
+## Release acceptance
 
-Local logs, the 24 material input hashes and a scope-labeled result are retained under the ignored
-`artifacts/release-readiness/v0.1.0-preparation/` directory (`foundation.log`, `tests.log`, `inputs.json`,
-`verification.json`). The input digest covers version/changelog/check/export tooling and selected
-payloads; it excludes this evolving acceptance/evidence narrative. Its SHA-256 is
-`039c77c6a15a7d8832cc18f0aa0314fd5c97a856c7529056ac325c773b7cf798`.
-The result explicitly has `source_commit: null`; it is local prepared-tree evidence, not hosted CI.
+The owner accepted the method, private CodeOOf distribution and manual controls on 2026-12-05.
+The [acceptance record](releases/v0.1.0.md#owner-acceptance) and [RIGHTS.md](../RIGHTS.md) retain the exact
+scope: original allowlisted material in private CodeOOf-owned projects. Public redistribution and
+unrelated employer/client use remain separate decisions.
 
-The existing foundation run and development bundle hashes above remain historical; they are not passing
-release evidence for these changed inputs. No future source SHA or final package hash is invented.
-
-## Release readiness
-
-| Criterion | Current evidence and remaining action |
+| Criterion | Completed v0.1.0 evidence |
 | --- | --- |
-| A01 | Dated immutable research and conflict register retained; consuming repositories stayed read-only |
-| A02 | Owner accepted the method, profiles and scope on 2026-12-05 |
-| A03 | Primary standards/source register and tailoring limits retained; no compliance claim |
-| A04 | Foundation hosted CI passed historically; prepared-tree local result below, then exact signed release-commit hosted checks pending |
-| A05 | Safety/reproducibility proof retained; current selected content and rights are accepted; final exports/hash review must use the new signed release commit |
-| A06 | Pinned manual adoption/update/rollback contract accepted; installer and consumer pilots remain outside this release |
-| A07 | Private repository and signed foundation verified; exact new release commit and remote read-back follow the handoff |
-| A08 | 13 issues, six capability labels, three milestones and native lifecycle read-back retained; no issues are automatically closed |
-| A09 | Owner accepted manual controls for v0.1.0 under the recorded plan limit; review triggers are explicit |
-| A10 | Private rights, selection and manual release configuration accepted; actual new signed tag, manifest/checksums and private publication receipt pending |
+| A01 | Four dated read-only source reviews with exact refs, conflict register and inspection limits |
+| A02 | Owner acceptance of core, three profiles, first-use paths and bounded tailoring |
+| A03 | Primary standards/source register and topic-level limits; no compliance claim |
+| A04 | Exact-source local Linux and hosted source/tag CI passes; negative controls retained |
+| A05 | Two identical exports, safe 16-file selection, full source pin and verified published hashes |
+| A06 | Reviewed lock/manifest and manual adoption/update/rollback contract; no updater claimed |
+| A07 | Private repository, signed source/tag and remote read-back verified |
+| A08 | 13 issues, six capability labels, three milestones and native lifecycle read-back; six completed issues closed |
+| A09 | Plan limit recorded and manual controls explicitly accepted with review triggers |
+| A10 | Private rights/selection accepted; actual signed tag, manifest/checksums and private publication receipt verified |
 
-Remaining sequence is authoritative in [release gates](releases/v0.1.0.md#release-gates): sign/push the
-prepared source, require successful CI and deterministic exports at that exact commit, verify the actual
-signed tag before publication, and verify private publication afterward. The circular pre-tag wording is
-fixed. Later project/tool pilots, automatic updates and public distribution do not block private v0.1.0.
+The [three release gates](releases/v0.1.0.md#release-gates) are complete for this release. Later tool
+qualification, consumer pilots, automated updates and public distribution do not reopen private v0.1.0.
 
-## Current local change
+## Retained evidence and history
 
-The handoff includes the accumulated establishment-record update from the previous verification and this
-release preparation. It changes no consuming repository, signing setup or GitHub integration permissions.
-The new commit SHA will exist only after the user signs the staged changes. No agent commit, push, tag
-or release publication was performed. Final CI/tag/artifact receipts must be retained outside their own
-source commit, with the exact source SHA and checksums, rather than trying to embed a commit's hash in itself.
+Final local evidence is in ignored `artifacts/releases/v0.1.0/0418b840/`:
+`source-and-ci.json`, `local-check.log`, `bundle-verification.json`, `tag-and-ci-receipt.json`,
+`publication-receipt.json`, `backlog-closeout.json`, source/reproducibility archives and downloaded copies.
+The publication receipt status is `published_private_verified`; it binds source, signer, tag, hosted run
+and local/server/downloaded asset hashes. Final receipts live outside their own source commit to avoid
+self-referential hashes. This record supplies durable identities and hashes without changing the release.
+
+Historical foundation `842b88a6b1c148aa80999d187753bdeee39e9713` and its successful
+[run 47521256358](https://github.com/CodeOOf/engineering-framework/actions/runs/47521256358) remain separate
+from the release evidence. Earlier `v0.1.0-dev` rehearsals are retained under
+`artifacts/release-readiness/842b88a/`; preparation logs/input hashes are under
+`artifacts/release-readiness/v0.1.0-preparation/`. They are not relabeled final artifacts.
+The released source retains the original preparation-era establishment snapshot for historical context.
+
+## Next adoption work
+
+Follow the [SkyView adoption sequence](roadmap.md#skyview-adoption-next-steps). Its public rights decision,
+tool qualification, synthetic upgrade/rollback proof and consumer PR remain open. No consuming repository
+was modified by establishment or release closeout. This documentation closeout follows the normal signed
+human workflow; it does not create another release.
