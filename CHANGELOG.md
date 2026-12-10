@@ -2,7 +2,9 @@
 
 ## Unreleased
 
-No additional changes are recorded after the prepared v0.1.0 baseline.
+### Added
+
+- Prepared a public source preview with a quick-start guide and an optional project-scoped Codex skill.
 
 ## 0.1.0
 

@@ -19,3 +19,5 @@ editing. Use the applicable profiles; do not generate every template for every t
 - Preserve existing Git signing and human handoff rules. Do not create unsigned connector commits to bypass them.
 - Keep research out of the distribution allowlist. Do not claim a repo, issue, rule, workflow run or release
   exists remotely until its actual hosted state has been checked.
+- For changes to the public edition, follow [public preview review](distribution/publication.md) and
+  verify the exported first-use path. Review public and private selections independently.

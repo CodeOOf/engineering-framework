@@ -15,5 +15,9 @@ jobs:
           persist-credentials: false
       - name: Verify foundation
         run: python3 tools/check.py
-      - name: Verify candidate bundle behavior
+      - name: Verify export tools
         run: python3 -m unittest discover -s tests -p 'test_*.py'
+      - name: Review public preview links
+        run: |
+          python3 -B tools/public_preview.py artifacts/public-preview
+          python3 -B tools/check.py --root artifacts/public-preview --docs-only

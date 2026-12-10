@@ -66,8 +66,8 @@ Run the bundler's acceptance checks with `python3 -B -m unittest discover -s tes
 | Private reusable workflows/actions | Useful later for private consumers with explicit access; public consumers cannot rely on private checkout access |
 | Package/registry/automatic updater | Defer until repeated manual updates show a maintenance need |
 
-This extends Homelab's provenance, managed-file and conflict principles without importing its generator.
-No updater, hosted reusable workflow or semantic evidence engine is claimed in this foundation.
+A reviewed snapshot keeps provenance, managed files and conflict handling visible in the project diff.
+The adoption and update procedure is manual.
 
 ## Adopt and update
 
@@ -88,11 +88,11 @@ protected-input preservation, interrupted update recovery and rollback on synthe
 
 ## Public consumers
 
-Keep the authoritative repository private. Public adoption needs an explicitly approved sanitized bundle
+Keep this source repository private. Public adoption needs an explicitly approved sanitized bundle
 with an appropriate scoped license and notices, or independently written project-owned instructions.
 The candidate bundle currently carries [reserved rights](../RIGHTS.md); it is not approved for public
 redistribution. Research, private issue links, operational inputs and unpublished proprietary examples
 must never enter public bundles. Do not add a private token to a public CI workflow to fetch this repo.
 
-No consuming repository is changed by this assignment. Public distribution and actual project adoption
-are separate work with explicit acceptance and disclosure review.
+See the [public preview review](../distribution/publication.md) for the proposed public edition.
+Actual project adoption is a separate reviewed change in the consuming repository.

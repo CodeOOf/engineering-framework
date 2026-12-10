@@ -112,26 +112,28 @@ def unique_json(pairs):
     return value
 
 
-def check(root: Path, tag: str | None = None) -> int:
-    errors = []
+def foundation_files(root):
+    for directory, subdirectories, names in os.walk(root):
+        subdirectories[:] = [name for name in subdirectories if name not in IGNORED]
+        yield from (Path(directory) / name for name in names if name not in IGNORED)
 
-    def fail(message):
-        errors.append(message)
 
-    def relative(path):
-        return path.relative_to(root).as_posix()
-
-    files = sorted(p for p in root.rglob("*") if p.is_file() and not (set(p.relative_to(root).parts) & IGNORED))
+def check_documents(root, files, fail):
     docs = {p.resolve(): p.read_text(encoding="utf-8-sig") for p in files if p.suffix.lower() == ".md"}
+    entry = root / "README.md"
+    if entry not in docs:
+        fail("README.md: missing documentation entry point")
+
     known_anchors = {p: anchors(content) for p, content in docs.items()}
     graph, link_count = {p: set() for p in docs}, 0
     for path, content in docs.items():
+        relative = path.relative_to(root).as_posix()
         for value in destinations(content):
             value = re.sub(r"\\([()<>])", r"\1", html.unescape(value))
             try:
                 target = urlsplit(value)
             except ValueError:
-                fail(f"{relative(path)}: malformed link {value!r}")
+                fail(f"{relative}: malformed link {value!r}")
                 continue
             if target.scheme or target.netloc:
                 continue
@@ -140,10 +142,10 @@ def check(root: Path, tag: str | None = None) -> int:
             destination = (root / target_path.lstrip("/") if target_path.startswith("/")
                            else path.parent / target_path).resolve() if target_path else path
             if not destination.is_relative_to(root):
-                fail(f"{relative(path)}: link escapes repository: {value}")
+                fail(f"{relative}: link escapes repository: {value}")
                 continue
             if not destination.exists():
-                fail(f"{relative(path)}: missing link target: {value}")
+                fail(f"{relative}: missing link target: {value}")
                 continue
             if destination.is_dir():
                 destination = destination / "README.md"
@@ -151,8 +153,7 @@ def check(root: Path, tag: str | None = None) -> int:
                 graph[path].add(destination)
                 fragment = unquote(target.fragment)
                 if fragment and fragment not in known_anchors[destination]:
-                    fail(f"{relative(path)}: missing anchor: {value}")
-    entry = root / "README.md"
+                    fail(f"{relative}: missing anchor: {value}")
     reached, pending = set(), [entry]
     while pending:
         path = pending.pop()
@@ -161,17 +162,38 @@ def check(root: Path, tag: str | None = None) -> int:
             pending.extend(graph.get(path, set()) - reached)
     for path in docs:
         if path not in reached:
-            fail(f"{relative(path)}: document is unreachable from README.md")
+            fail(f"{path.relative_to(root).as_posix()}: document is unreachable from README.md")
+    return len(docs), link_count
+
+
+def report_errors(errors):
+    for message in errors:
+        print(f"ERROR: {message}", file=sys.stderr)
+    print(f"Foundation check failed: {len(errors)} problem(s).", file=sys.stderr)
+    return 1
+
+
+def check(root: Path, tag: str | None = None, *, docs_only: bool = False) -> int:
+    errors = []
+    fail = errors.append
+    files = sorted(p for p in foundation_files(root) if p.is_file())
+    doc_count, link_count = check_documents(root, files, fail)
+    if docs_only:
+        if errors:
+            return report_errors(errors)
+        print(f"Documentation checks passed: {doc_count} Markdown files, {link_count} local links.")
+        return 0
 
     json_files = {}
     for path in files:
         if path.suffix.lower() == ".json":
+            relative = path.relative_to(root).as_posix()
             try:
-                json_files[relative(path)] = json.loads(
+                json_files[relative] = json.loads(
                     path.read_text(encoding="utf-8-sig"), object_pairs_hook=unique_json,
                     parse_constant=lambda value: (_ for _ in ()).throw(ValueError(f"invalid number {value}")))
             except (ValueError, UnicodeError) as error:
-                fail(f"{relative(path)}: {error}")
+                fail(f"{relative}: {error}")
     try:
         version = (root / "VERSION").read_text(encoding="utf-8").strip()
         if not SEMVER.fullmatch(version):
@@ -295,11 +317,8 @@ def check(root: Path, tag: str | None = None) -> int:
             fail(f"roadmap/README.md: could not check generated table: {error}")
 
     if errors:
-        for message in errors:
-            print(f"ERROR: {message}", file=sys.stderr)
-        print(f"Foundation check failed: {len(errors)} problem(s).", file=sys.stderr)
-        return 1
-    print(f"Foundation checks passed: {len(docs)} Markdown files, {link_count} local links, "
+        return report_errors(errors)
+    print(f"Foundation checks passed: {doc_count} Markdown files, {link_count} local links, "
           f"{len(json_files)} JSON files, {work_count} work items, {managed_count} export files.")
     return 0
 
@@ -308,9 +327,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1],
                         help="foundation root (defaults to this script's repository)")
+    parser.add_argument("--docs-only", action="store_true",
+                        help="check the Markdown entry point, links and reachability only")
     github_ref = os.environ.get("GITHUB_REF", "")
     parser.add_argument("--tag", default=github_ref.removeprefix("refs/tags/")
                         if github_ref.startswith("refs/tags/") else None,
                         help="release tag to compare with VERSION; defaults to a GitHub tag ref")
     arguments = parser.parse_args()
-    sys.exit(check(arguments.root.resolve(), arguments.tag))
+    sys.exit(check(arguments.root.resolve(), arguments.tag, docs_only=arguments.docs_only))
