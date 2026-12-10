@@ -1,0 +1,8 @@
+# Framework maintenance
+
+Read the [common core](docs/core.md), [quick start](docs/quick-start.md) and affected profile or
+template before editing this framework. Preserve the supported first-use, review and update paths.
+Review changed examples and links from a project owner's perspective.
+
+When applying the method in a consuming project, follow that project's own adoption record and
+`AGENTS.md`. The [project skill](.agents/skills/codeoof-project/SKILL.md) helps with scoped changes.

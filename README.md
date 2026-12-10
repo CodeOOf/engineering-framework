@@ -1,16 +1,17 @@
 # CodeOOf Engineering Framework
 
-Shared engineering practices for small, architecture-led systems, software and infrastructure projects.
-The framework keeps accepted intent, implementation, change decisions and verification connected while
-allowing each project to choose its own architecture, tools and release cadence.
+The CodeOOf way of working for small systems, software and infrastructure projects. Start with one
+change, connect the design to implementation, and use current checks to decide whether it is ready.
+[SkyView](https://github.com/Rexus/SkyView) is the reference tool for SysML v2 architecture.
 
 ## Start here
 
-1. Read the [common core](docs/core.md) and choose the applicable
-   [systems](profiles/systems.md), [software](profiles/software.md) or
-   [infrastructure](profiles/infrastructure.md) additions. Profiles can be combined.
-2. Follow [adoption and distribution](docs/adoption.md) for a bounded, versioned project baseline.
-3. Use the [templates](templates/README.md) for the next real engineering change.
+- [Set up one project change](docs/quick-start.md) with a short manual path, a repository layout and
+  an optional Codex skill.
+- Read the [common core](docs/core.md) and choose the applicable [systems](profiles/systems.md),
+  [software](profiles/software.md) or [infrastructure](profiles/infrastructure.md) profiles.
+- Use [templates](templates/README.md) when a change needs a record.
+- For the authorized private edition, follow [private adoption and distribution](docs/adoption.md).
 
 From a checkout, run the foundation checks in Linux with Python 3.11 or later; no packages are needed:
 
@@ -24,6 +25,7 @@ python3 tools/check.py
 
 ## Maintainer paths
 
+- [Public preview review](distribution/publication.md) describes the candidate and approval path.
 - [Research and consolidation](docs/research/README.md): inspected project practices and unresolved differences.
 - [Adoption roadmap](docs/roadmap.md): capabilities, increments and project exit criteria.
 - [v0.1.0 acceptance](docs/releases/v0.1.0.md): first release scope, gates and publication evidence.
@@ -32,5 +34,5 @@ python3 tools/check.py
 - [Agent instructions](AGENTS.md), [contributing](CONTRIBUTING.md),
   [security](SECURITY.md) and [rights](RIGHTS.md).
 
-This repository is intended to remain private. Public distributions need an explicit, reviewed rights
-grant and sanitized file selection. No standards compliance or consumer adoption is implied by this foundation.
+This checkout holds private research and maintenance records. A public edition requires a selected
+source snapshot and the rights owner's approval.

@@ -1,0 +1,16 @@
+# CodeOOf Engineering Framework
+
+A lightweight way to connect design, implementation and verification in a small software, systems
+or infrastructure project. Use the method for one change at a time, or adapt its practices to your
+own workflow. [SkyView](https://github.com/Rexus/SkyView) is the reference tool for SysML v2 models.
+
+1. Follow the [quick start](docs/quick-start.md) for one project change.
+2. Read the [common core](docs/core.md) and choose a profile for the work.
+3. Use the [verification guide](docs/verification.md) to check the outcome before accepting it.
+
+Codex can use the project’s `AGENTS.md` and the optional
+[`$codeoof-project` skill](.agents/skills/codeoof-project/SKILL.md). The same method works by hand.
+Your project owns its checks, tool versions and acceptance decisions.
+
+Use the [templates](templates/README.md) when a change needs a record. See
+[framework maintenance](AGENTS.md) when editing the framework itself.
