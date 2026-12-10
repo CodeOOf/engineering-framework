@@ -6,6 +6,11 @@
 
 - Prepared a public source preview with a quick-start guide and an optional project-scoped Codex skill.
 
+### Clarified
+
+- Separate engineering concerns, native SysML meaning and tool presentations; prefer built-in SkyView
+  projections/scopes and reserve saved views and portable exports for a deliberate reader need.
+
 ## 0.1.0
 
 Preparation snapshot (2026-12-05): signed release commit, exact-revision hosted checks, tag and private
