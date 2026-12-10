@@ -27,14 +27,35 @@ Scale reviews and evidence to consequence. No fixed diagram inventory or whole-s
   interfaces, allocations and verification intent. Stable identities connect these across views.
 - Organize `architecture/models/` by system/subsystem ownership, normally 1–5 native `.sysml` files
   per owner. Keep its explanations native. The architecture root provides the reader entry point.
-- Generate focused SVG views and Markdown matrices under `architecture/generated/`, mirroring ownership.
-  Keep tooling, layout and observed evidence outside the semantic source tree.
+- Generate portable SVG views and Markdown matrices under `architecture/generated/`, mirroring ownership.
+  Select exports for a reader need, including the System Overall; do not export every available activity
+  or scope automatically. Keep tooling, layout and observed evidence outside the semantic source tree.
 - Start navigation with a compact System Overall; link the same elements to their focused concerns.
   Logical design explains responsibilities; solution design records selected realizations.
 - Keep one semantic source per fact. Derived views select existing identities and typed relationships.
   A layout file, diagram or trace table must not invent or duplicate the authoritative model.
 - Preserve an existing project's accepted diagram/model workflow during bounded adoption. A profile
   selection does not authorize wholesale migration or claim that all legacy scope is modeled.
+
+Following the [common architecture principles](../docs/core.md#architecture-and-transformations),
+distinguish the engineering concern, the native SysML meaning and the tool presentation. Native
+view definitions/usages are model content; a tool mode or layout sidecar does not by itself create
+such a view. Use built-in projections and scope selectors first. Save a presentation only when a
+stable selection, deliberate layout or audience need adds value; do not duplicate each action scope.
+
+For a qualified SkyView baseline, map the concern to its supported presentation:
+
+| Engineering need | SkyView presentation |
+| --- | --- |
+| Explore connected model elements and projected relationships | **Model diagram** |
+| Follow one native action scope and its successions | **Action flow**, using its scope selector |
+| Inspect native obligations and available verification routes | **Requirements**; keep observed results separate from planned checks |
+| Preserve a purposeful selection/layout for repeat review or publication | **Saved view**, when the need above justifies it |
+
+Qualification limited to the bounded sequential presentation in [SkyView #113](https://github.com/Rexus/SkyView/issues/113)
+does not establish advanced control-flow support. Qualify additional constructs separately, following
+[behavioural modelling #95](https://github.com/Rexus/SkyView/issues/95). Rendering a flow does not verify
+its behavior; native validation and product verification retain their separate evidence gates.
 
 ## Connect realization and verification
 
