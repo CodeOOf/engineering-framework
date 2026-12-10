@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "version": "0.2.0",
+  "status": "local_candidate_verified_ready_for_signed_source_handoff",
+  "source": {
+    "repository": "CodeOOf/engineering-framework",
+    "branch": "codex/public-v0.2.0",
+    "base_commit": "7f9e04bb963adcfc78f7ebb088af74f74314aefe",
+    "signed_release_commit": null,
+    "exact_candidate_bytes": "Selected source and tooling hashes in standalone.json and development manifest; base commit is not the candidate identity"
+  },
+  "owner_decisions": {
+    "public_standalone_scope_authorized": "2026-12-10",
+    "original_framework_license": "MIT",
+    "license_approved": "2026-12-10",
+    "release_publication_accepted": false,
+    "historical_disclosures_accepted": "2026-12-10: owner explicitly accepted the identified existing historical summaries, links and personal-path disclosures for public retention"
+  },
+  "local_checks": {
+    "status": "passed",
+    "environment": "AlmaLinux-10; Python 3.12.11",
+    "foundation": "Foundation checks passed: 41 Markdown files, 195 local links, 17 JSON files, 15 work items, 23 export files.",
+    "regression_tests": 32,
+    "standalone_cases": 19,
+    "public_preview": "Documentation checks passed: 21 Markdown files, 81 local links.",
+    "development_bundle": {
+      "version": "v0.2.0-dev",
+      "source_commit_argument_is_base_only": true,
+      "base_commit_argument": "7f9e04bb963adcfc78f7ebb088af74f74314aefe",
+      "candidate_identity": "Actual file hashes in the manifest; not an authenticated source commit",
+      "bytes": 102400,
+      "sha256": "e58e3524a9d07d960f98e9ff43a5aa909419de4d1973c4443931325ac763a260",
+      "identical_builds": 2,
+      "selected_files": 23,
+      "member_hashes_match_current_sources": true,
+      "license": "MIT",
+      "manifest_sha256": "a85459070c21ddfaaf69555142a320537d40df7b15cf1709b6a08063f5eb9753"
+    },
+    "results_file": "local-checks.json",
+    "results_sha256": "cf1b1c0fbe105937223ce262323ff62fdee627e6e1e00e8bfded9ed37b4c7f31",
+    "standalone_file": "standalone.json",
+    "standalone_sha256": "e318215aaf6e1cbbedc9bf3237f5fa15b3e6aa530ea2b5a17242bc33e4222e03",
+    "final_release_assets_rebuilt_from_accepted_source": false,
+    "final_version_tag_gate": {
+      "command": "python3 -B tools/check.py --tag v0.2.0",
+      "status": "passed",
+      "summary": "41 Markdown files, 195 local links, 17 JSON files, 15 work items, 23 export files",
+      "scope": "After final owner-decision and evidence documentation updates"
+    },
+    "staged_byte_consistency": "All staged working-tree blobs match raw Git index bytes after LF normalization; frozen model/patch/license bytes preserved"
+  },
+  "historical_disclosure": {
+    "status": "owner_accepted_identified_existing_disclosures_for_public_retention",
+    "current_tree_cleanup_is_not_history_erasure": true,
+    "history_rewritten": false,
+    "scope": "Limited acceptance of the reviewed historical surfaces; not erasure, full secret-history clearance or permission for future nonpublic additions"
+  },
+  "hosted": {
+    "issues_updated": "Public-safe descriptions and release assignments verified for existing issues; release tracked in #17",
+    "milestone_title_and_description": "Pending: connector lacks edit capability; built-in browser signed out",
+    "exact_revision_ci": "pending_signed_push",
+    "signed_tag": "not_created",
+    "tag_triggered_ci": "not_run",
+    "release": "not_published"
+  },
+  "consumers_or_shared_services_changed": false
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export an explicitly selected private candidate; never install into a consumer.
+"""Export an explicitly selected public v0.2+ candidate; never install into a consumer.
 
 The caller supplies provenance. This tool cannot attest Git cleanliness, commit
 authenticity, release approval or redistribution rights.
@@ -15,6 +15,8 @@ import re
 import stat
 import tarfile
 import tempfile
+
+from publication import PRIVATE_NAMES, PRIVATE_SUFFIXES, text_findings
 
 
 MANIFEST = "manifest.json"
@@ -46,9 +48,13 @@ def source_file(root, name):
     if name.casefold() == MANIFEST:
         raise BundleError("source path collides with the bundle manifest")
     folded = name.casefold()
-    if (relative.parts[0].casefold() == ".git" or folded == "docs/establishment.md"
-            or folded.startswith("docs/research/")):
-        raise BundleError(f"private research/establishment source is excluded: {name}")
+    if (relative.parts[0].casefold() in {".git", "qualification", "artifacts", "handoffs", "proposals"}
+            or folded == "docs/establishment.md"
+            or folded.startswith("docs/research/")
+            or any(part.casefold() in PRIVATE_NAMES or part.casefold().startswith(".env.")
+                   for part in relative.parts)
+            or relative.suffix.casefold() in PRIVATE_SUFFIXES):
+        raise BundleError(f"research/raw evidence/establishment source is excluded: {name}")
     current = root
     for component in relative.parts:
         current = current / component
@@ -79,6 +85,9 @@ def load_files(root):
             raise BundleError(f"duplicate source path: {name}")
         seen.add(key)
         selected.append((name, path))
+    required = {"LICENSE", "RIGHTS.md", "THIRD_PARTY_NOTICES.md"}
+    if not required.issubset({name for name, _ in selected}):
+        raise BundleError("public bundle requires LICENSE, RIGHTS.md and THIRD_PARTY_NOTICES.md")
     return sorted(selected)
 
 
@@ -99,6 +108,8 @@ def build_bundle(root, revision, version, output):
     if not match or any(p.isdigit() and len(p) > 1 and p[0] == "0"
                         for p in (match.group(4) or "").split(".")):
         raise BundleError("version must be vMAJOR.MINOR.PATCH with an optional SemVer prerelease")
+    if tuple(map(int, match.group(1, 2, 3))) < (0, 2, 0):
+        raise BundleError("use the historical release tool for pre-v0.2 bundles")
     root = Path(root).resolve(strict=True)
     selected = load_files(root)
     output = Path(output).absolute()
@@ -121,13 +132,17 @@ def build_bundle(root, revision, version, output):
         if (before.st_size, before.st_mtime_ns, before.st_ino) != (
                 after.st_size, after.st_mtime_ns, after.st_ino):
             raise BundleError(f"source changed during export: {name}")
+        findings = text_findings(name, data)
+        if findings:
+            raise BundleError(findings[0])
         payloads.append((name, data))
     manifest = {
-        "schema": 1,
+        "schema": 2,
         "source": {"repository": REPOSITORY, "commit": revision.lower()},
         "version": version,
-        "visibility": "private",
-        "public_redistribution_grant": False,
+        "visibility": "public",
+        "public_redistribution_grant": True,
+        "license": {"spdx": "MIT", "file": "LICENSE", "notices": "THIRD_PARTY_NOTICES.md"},
         "files": [{"path": name, "sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data)}
                   for name, data in payloads],
     }
@@ -161,7 +176,7 @@ def main(argv=None):
         manifest = build_bundle(Path(__file__).resolve().parents[1], args.revision, args.version, args.output)
     except (BundleError, OSError, UnicodeError, json.JSONDecodeError) as error:
         parser.exit(1, f"bundle: {error}\n")
-    print(f"Created private candidate {args.output} ({len(manifest['files'])} files); no public grant.")
+    print(f"Created public candidate {args.output} ({len(manifest['files'])} files); review source and notices.")
     return 0
 
 

@@ -1,35 +1,28 @@
-# Practice consolidation
+# Public research and practice consolidation
 
-Read-only inspection on 2026-12-05 used the GitHub connector, including branches, complete relevant
-trees, guidance, issues, roadmap records and available release/CI/ruleset metadata. No consumer files
-were changed and no consumer tests were rerun. Immutable source references are in the reports.
+These notes separate reusable guidance from observations about a particular public source or tool.
+They are supporting research, excluded from reusable bundles. The framework is usable without these
+repositories, personal agent instructions or a local model server.
 
-| Report | Baseline distinction |
+| Report | Public scope |
 | --- | --- |
-| [SkyView](skyview.md) | Protected released main versus newer unmerged workbench guidance |
-| [Homelab](homelab.md) | Minimal main versus substantial feature-branch engineering work |
-| [Nordverk and Eron](nordverk-eron.md) | Native model workflow versus existing design-only diagram/schema workflow |
+| [SkyView practices](skyview.md) | Dated public sources for semantic ownership, verification and presentation |
+| [Homelab practices](homelab.md) | Dated public sources for evidence and managed-file ownership |
+| [SYSMOD intake](sysmod-v5.md) | Exact public source pin, failed strict compatibility trials and synthetic fixtures |
+| [Separate source candidates](sysmod-connector-candidate.md) | Apache-licensed patches, exact identities and bounded static results |
+| [All 17 warnings](sysmod-warnings.md) | Individually recorded unresolved executable-viewpoint claims |
+| [Qualification boundary](sysmod-v020-qualification.md) | Optional library research distinguished from the standalone framework release scope |
 
-## Consolidation decisions
+## Consolidated decisions
 
-| Finding | Framework decision |
-| --- | --- |
-| SkyView, Nordverk and Homelab connect accepted intent to implementation and newest evidence | Adopt the shared loop and strict scoped completion; no assertion that all gates currently pass |
-| Model meaning, layout, bindings and results have different owners | Preserve one semantic source and explicit transformation boundaries |
-| Homelab has managed-file provenance and conflict refusal | Use an allowlisted snapshot and lock; qualify automation before adding an updater |
-| SkyView uses native lifecycle; Nordverk currently uses horizon labels | Adopt native Status where available, verified native Projects fallback; labels classify capabilities |
-| SkyView active branch tightens review transitions beyond main | Record it as a proposal; adopt an explicit framework rule without claiming it is merged in SkyView |
-| Homelab uses GitLab CI; other projects use GitHub workflows | Define one portable local check contract, keep provider adapters project-specific |
-| Eron uses canonical Mermaid/schema artifacts and source-generating CI | Preserve its existing ownership; SysML adoption and generator commits require bounded decisions |
-| Nordverk's hosted issues contradict older no-remote/no-issue prose | Prefer actual verified hosted state with capture date; leave consumer cleanup to its owner |
-| All projects have different tool/product choices and operating evidence | Use core plus profiles; never generalize topology, product stack or test success |
+- Keep accepted intent, presentation, executable bindings and observed evidence independently owned.
+- Bind checks to exact inputs and report the newest applicable attempt, including failures and gaps.
+- Use one project-owned local check entry point; CI adapters do not redefine engineering acceptance.
+- Adopt a bounded reviewed snapshot with hashes; preserve project extensions and refuse unmanaged drift.
+- Make tool and library support claims separately from packaging, model parsing and product behavior.
+- Keep project-specific choices and evidence in the owning project.
 
-Unresolved shared gaps are tool qualification, faithful model-derived obligation/result reporting,
-proof of failure-aware CI aggregation, and a versioned reusable guidance baseline. The framework tracks
-shared interfaces and qualification; existing consumer implementation issues keep their owning home.
-
-Milestone collection reads were rejected by the connector's endpoint restrictions. Where issue objects
-contained milestone assignments those were observed, but full milestone inventories were not established.
-GitHub Projects fields were not inspected, so no existing Project or field setup is assumed.
-
-These reports summarize practices only. They are private working evidence and excluded from bundles.
+Nonpublic project records are excluded from this public tree. Original research and raw evidence
+were preserved separately before cleanup. Removal from the current tree is not a claim that earlier
+history, discussions, caches or clones have been purged. The [publication review](../../distribution/publication.md)
+owns that boundary.

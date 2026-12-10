@@ -1,98 +1,103 @@
 # Versioned adoption and distribution
 
+Use a reviewed snapshot of selected framework files in one project. The project keeps its own
+contracts, implementation, governance and checks. Adoption changes guidance only within the accepted
+scope and does not migrate unrelated work.
+
 ## Contents
 
-- [Method, agent guidance and tool independence](#method-agent-guidance-and-tool-independence)
-- [Selected approach](#selected-approach)
-- [Alternatives](#alternatives)
-- [Adopt and update](#adopt-and-update)
-- [Public consumers](#public-consumers)
+- [Method, agents and tool independence](#method-agents-and-tool-independence)
+- [Selected snapshot](#selected-snapshot)
+- [Adopt, update and roll back](#adopt-update-and-roll-back)
+- [Export and verify](#export-and-verify)
+- [Historical baselines](#historical-baselines)
 
-## Method, agent guidance and tool independence
+## Method, agents and tool independence
 
-CodeOOf's framework owns the shared company engineering method and reusable templates.
-[Rexus/codex-guidance](https://github.com/Rexus/codex-guidance) owns the maintainer's personal Codex
-preferences and skills across projects. Each project owns its local engineering decisions and agent
-instructions. Personal guidance may reference an accepted framework baseline for relevant authorized
-work; it does not install or impose the company method in every repository.
+This public repository owns the reusable CodeOOf method and templates. Each project owns its
+application of the method, local decisions and agent instructions. Personal preferences remain
+separately owned. Applying this framework never requires a maintainer's personal agents or skills.
 
-SkyView is an independent general-purpose engineering tool for engineers and companies using their own
-methods, governance and agents. Neither this framework nor personal Codex guidance is required to build,
-run, use or contribute to SkyView. Its generic modeling, view and validation capabilities may support
-CodeOOf's method as one workflow. Company-specific process choices stay in the adopting project.
+The [quick start](quick-start.md) works by hand. The checked-in
+[`codeoof-project` adapter](../.agents/skills/codeoof-project/SKILL.md) is optional and project-scoped.
+It reads the project's adopted snapshot and checks; it is not an installer or a global policy.
 
-Qualifying SkyView for CodeOOf's needs is separate from changing SkyView's maintainer instructions.
-Any proposed framework adoption in the SkyView repository concerns an optional maintainer workflow,
-with its own authorization and rights review. Independently authored SkyView instructions remain a
-project-owned choice; they do not require a framework distribution grant. Product independence does
-not depend on completing the optional public framework distribution or snapshot-updater work.
+SkyView is an independent general-purpose engineering tool for engineers and companies using their
+own methods and agents. Neither this framework nor personal guidance is required to build, run, use
+or contribute to SkyView. A project may choose and qualify it as a modeling tool. Tool qualification
+and optional maintainer-guidance adoption are separate decisions. No running SkyView instance is
+required to copy or use framework guidance.
 
-## Selected approach
+## Selected snapshot
 
-Use a reviewed snapshot of selected files under a consumer-owned `.engineering/framework/` directory.
-Keep root `AGENTS.md` short: point to the adopted core/profiles and state project extensions. The project
-retains its own requirements, architecture, backlog, evidence and policies. Framework instructions are
-guidance under the user's authority, not a way to override the user's instructions.
+Keep selected framework files under the consumer-owned `.engineering/framework/` directory, retaining
+their relative paths. State scope, selected profiles, full source commit, release and local/CI check
+entry points in one adoption record. Keep project extensions outside the managed snapshot.
 
-Each snapshot has a lock with schema, repository, release, full source commit, selected profiles and a
-SHA-256 for each managed file. Record distribution rights and the approving owner. A tag alone is
-insufficient. Never resolve a floating `main`, `latest` or version range during CI.
+Record a SHA-256 for every managed path and compare the actual inventory to the selection. The lock
+may be the checksum file in the quick start or a project-owned structured manifest containing the same
+source, selection and hash information. A tag alone is insufficient. Never resolve a floating
+`main`, `latest` or version range during CI.
 
-[The private bundle entry point](../distribution/README.md) describes the bounded content.
-`distribution/files.json` is the explicit private bundle allowlist. `python3 tools/bundle.py` creates
-a deterministic candidate archive and manifest from it, requiring a full source commit. It never writes
-to a consumer. The supplied tool does not install/update files or prove that a supplied commit is a
-released baseline. Build from a clean checkout of the verified release commit; compare the manifest and
-source revision during release review. Development rehearsals must be labeled unreleased.
+Include the approved baseline's `LICENSE`, `RIGHTS.md` and `THIRD_PARTY_NOTICES.md` with copied
+guidance. Original v0.2.0 content uses MIT; the license does not relicense third-party methods,
+specifications or libraries. Research and operational records are not adoption guidance.
 
-From a clean checkout of the verified source baseline, create a new output directory and export:
+## Adopt, update and roll back
+
+1. **Authorize one slice.** Choose profiles and inspect the project's accepted baseline, local
+   instructions, uncommitted work and protected inputs.
+2. **Verify the source.** Select an immutable reviewed release commit and verify its identity against
+   the release record. Review compatibility, license/notices and migration notes. Candidate rehearsals
+   remain explicitly unreleased.
+3. **Preview the exact change.** Select only the required guidance and supporting notices. List every
+   managed destination and keep project-authored content outside that selection. For first adoption,
+   refuse occupied destinations until their owner resolves them.
+4. **Refuse drift before updates.** Compare current files with the old lock and compare inventories.
+   Refuse missing, modified, symlinked or unrecognized managed paths. Check parent directories for
+   symlinks too. Resolve edits explicitly; do not overwrite drift or recursively clean a project tree.
+5. **Apply the reviewed selection manually.** Copy the selected files, preserve notices and record new
+   hashes/source/profile scope together. Review the actual diff and confirm protected project inputs
+   are unchanged. The supplied exporter does not install or update consumers.
+6. **Run the project gate.** Exercise the affected design and implementation checks. If an adapter is
+   used, verify that it loads this project's adoption record and snapshot. An agent's summary is not
+   test evidence.
+7. **Review and integrate.** Record owner acceptance and use the project's normal PR/signing workflow.
+   Keep the previous snapshot, lock and accepted record in Git.
+8. **Roll back when required.** Revert the adoption change to the prior reviewed snapshot; rerun the
+   relevant project gate. Record failures and recovery rather than marking an interrupted update
+   complete. Restore any manually changed files from the retained baseline before retrying.
+
+This is a manual procedure. The isolated
+[standalone rehearsal](https://github.com/CodeOOf/engineering-framework/tree/main/examples/standalone)
+exercises bounded synthetic adoption, drift refusal and rollback; it is not a general installer or
+evidence that a particular real project has adopted the framework.
+
+## Export and verify
+
+The bounded [guidance bundle](../distribution/README.md) uses an explicit source
+[selection](https://github.com/CodeOOf/engineering-framework/blob/main/distribution/files.json).
+From a clean source checkout of the verified release commit, create a new output directory and export:
 
 ```sh
 mkdir -p artifacts
 python3 tools/bundle.py --revision "$(git rev-parse HEAD)" --version "v$(cat VERSION)" --output artifacts/guidance.tar
 ```
 
-The output name must not already exist. Review `manifest.json` and archive contents before acceptance.
-Run the bundler's acceptance checks with `python3 -B -m unittest discover -s tests -p test_bundle.py`.
+The output must not already exist. Review the archive's paths, bytes and manifest against the selected
+source revision. The manifest records supplied provenance and file hashes; it cannot establish Git
+cleanliness, signature authenticity or release acceptance. Label working-tree rehearsals `-dev` and
+do not represent them as immutable releases.
 
-## Alternatives
+The source repository and its history, issues and release assets are public surfaces. An export
+allowlist only bounds the archive; it does not protect other repository content. Keep confidential
+inputs and private evidence outside the public source tree. Public projects do not need a token to
+fetch this public framework.
 
-| Mechanism | Assessment |
-| --- | --- |
-| Reviewed vendored snapshot + lock | Selected: works offline, ordinary diff, bounded ownership, no runtime credentials |
-| Git submodule | Precise commit but additional checkout/authentication and pointer handling; defer |
-| Git subtree | Self-contained but merge/export history overhead; defer |
-| Template repository | Useful for initial setup only; no reliable later update contract |
-| Private reusable workflows/actions | Useful later for private consumers with explicit access; public consumers cannot rely on private checkout access |
-| Package/registry/automatic updater | Defer until repeated manual updates show a maintenance need |
+## Historical baselines
 
-A reviewed snapshot keeps provenance, managed files and conflict handling visible in the project diff.
-The adoption and update procedure is manual.
-
-## Adopt and update
-
-1. Authorize one project slice and choose the applicable profiles. Inspect its accepted baseline first.
-2. Select an immutable released framework commit and check distribution rights for the destination.
-3. Export only allowlisted files, review archive contents and hashes, then create the project lock and
-   local adoption record using [the template](../templates/adoption.md).
-4. Preview the exact proposed consumer diff. Keep project extensions outside managed files. For an update,
-   compare existing files to the previous lock first. Refuse missing, modified, symlinked or unrecognized
-   managed paths; resolve local edits explicitly. Never overwrite drift or recursively clean a project tree.
-5. Run the project's relevant local/CI gate and verify the agent entry point loads the selected guidance.
-6. Record owner acceptance and integrate through a project PR. Retain the old lock and files in Git so
-   rollback is a reviewed revert of the adoption change. Re-run affected checks after rollback.
-
-Until an installer is justified and qualified, steps 3–6 are a manual reviewed procedure. An automated
-updater later must prove initial install, repeat no-op, modified-file refusal, deleted-file refusal,
-protected-input preservation, interrupted update recovery and rollback on synthetic fixture repositories.
-
-## Public consumers
-
-Keep this source repository private. Public adoption needs an explicitly approved sanitized bundle
-with an appropriate scoped license and notices, or independently written project-owned instructions.
-The candidate bundle currently carries [reserved rights](../RIGHTS.md); it is not approved for public
-redistribution. Research, private issue links, operational inputs and unpublished proprietary examples
-must never enter public bundles. Do not add a private token to a public CI workflow to fetch this repo.
-
-See the [public preview review](../distribution/publication.md) for the proposed public edition.
-Actual project adoption is a separate reviewed change in the consuming repository.
+The original v0.1.0 release used a reserved-rights private CodeOOf distribution contract. Its signed
+source, tag and asset bytes remain historical records. Do not edit them or assume the new release's
+grant changes those immutable artifacts. Review v0.2.0 as a new baseline, including its scope and
+migration notes, before updating an existing pin. Releasing the framework never updates consumers
+automatically.

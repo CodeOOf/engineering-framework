@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "form": "sanitized_public_manifest_not_original_raw_report",
+  "original_manifest_sha256": "b94133cd24264e2b9df775576433a29079cabd6ad731840a29ca63cf7e4f1286",
+  "candidate_id": "sysmod-5.1.8-codeoof-native-002",
+  "status": "implemented_static_gates_passed_unapproved_for_adoption",
+  "official_upstream_release": false,
+  "upstream_release": "5.1.8",
+  "upstream_commit": "34866a076ec17e7afc4607854562b041160b7226",
+  "source_sha256": {
+    "MBSEMethodology.sysml": "8470f5808d1c1de210e90aaf5647fe10bf1bd2118f7508fe36068af01e4d2b46",
+    "SYSMOD.sysml": "29b7594dcf567e3094999bd9c5aa56443104a6845d08c769b14abc1795b65af1",
+    "SYSMODMethodology.sysml": "a407b3b2078cd04c4763d5cffc3df79bba56417ed1d733453fecb6cba3b92977"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "path": "LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "modified_file_notices": [
+      "MBSEMethodology.sysml",
+      "SYSMOD.sysml",
+      "SYSMODMethodology.sysml"
+    ]
+  },
+  "qualification_record": "../../attempt-005.json",
+  "qualification_record_id": "SYSMOD-Q-2026-12-10-005-PUBLIC-1",
+  "framework_distribution_selected": false,
+  "consumer_adoption_approved": false,
+  "native_view_execution_qualified": false,
+  "runtime_enforcement_qualified": false,
+  "automatic_installation": false,
+  "parent_candidate": "sysmod-5.1.8-codeoof-connector-001",
+  "cumulative_patch": {
+    "path": "cumulative-fix.patch",
+    "sha256": "b1b6e5216c7e34ed6075940732ba4456caa8a06b49200a2652a3cad99cd70107"
+  },
+  "incremental_patch": {
+    "path": "attribute-fix.patch",
+    "sha256": "c83e63704b02511d6e8123e412c0ed6c5c11037338dfbc60e5d2b9c99ab7529b"
+  },
+  "warnings": {
+    "count": 17,
+    "ledger": "../../warnings-005.json",
+    "sha256": "f65b1f5735d776b04b521cbd88ce939b07a592b58b0d0d20517d5ce6414854fd",
+    "resolved": 0,
+    "waived": 0
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "status": "candidate_not_approved",
+  "framework_candidate": "v0.2.0",
+  "repository": "https://github.com/MBSE4U/sysmod-sysmlv2",
+  "release": "5.1.8",
+  "commit": "34866a076ec17e7afc4607854562b041160b7226",
+  "git_tree": "ef276e52eca137cf35d6e5f78b311412ca9184c1",
+  "tag_kind": "lightweight",
+  "upstream_commit_signature": "unsigned",
+  "license": "Apache-2.0",
+  "selected_native_closure": [
+    "SYSMOD.sysml",
+    "MBSEMethodology.sysml",
+    "SYSMODMethodology.sysml"
+  ],
+  "packages": {
+    "SYSMOD.sysml": [
+      "SYSMOD"
+    ],
+    "MBSEMethodology.sysml": [
+      "MBSEMethodology"
+    ],
+    "SYSMODMethodology.sysml": [
+      "SYSMODMethodology",
+      "ISO15288Processes"
+    ]
+  },
+  "files": [
+    {
+      "path": "SYSMOD.sysml",
+      "bytes": 40509,
+      "sha256": "daf74cedded49250f1d6334e21708dd98127aca73c536d07176ce6d27e90fe46",
+      "git_blob_sha1": "3680d35397fccdffe012690b1f3e97ca96251cd9",
+      "source_url": "https://raw.githubusercontent.com/MBSE4U/sysmod-sysmlv2/34866a076ec17e7afc4607854562b041160b7226/SYSMOD.sysml"
+    },
+    {
+      "path": "MBSEMethodology.sysml",
+      "bytes": 20660,
+      "sha256": "519c8ce1abe818bf4652dce40f070831e63dad8190d400e7c21ec6bda5be442d",
+      "git_blob_sha1": "2b2b34363ab0047e72a415d6243060bed1e8ce30",
+      "source_url": "https://raw.githubusercontent.com/MBSE4U/sysmod-sysmlv2/34866a076ec17e7afc4607854562b041160b7226/MBSEMethodology.sysml"
+    },
+    {
+      "path": "SYSMODMethodology.sysml",
+      "bytes": 223485,
+      "sha256": "f18cc87df2a939ecb22c12dfaa8fc34dca3ee1581edc3193a00c90aae0a71cb4",
+      "git_blob_sha1": "d2c4e759af94e0fdc918946d522689548a97a964",
+      "source_url": "https://raw.githubusercontent.com/MBSE4U/sysmod-sysmlv2/34866a076ec17e7afc4607854562b041160b7226/SYSMODMethodology.sysml"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "git_blob_sha1": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "source_url": "https://raw.githubusercontent.com/MBSE4U/sysmod-sysmlv2/34866a076ec17e7afc4607854562b041160b7226/LICENSE"
+    }
+  ],
+  "source_metadata": {
+    ".project.json": {
+      "bytes": 174,
+      "sha256": "fe6f8a3ab278a54cd964e31afeb1beaf02937c654db69a29905d221d4eb62d48",
+      "git_blob_sha1": "5cb5b17a5f200800cc3eb896b90b96fcfd293a5e",
+      "source_url": "https://raw.githubusercontent.com/MBSE4U/sysmod-sysmlv2/34866a076ec17e7afc4607854562b041160b7226/.project.json"
+    },
+    ".meta.json": {
+      "bytes": 946,
+      "sha256": "c6ed48df320a637b94b9ee2fd2c4dae124bf69dfb635fae55e94b45b57d407f8",
+      "git_blob_sha1": "9b1168f7513a429b85e6aac3706d2c37ba61af4e",
+      "source_url": "https://raw.githubusercontent.com/MBSE4U/sysmod-sysmlv2/34866a076ec17e7afc4607854562b041160b7226/.meta.json"
+    }
+  },
+  "metadata_limits": "Upstream metamodel identifier is SysML/20250201; checksum algorithm NONE is not integrity or compatibility evidence",
+  "excluded": [
+    "SYSMOD4AI.sysml",
+    "DTFA.sysml",
+    "SYSMODRequirementsBoilerPlates.sysml",
+    "editor",
+    "examples",
+    "scripts",
+    "book and website content"
+  ],
+  "notice_review": "Selected source headers and Apache-2.0 license retained; no NOTICE file found at inspected source pin",
+  "distribution": {
+    "framework_payload": "This lock only; no third-party library bytes",
+    "consumer_installation": "Separate authorized and qualified manual snapshot with hashes and license/notices",
+    "automatic_consumer_updates": false
+  },
+  "qualification": {
+    "record_id": "SYSMOD-Q-2026-12-10-003",
+    "native_library": {
+      "status": "blocked_no_qualified_toolchain",
+      "scope": "Unchanged three-file upstream closure; exact source and native gate retained",
+      "official_Pilot_trials": [
+        {
+          "version": "0.63.1",
+          "pilot_commit": "d81b2ad5016f2e2d3d4364b3d06d01d8bb12a896",
+          "kernel_jar_sha256": "67c914092f4520ba98548b285c5a9a8bc08f92a0aeec7b763e12a574e91f9ff7",
+          "library_tree_sha256": "236447c7820be1ed28ce65f84c60d2d6d98721220300c18e839a138030562fd8",
+          "edition": "SysML2.1 / KerML1.1 Beta2, not the formal2.0/1.0 baseline",
+          "status": "failed",
+          "errors": 76,
+          "warnings": 17,
+          "report_sha256": "d5fe4ca3a153714434971dc1b890394c634ee2a71e03da664e1afcd295857e7a"
+        },
+        {
+          "version": "0.64.0",
+          "pilot_commit": "82d26f18a72569263f1971e1156c0f5f100e0b05",
+          "kernel_jar_sha256": "8f8bfa887e1750a8ad62c4d6e3487721a70b608b0d02a7fee612a067c9a210f9",
+          "library_tree_sha256": "fca60f529f8247ff8ca763b58cba83e95855f8d5e4b826c83253fac40c838bcd",
+          "edition": "SysML2.1 / KerML1.1 Beta2, not the formal2.0/1.0 baseline",
+          "status": "failed",
+          "errors": 76,
+          "warnings": 17,
+          "report_sha256": "d5fe4ca3a153714434971dc1b890394c634ee2a71e03da664e1afcd295857e7a"
+        }
+      ],
+      "publisher_toolkit": {
+        "version": "0.12.0",
+        "source": "ab3d590fa8bf3602eeae7fcf9e5e263f1e5b4768",
+        "library_observation": "Zero findings under exact WASM and strict Linux CLI",
+        "acceptance": "Failed mandatory connector negatives; permissive result is not native qualification"
+      },
+      "selected_replacement_toolchain": null,
+      "interpretation": "No compatible validator qualified in this bounded search; no diagnostic waiver or universal incompatibility claim"
+    },
+    "independent_native_conventions": "Current pinned-tool positive, missing-type refusal and corrected controls passed; native memberships/bindings/composition only",
+    "graphical": "Not qualified; upstream-dependent presentation checks withheld",
+    "distribution": "Locked bytes and license reproduce; no semantic or graphical qualification follows from packaging",
+    "evidence_location": "Sanitized public summaries under qualification/sysmod-v5; original raw artifacts retained separately. No owner workstation or consumer checkout is a dependency.",
+    "method_conformance": "Not claimed",
+    "prior_record_ids": [
+      "SYSMOD-Q-2026-12-10-001",
+      "SYSMOD-Q-2026-12-10-002"
+    ],
+    "public_summary_id": "SYSMOD-Q-2026-12-10-003-PUBLIC-1"
+  }
+}

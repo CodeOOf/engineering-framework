@@ -6,9 +6,11 @@ import json
 from pathlib import Path
 import tarfile
 import tempfile
+import sys
 import unittest
 
 
+sys.path.insert(0, str(Path(__file__).parents[1] / "tools"))
 SPEC = importlib.util.spec_from_file_location("framework_bundle", Path(__file__).parents[1] / "tools/bundle.py")
 bundle = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(bundle)
@@ -23,13 +25,17 @@ class BundleTests(unittest.TestCase):
         (self.root / "distribution").mkdir(parents=True)
         (self.root / "docs").mkdir()
         (self.root / "docs/core.md").write_bytes(b"synthetic guidance\n")
-        self.set_files(["docs/core.md"])
+        self.legal = {name: (name + " synthetic notice\n").encode() for name in
+                      ("LICENSE", "RIGHTS.md", "THIRD_PARTY_NOTICES.md")}
+        for name, data in self.legal.items():
+            (self.root / name).write_bytes(data)
+        self.set_files([*self.legal, "docs/core.md"])
 
     def set_files(self, files):
         (self.root / "distribution/files.json").write_text(
             json.dumps({"schema": 1, "files": files}), encoding="utf-8")
 
-    def export(self, filename="candidate.tar", revision=COMMIT, version="v0.1.0-dev"):
+    def export(self, filename="candidate.tar", revision=COMMIT, version="v0.2.0-dev"):
         output = Path(self.temporary.name) / filename
         result = bundle.build_bundle(self.root, revision, version, output)
         return output, result
@@ -40,15 +46,19 @@ class BundleTests(unittest.TestCase):
         second, _ = self.export("second.tar")
         self.assertEqual(first.read_bytes(), second.read_bytes())
         with tarfile.open(first) as archive:
-            self.assertEqual(archive.getnames(), ["manifest.json", "docs/core.md"])
+            self.assertEqual(archive.getnames(), ["manifest.json", *sorted(self.legal), "docs/core.md"])
             stored = json.load(archive.extractfile("manifest.json"))
             payload = archive.extractfile("docs/core.md").read()
             self.assertEqual(stored, manifest)
             self.assertEqual(stored["source"]["commit"], COMMIT)
-            self.assertEqual(stored["visibility"], "private")
-            self.assertFalse(stored["public_redistribution_grant"])
-            self.assertEqual(stored["files"], [{"path": "docs/core.md", "bytes": len(payload),
-                                               "sha256": hashlib.sha256(payload).hexdigest()}])
+            self.assertEqual(stored["schema"], 2)
+            self.assertEqual(stored["visibility"], "public")
+            self.assertTrue(stored["public_redistribution_grant"])
+            self.assertEqual(stored["license"]["spdx"], "MIT")
+            self.assertEqual(stored["files"], [
+                {"path": name, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
+                for name, data in sorted({**self.legal, "docs/core.md": payload}.items())
+            ])
             self.assertTrue(all(m.mtime == 0 and m.uid == 0 and m.mode == 0o644 for m in archive))
 
     def test_changed_input_changes_hash_and_archive(self):
@@ -56,12 +66,12 @@ class BundleTests(unittest.TestCase):
         (self.root / "docs/core.md").write_bytes(b"reviewed new guidance\n")
         second, current = self.export("second.tar")
         self.assertNotEqual(first.read_bytes(), second.read_bytes())
-        self.assertNotEqual(previous["files"][0]["sha256"], current["files"][0]["sha256"])
+        self.assertNotEqual(previous["files"][-1]["sha256"], current["files"][-1]["sha256"])
 
     def test_invalid_paths_and_private_material_are_refused(self):
         for path in ["../outside", "/etc/passwd", "docs/../core.md", "docs//core.md",
                      "docs\\core.md", "C:/outside", "manifest.json", "docs/research/private.md",
-                     "docs/establishment.md", ".git/config"]:
+                     "docs/establishment.md", ".git/config", "qualification/report.json", ".env", "inputs/.env.local", "signing.key"]:
             with self.subTest(path=path):
                 self.set_files([path])
                 with self.assertRaises((bundle.BundleError, OSError)):
@@ -99,7 +109,7 @@ class BundleTests(unittest.TestCase):
         alias = Path(self.temporary.name) / "output-alias"
         alias.symlink_to(self.root, target_is_directory=True)
         with self.assertRaises(bundle.BundleError):
-            bundle.build_bundle(self.root, COMMIT, "v0.1.0-dev", alias / "candidate.tar")
+            bundle.build_bundle(self.root, COMMIT, "v0.2.0-dev", alias / "candidate.tar")
         self.assertFalse((self.root / "candidate.tar").exists())
 
     def test_existing_output_and_input_overwrite_are_refused(self):
@@ -121,6 +131,23 @@ class BundleTests(unittest.TestCase):
             '{"schema": 1, "schema": 1, "files": ["docs/core.md"]}', encoding="utf-8")
         with self.assertRaises(bundle.BundleError):
             self.export()
+
+    def test_public_bundle_requires_all_legal_files(self):
+        self.set_files(["docs/core.md"])
+        with self.assertRaisesRegex(bundle.BundleError, "requires LICENSE"):
+            self.export()
+        self.assertFalse((Path(self.temporary.name) / "candidate.tar").exists())
+
+    def test_leaking_selected_content_is_refused_before_output(self):
+        (self.root / "docs/core.md").write_text(
+            "https://github.com/" + "Rexus/codex-" + "guidance", encoding="utf-8")
+        with self.assertRaisesRegex(bundle.BundleError, "personal guidance"):
+            self.export()
+        self.assertFalse((Path(self.temporary.name) / "candidate.tar").exists())
+
+    def test_historical_version_label_is_not_recreated_with_current_grant(self):
+        with self.assertRaisesRegex(bundle.BundleError, "historical release tool"):
+            self.export(version="v0.1.0")
 
 
 if __name__ == "__main__":

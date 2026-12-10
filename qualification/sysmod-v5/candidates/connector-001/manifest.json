@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "form": "sanitized_public_manifest_not_original_raw_report",
+  "original_manifest_sha256": "6c251a7c54779b69feada0e09b1c8c60958fd509e65c41a5ea44a437d676c158",
+  "candidate_id": "sysmod-5.1.8-codeoof-connector-001",
+  "status": "mandatory_full_gate_failed",
+  "official_upstream_release": false,
+  "upstream_release": "5.1.8",
+  "upstream_commit": "34866a076ec17e7afc4607854562b041160b7226",
+  "source_sha256": {
+    "SYSMOD.sysml": "daf74cedded49250f1d6334e21708dd98127aca73c536d07176ce6d27e90fe46",
+    "MBSEMethodology.sysml": "8470f5808d1c1de210e90aaf5647fe10bf1bd2118f7508fe36068af01e4d2b46",
+    "SYSMODMethodology.sysml": "d1495215cf0c0f524cd9888d561bfb78a53c5243c3b3110cc22420e75bf2b601"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "path": "LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "modified_file_notices": [
+      "MBSEMethodology.sysml",
+      "SYSMODMethodology.sysml"
+    ]
+  },
+  "qualification_record": "../../attempt-004.json",
+  "qualification_record_id": "SYSMOD-Q-2026-12-10-004-PUBLIC-1",
+  "framework_distribution_selected": false,
+  "consumer_adoption_approved": false,
+  "native_view_execution_qualified": false,
+  "runtime_enforcement_qualified": false,
+  "automatic_installation": false,
+  "patch": {
+    "path": "connector-fix.patch",
+    "sha256": "3836ad3fbdf2a8705fa1f132ff15c0abb9f39a245287a5a800d382e858007cc0"
+  }
+}

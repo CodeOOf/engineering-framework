@@ -7,11 +7,12 @@ from pathlib import Path, PurePosixPath, PureWindowsPath
 import shutil
 
 from bundle import BundleError, source_file, unique_object
+from publication import text_findings
 
 
 SELECTION = "distribution/public-files.json"
 PRIVATE_ROOTS = {"applications", "artifacts", "handoffs", "proposals", "qualification", "roadmap"}
-PRIVATE_DOCS = {"docs/adoption.md", "docs/establishment.md", "docs/governance.md", "docs/roadmap.md", "rights.md"}
+PRIVATE_DOCS = {"docs/establishment.md", "docs/governance.md", "docs/roadmap.md"}
 PRIVATE_PARTS = {".env", ".git", "credentials", "secrets", "id_rsa", "id_ed25519"}
 
 
@@ -58,6 +59,8 @@ def load_public_files(root: Path) -> dict[PurePosixPath, Path]:
             if folder_key in files or folders.setdefault(folder_key, folder) != folder:
                 raise BundleError(f"conflicting public preview folder: {folder}")
         selected[destination] = source_file(root, source)
+    if not {PurePosixPath(name) for name in ("LICENSE", "RIGHTS.md", "THIRD_PARTY_NOTICES.md")}.issubset(selected):
+        raise BundleError("public selection requires LICENSE, RIGHTS.md and THIRD_PARTY_NOTICES.md")
     return selected
 
 
@@ -73,6 +76,10 @@ def build_preview(root: Path, output: Path) -> int:
 
     selected = load_public_files(root)
     payloads = {target: source.read_bytes() for target, source in selected.items()}
+    for target, data in payloads.items():
+        findings = text_findings(target.as_posix(), data)
+        if findings:
+            raise BundleError(findings[0])
     output.parent.mkdir(parents=True, exist_ok=True)
     output.mkdir()
     try:
