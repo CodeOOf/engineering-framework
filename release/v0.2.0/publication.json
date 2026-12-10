@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "record_id": "FRAMEWORK-RELEASE-2026-12-10-v0.2.0",
+  "status": "published_public_release_and_downloads_verified",
+  "observed_on": "2026-12-10",
+  "repository": "CodeOOf/engineering-framework",
+  "visibility": "public",
+  "release": {
+    "id": 477251284,
+    "url": "https://github.com/CodeOOf/engineering-framework/releases/tag/v0.2.0",
+    "tag": "v0.2.0",
+    "published_at": "2026-12-10T20:04:12Z",
+    "draft": false,
+    "prerelease": false,
+    "latest_verified": true,
+    "immutable": true
+  },
+  "source": {
+    "commit": "c0bf20167ed53a7404ebe766f9b7385291d583e9",
+    "tree": "64b03b845e4b6127698224d442c657d38a652b73",
+    "pull_request": "https://github.com/CodeOOf/engineering-framework/pull/18",
+    "merge_method": "squash",
+    "github_signature_verified": true,
+    "local_signature_verified": true,
+    "github_signing_fingerprint": "968479A1AFF927E37D1A566BB5690EEEBB952194"
+  },
+  "tag": {
+    "name": "v0.2.0",
+    "object": "036408eb71d89865a25fa1ede4621153e4599f88",
+    "target": "c0bf20167ed53a7404ebe766f9b7385291d583e9",
+    "github_signature_verified": true,
+    "local_signature_verified": true,
+    "signer_fingerprint": "06F3E2572518F16E23481927AFC7CBB63E06B5AA"
+  },
+  "ci": [
+    {
+      "id": 48618001178,
+      "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/48618001178",
+      "event": "push",
+      "ref": "main",
+      "head_sha": "c0bf20167ed53a7404ebe766f9b7385291d583e9",
+      "conclusion": "success",
+      "regressions_passed": 32,
+      "standalone_cases_passed": 19
+    },
+    {
+      "id": 48630296266,
+      "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/48630296266",
+      "event": "push",
+      "ref": "v0.2.0",
+      "head_sha": "c0bf20167ed53a7404ebe766f9b7385291d583e9",
+      "conclusion": "success",
+      "regressions_passed": 32,
+      "standalone_cases_passed": 19
+    }
+  ],
+  "assets": [
+    {
+      "name": "engineering-framework-v0.2.0.tar",
+      "id": 862103841,
+      "bytes": 102400,
+      "sha256": "75639cdeea4f427f9dc94979358f7adb89f1b0f87c60e3b93a04d7c866a44834",
+      "url": "https://github.com/CodeOOf/engineering-framework/releases/download/v0.2.0/engineering-framework-v0.2.0.tar",
+      "uploaded_digest_matches_prepared": true,
+      "anonymous_download_sha256": "75639cdeea4f427f9dc94979358f7adb89f1b0f87c60e3b93a04d7c866a44834",
+      "anonymous_download_matches_prepared": true
+    },
+    {
+      "name": "manifest.json",
+      "id": 862104012,
+      "bytes": 3947,
+      "sha256": "cf93337cd4eaa7c6afdaa5b89f208bf7dd46573bc2f716f3a6a639abe83f465c",
+      "url": "https://github.com/CodeOOf/engineering-framework/releases/download/v0.2.0/manifest.json",
+      "uploaded_digest_matches_prepared": true,
+      "anonymous_download_sha256": "cf93337cd4eaa7c6afdaa5b89f208bf7dd46573bc2f716f3a6a639abe83f465c",
+      "anonymous_download_matches_prepared": true
+    },
+    {
+      "name": "release-evidence.json",
+      "id": 862104131,
+      "bytes": 3684,
+      "sha256": "2b3b6b346f44768f598d3eadc23dded60b5cfd811ac1cb3a0124c2b06cc4e7f2",
+      "url": "https://github.com/CodeOOf/engineering-framework/releases/download/v0.2.0/release-evidence.json",
+      "uploaded_digest_matches_prepared": true,
+      "anonymous_download_sha256": "2b3b6b346f44768f598d3eadc23dded60b5cfd811ac1cb3a0124c2b06cc4e7f2",
+      "anonymous_download_matches_prepared": true
+    },
+    {
+      "name": "SHA256SUMS",
+      "id": 862104233,
+      "bytes": 267,
+      "sha256": "d0d290dba966bb39cd82381f922bb83923762900883952db17ed2d0b98fe71f2",
+      "url": "https://github.com/CodeOOf/engineering-framework/releases/download/v0.2.0/SHA256SUMS",
+      "uploaded_digest_matches_prepared": true,
+      "anonymous_download_sha256": "d0d290dba966bb39cd82381f922bb83923762900883952db17ed2d0b98fe71f2",
+      "anonymous_download_matches_prepared": true
+    }
+  ],
+  "verification": {
+    "fresh_public_downloads_verified": 4,
+    "independent_download_file_check": "4/4 passed; checksum entries and checksum file's own hash match",
+    "manifest_schema": 2,
+    "license": "MIT",
+    "selected_guidance_files": 23,
+    "repeat_builds_byte_identical": true,
+    "member_hashes_match_accepted_source": true
+  },
+  "owner_acceptance": {
+    "public_standalone_scope_and_MIT": "Approved 2026-12-10",
+    "identified_existing_historical_disclosures": "Accepted for limited public retention; no historical erasure or complete clearance claimed",
+    "signed_squash_merge": "Explicitly authorized",
+    "release_publication": "Explicitly authorized with the four prepared assets"
+  },
+  "historical_evidence": {
+    "preparation_record": "evidence.json",
+    "published_evidence_asset": "https://github.com/CodeOOf/engineering-framework/releases/download/v0.2.0/release-evidence.json",
+    "published_evidence_sha256": "2b3b6b346f44768f598d3eadc23dded60b5cfd811ac1cb3a0124c2b06cc4e7f2",
+    "published_evidence_scope": "Prepared post-tag/pre-publication snapshot retained unchanged; this publication receipt supplements actual publication and owner acceptance",
+    "source_tag_and_published_assets_rewritten": false
+  },
+  "claim_limits": {
+    "optional_library_full_view_runtime_qualification": "Incomplete; 17 reviewed warnings remain unresolved for executable viewpoint claims",
+    "consumer_adoption": "Separate authorization; no consuming project changed",
+    "historical_disclosure": "Limited owner disposition, not a full historical secret-scanning clearance"
+  },
+  "consuming_projects_changed": false,
+  "shared_services_changed": false,
+  "backlog_closeout": {
+    "observed_on": "2026-12-10",
+    "milestone": {
+      "number": 2,
+      "title": "v0.2.0 — Public standalone foundation",
+      "state": "closed",
+      "closed_at": "2026-12-10T20:34:44Z",
+      "url": "https://github.com/CodeOOf/engineering-framework/milestone/2"
+    },
+    "completed_issues": [
+      {
+        "number": 8,
+        "state": "closed",
+        "state_reason": "completed",
+        "native_status": "Done",
+        "milestone": 2
+      },
+      {
+        "number": 10,
+        "state": "closed",
+        "state_reason": "completed",
+        "native_status": "Done",
+        "milestone": 2
+      },
+      {
+        "number": 14,
+        "state": "closed",
+        "state_reason": "completed",
+        "native_status": "Done",
+        "milestone": 2
+      },
+      {
+        "number": 17,
+        "state": "closed",
+        "state_reason": "completed",
+        "native_status": "Done",
+        "milestone": 2
+      }
+    ],
+    "direct_open_issue_query_count": 0,
+    "milestone_summary": {
+      "open_issues": 5,
+      "closed_issues": 0,
+      "agrees_with_direct_issue_records": false,
+      "disposition": "Summary counters remain inconsistent; closure was verified from the milestone state and individual completed issue records, plus a separate zero-open query."
+    },
+    "remaining_work": [
+      {
+        "number": 7,
+        "state": "open",
+        "native_status": "Backlog",
+        "milestone": 3,
+        "url": "https://github.com/CodeOOf/engineering-framework/issues/7"
+      },
+      {
+        "number": 9,
+        "state": "open",
+        "native_status": "Backlog",
+        "milestone": 3,
+        "url": "https://github.com/CodeOOf/engineering-framework/issues/9"
+      },
+      {
+        "number": 11,
+        "state": "open",
+        "native_status": "Backlog",
+        "milestone": 3,
+        "url": "https://github.com/CodeOOf/engineering-framework/issues/11"
+      }
+    ],
+    "github_projects_modified": false
+  }
+}

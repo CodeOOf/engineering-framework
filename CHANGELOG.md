@@ -2,12 +2,17 @@
 
 ## Unreleased
 
-Future changes follow the reviewed v0.2.0 candidate.
+### Documentation
+
+- Record the published v0.2.0 baseline, downloaded asset verification and release backlog closeout.
+  Released source, tags, assets and consuming projects stay unchanged.
 
 ## 0.2.0
 
-Release candidate prepared 2026-12-10. This heading records intended content; no signed source,
-tag, hosted CI or release publication is asserted by version preparation.
+Published 2026-12-10 as the public, stable, immutable
+[v0.2.0 release](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.2.0).
+Signed source/tag, source and tag CI, and all four downloaded asset hashes are verified; see the
+[publication receipt](release/v0.2.0/publication.json).
 
 ### Added
 
