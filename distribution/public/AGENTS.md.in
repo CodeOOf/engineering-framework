@@ -1,8 +1,12 @@
 # Framework maintenance
 
 Read the [common core](docs/core.md), [quick start](docs/quick-start.md) and affected profile or
-template before editing this framework. Preserve the supported first-use, review and update paths.
-Review changed examples and links from a project owner's perspective.
+template before editing. Preserve the supported manual first-use, review and update routes.
 
-When applying the method in a consuming project, follow that project's own adoption record and
-`AGENTS.md`. The [project skill](.agents/skills/codeoof-project/SKILL.md) helps with scoped changes.
+This guidance is self-contained. Do not require a personal agent installation, private source or
+running modeling server. The optional [project adapter](.agents/skills/codeoof-project/SKILL.md)
+follows a consuming project's own adoption record and instructions.
+
+Keep private inputs, credentials and personal machine details out of public content. Preserve the
+[license](LICENSE), [rights boundary](RIGHTS.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
+Report unsupported constructs and missing evidence instead of marking affected claims complete.

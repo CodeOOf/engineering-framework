@@ -1,0 +1,360 @@
+--- a/MBSEMethodology.sysml
++++ b/MBSEMethodology.sysml
+@@ -1,3 +1,6 @@
++// Derived from SYSMOD 5.1.8 for an unapproved Engineering Framework qualification candidate.
++// Modified 2026-12-10. Modified connector endpoint bindings for tool-product and methodology relationships.
++
+ library package MBSEMethodology {
+     doc
+     /*
+@@ -69,7 +72,8 @@
+                  * any product developed in the environment, e.g., a part of the rootProduct, so only the tool end is
+                  * restricted to the tools of the environment.
+                  */
+-            end part :>> tool :> MBSEEnvironment::tools;
++            end part :>> tool ::> tools;
++            end item :>> product ::> tools.ownedProducts;
+         }
+     }
+ 
+@@ -198,12 +202,14 @@
+             doc /* The capabilities the methodology shall provide: its objectives. */
+         }
+ 
++        private derived ref action processesForConnections[*] : Process = processes;
++
+         connection responsibleFor[*] : ResponsibleForConnection
+-            connect roles to processes {
++            connect roles to processesForConnections {
+             doc /* A role is responsible for a process: its primary performer. */
+         }
+         connection supports[*] : SupportsConnection
+-            connect roles to processes {
++            connect roles to processesForConnections {
+             doc /* A role supports a process as an additional performer. */
+         }
+         connection productOwnership[*] : ProductOwnershipConnection
+@@ -211,7 +217,7 @@
+             doc /* A role owns a product. */
+         }
+         connection facilitates[*] : FacilitatesConnection
+-            connect tools to processes {
++            connect tools to processesForConnections {
+             doc /* A tool facilitates a process. */
+         }
+     }
+@@ -285,20 +291,22 @@
+             doc /* The methods the method is composed of. A method has no subprocesses. */
+         }
+ 
++        private derived ref action submethodsForConnections[*] : Method = submethods;
++
+         connection responsibleFor[*] : ResponsibleForConnection
+-            connect primaryPerformer to submethods {
++            connect primaryPerformer to submethodsForConnections {
+             doc /* The primary performer of the method is responsible for its submethods. */
+         }
+         connection supports[*] : SupportsConnection
+-            connect additionalPerformers to submethods {
++            connect additionalPerformers to submethodsForConnections {
+             doc /* The additional performers of the method support its submethods. */
+         }
+         connection productOwnership[*] : ProductOwnershipConnection
+-            connect primaryPerformer to submethods.allOutputs {
++            connect primaryPerformer to submethodsForConnections.allOutputs {
+             doc /* The primary performer of the method owns the outputs of its submethods. */
+         }
+         connection facilitates[*] : FacilitatesConnection
+-            connect facilitationTools to submethods {
++            connect facilitationTools to submethodsForConnections {
+             doc /* The facilitation tools of the method facilitate its submethods. */
+         }
+ 
+@@ -317,20 +325,22 @@
+             doc /* The methods that perform the tasks of the process. */
+         }
+ 
++        private derived ref action processBehaviorForConnections[*] : MethodologyBehavior = processBehavior;
++
+         connection responsibleFor[*] : ResponsibleForConnection
+-            connect primaryPerformer to processBehavior {
++            connect primaryPerformer to processBehaviorForConnections {
+             doc /* The primary performer of the process is responsible for its subprocesses and submethods. */
+         }
+         connection supports[*] : SupportsConnection
+-            connect additionalPerformers to processBehavior {
++            connect additionalPerformers to processBehaviorForConnections {
+             doc /* The additional performers of the process support its subprocesses and submethods. */
+         }
+         connection productOwnership[*] : ProductOwnershipConnection
+-            connect primaryPerformer to processBehavior.allOutputs {
++            connect primaryPerformer to processBehaviorForConnections.allOutputs {
+             doc /* The primary performer of the process owns the outputs of its subprocesses and submethods. */
+         }
+         connection facilitates[*] : FacilitatesConnection
+-            connect facilitationTools to processBehavior {
++            connect facilitationTools to processBehaviorForConnections {
+             doc /* The facilitation tools of the process facilitate its subprocesses and submethods. */
+         }
+     }
+--- a/SYSMOD.sysml
++++ b/SYSMOD.sysml
+@@ -1,3 +1,6 @@
++// Modified by CodeOOf on 2026-12-10 for an unapproved Engineering Framework candidate.
++// Modified Assessment::scoreRange to make the existing assertion referential.
++
+ library package SYSMOD {
+     doc
+     /* 
+@@ -580,7 +583,7 @@
+         attribute weightedScore : ScalarValues::Real = weight * score {
+             doc /* The contribution of this assessment to the evaluation of the alternative. */
+         }
+-        assert constraint scoreRange {
++        ref assert constraint scoreRange {
+             doc /* The score is a degree between 0.0 and 1.0. */
+             score >= 0.0 and score <= 1.0
+         }
+--- a/SYSMODMethodology.sysml
++++ b/SYSMODMethodology.sysml
+@@ -1,3 +1,9 @@
++// Modified by CodeOOf on 2026-12-10 for an unapproved Engineering Framework candidate.
++// Modified the Percentage range assertion to make it referential.
++
++// Derived from SYSMOD 5.1.8 for an unapproved Engineering Framework qualification candidate.
++// Modified 2026-12-10. Modified connector endpoint bindings for process and method relationships.
++
+ library package SYSMODMethodology {
+     doc
+     /* 
+@@ -166,16 +172,18 @@
+         part validationEngineer : ISO15288Processes::Stakeholders::ValidationEngineer :> roles {
+             doc /* The role that supports the system objectives and the verification context with the view of validation. */
+         }
+-        connection :> responsibleFor connect projectManager to defaultProcess;
+-        connection :> supports connect productManager to defaultProcess;
+-        connection :> supports connect requirementsEngineer to defaultProcess;
+-        connection :> supports connect systemArchitect to defaultProcess;
+-        connection :> supports connect designEngineer to defaultProcess;
+-        connection :> supports connect systemAnalyst to defaultProcess;
+-        connection :> supports connect integrationEngineer to defaultProcess;
+-        connection :> supports connect verificationEngineer to defaultProcess;
+-        connection :> supports connect testEngineer to defaultProcess;
+-        connection :> supports connect validationEngineer to defaultProcess;
++        private derived ref action defaultProcessForConnections[*] : SYSMODDefaultProcess = defaultProcess;
++
++        connection :> responsibleFor connect projectManager to defaultProcessForConnections;
++        connection :> supports connect productManager to defaultProcessForConnections;
++        connection :> supports connect requirementsEngineer to defaultProcessForConnections;
++        connection :> supports connect systemArchitect to defaultProcessForConnections;
++        connection :> supports connect designEngineer to defaultProcessForConnections;
++        connection :> supports connect systemAnalyst to defaultProcessForConnections;
++        connection :> supports connect integrationEngineer to defaultProcessForConnections;
++        connection :> supports connect verificationEngineer to defaultProcessForConnections;
++        connection :> supports connect testEngineer to defaultProcessForConnections;
++        connection :> supports connect validationEngineer to defaultProcessForConnections;
+ 
+         //
+         // Products
+@@ -600,100 +608,115 @@
+ 
+         // Steps with their responsible (primary performer) and supporting roles (additional performers), and the owners
+         // of the products of the steps. The roles follow the ISO/IEC/IEEE 15288 processes that the steps refine.
+-        connection :> responsibleFor connect projectManager to setupProject;
+-        connection :> productOwnership connect projectManager to setupProject.projectProduct;
++        private derived ref action setupProjectForConnections[*] : Methods::SetupProject = setupProject;
++        private derived ref action modelBrownfieldSystemForConnections[*] : Methods::ModelBrownfieldSystem = modelBrownfieldSystem;
++        private derived ref action describeProblemStatementForConnections[*] : Methods::DescribeProblemStatement = describeProblemStatement;
++        private derived ref action identifyStakeholdersForConnections[*] : Methods::IdentifyStakeholders = identifyStakeholders;
++        private derived ref action identifyStakeholderNeedsForConnections[*] : Methods::IdentifyStakeholderNeeds = identifyStakeholderNeeds;
++        private derived ref action describeSystemIdeaForConnections[*] : Methods::DescribeSystemIdea = describeSystemIdea;
++        private derived ref action defineSystemObjectivesForConnections[*] : Methods::DefineSystemObjectives = defineSystemObjectives;
++        private derived ref action specifySystemForConnections[*] : Methods::SpecifySystem = specifySystem;
++        private derived ref action modelSolutionArchitectureForConnections[*] : Methods::ModelSolutionArchitecture = modelSolutionArchitecture;
++        private derived ref action modelSubProjectForConnections[*] : Methods::ModelSubProject = modelSubProject;
++        private derived ref action integrateSubProjectsForConnections[*] : Methods::IntegrateSubProjects = integrateSubProjects;
++        private derived ref action specifyVerificationContextForConnections[*] : Methods::SpecifyVerificationContext = specifyVerificationContext;
++        private derived ref action performVerificationForConnections[*] : Methods::PerformVerification = performVerification;
++        private derived ref action specifyTradeStudyForConnections[*] : Methods::SpecifyTradeStudy = specifyTradeStudy;
++
++        connection :> responsibleFor connect projectManager to setupProjectForConnections;
++        connection :> productOwnership connect projectManager to setupProjectForConnections.projectProduct;
+         action setupProject : Methods::SetupProject :> submethods { @StepStatus; }
+ 
+-        connection :> responsibleFor connect systemArchitect to modelBrownfieldSystem;
+-        connection :> supports connect productManager to modelBrownfieldSystem;
+-        connection :> productOwnership connect systemArchitect to modelBrownfieldSystem.brownfieldSystem;
++        connection :> responsibleFor connect systemArchitect to modelBrownfieldSystemForConnections;
++        connection :> supports connect productManager to modelBrownfieldSystemForConnections;
++        connection :> productOwnership connect systemArchitect to modelBrownfieldSystemForConnections.brownfieldSystem;
+         action modelBrownfieldSystem : Methods::ModelBrownfieldSystem :> submethods { @StepStatus; }
+         bind modelBrownfieldSystem.productManager = productManager;
+ 
+-        connection :> responsibleFor connect productManager to describeProblemStatement;
+-        connection :> supports connect requirementsEngineer to describeProblemStatement;
+-        connection :> productOwnership connect productManager to describeProblemStatement.problemStatement;
++        connection :> responsibleFor connect productManager to describeProblemStatementForConnections;
++        connection :> supports connect requirementsEngineer to describeProblemStatementForConnections;
++        connection :> productOwnership connect productManager to describeProblemStatementForConnections.problemStatement;
+         action describeProblemStatement : Methods::DescribeProblemStatement :> submethods { @StepStatus; }
+         bind describeProblemStatement.requirementsEngineer = requirementsEngineer;
+ 
+-        connection :> responsibleFor connect requirementsEngineer to identifyStakeholders;
+-        connection :> supports connect productManager to identifyStakeholders;
+-        connection :> productOwnership connect requirementsEngineer to identifyStakeholders.stakeholderList;
++        connection :> responsibleFor connect requirementsEngineer to identifyStakeholdersForConnections;
++        connection :> supports connect productManager to identifyStakeholdersForConnections;
++        connection :> productOwnership connect requirementsEngineer to identifyStakeholdersForConnections.stakeholderList;
+         action identifyStakeholders : Methods::IdentifyStakeholders :> submethods { @StepStatus; }
+         bind identifyStakeholders.productManager = productManager;
+ 
+-        connection :> responsibleFor connect requirementsEngineer to identifyStakeholderNeeds;
+-        connection :> supports connect productManager to identifyStakeholderNeeds;
+-        connection :> productOwnership connect requirementsEngineer to identifyStakeholderNeeds.stakeholderNeeds;
++        connection :> responsibleFor connect requirementsEngineer to identifyStakeholderNeedsForConnections;
++        connection :> supports connect productManager to identifyStakeholderNeedsForConnections;
++        connection :> productOwnership connect requirementsEngineer to identifyStakeholderNeedsForConnections.stakeholderNeeds;
+         action identifyStakeholderNeeds : Methods::IdentifyStakeholderNeeds :> submethods { @StepStatus; }
+         bind identifyStakeholderNeeds.productManager = productManager;
+ 
+-        connection :> responsibleFor connect productManager to describeSystemIdea;
+-        connection :> supports connect systemArchitect to describeSystemIdea;
+-        connection :> productOwnership connect productManager to describeSystemIdea.systemIdea;
++        connection :> responsibleFor connect productManager to describeSystemIdeaForConnections;
++        connection :> supports connect systemArchitect to describeSystemIdeaForConnections;
++        connection :> productOwnership connect productManager to describeSystemIdeaForConnections.systemIdea;
+         action describeSystemIdea : Methods::DescribeSystemIdea :> submethods { @StepStatus; }
+         bind describeSystemIdea.systemArchitect = systemArchitect;
+ 
+-        connection :> responsibleFor connect productManager to defineSystemObjectives;
+-        connection :> supports connect systemArchitect to defineSystemObjectives;
+-        connection :> supports connect validationEngineer to defineSystemObjectives;
+-        connection :> productOwnership connect productManager to defineSystemObjectives.systemObjectives;
++        connection :> responsibleFor connect productManager to defineSystemObjectivesForConnections;
++        connection :> supports connect systemArchitect to defineSystemObjectivesForConnections;
++        connection :> supports connect validationEngineer to defineSystemObjectivesForConnections;
++        connection :> productOwnership connect productManager to defineSystemObjectivesForConnections.systemObjectives;
+         action defineSystemObjectives : Methods::DefineSystemObjectives :> submethods { @StepStatus; }
+         bind defineSystemObjectives.systemArchitect = systemArchitect;
+         bind defineSystemObjectives.validationEngineer = validationEngineer;
+ 
+-        connection :> responsibleFor connect requirementsEngineer to specifySystem;
+-        connection :> supports connect systemArchitect to specifySystem;
+-        connection :> supports connect verificationEngineer to specifySystem;
+-        connection :> productOwnership connect requirementsEngineer to specifySystem.systemSpecification;
+-        connection :> productOwnership connect verificationEngineer to specifySystem.verificationSpecification;
++        connection :> responsibleFor connect requirementsEngineer to specifySystemForConnections;
++        connection :> supports connect systemArchitect to specifySystemForConnections;
++        connection :> supports connect verificationEngineer to specifySystemForConnections;
++        connection :> productOwnership connect requirementsEngineer to specifySystemForConnections.systemSpecification;
++        connection :> productOwnership connect verificationEngineer to specifySystemForConnections.verificationSpecification;
+         action specifySystem : Methods::SpecifySystem :> submethods { @StepStatus; }
+         bind specifySystem.verificationEngineer = verificationEngineer;
+         bind specifySystem.systemArchitect = systemArchitect;
+ 
+-        connection :> responsibleFor connect systemArchitect to modelSolutionArchitecture;
+-        connection :> supports connect designEngineer to modelSolutionArchitecture;
+-        connection :> productOwnership connect systemArchitect to modelSolutionArchitecture.functionalArchitecture;
+-        connection :> productOwnership connect systemArchitect to modelSolutionArchitecture.logicalArchitecture;
+-        connection :> productOwnership connect systemArchitect to modelSolutionArchitecture.productArchitecture;
++        connection :> responsibleFor connect systemArchitect to modelSolutionArchitectureForConnections;
++        connection :> supports connect designEngineer to modelSolutionArchitectureForConnections;
++        connection :> productOwnership connect systemArchitect to modelSolutionArchitectureForConnections.functionalArchitecture;
++        connection :> productOwnership connect systemArchitect to modelSolutionArchitectureForConnections.logicalArchitecture;
++        connection :> productOwnership connect systemArchitect to modelSolutionArchitectureForConnections.productArchitecture;
+         action modelSolutionArchitecture : Methods::ModelSolutionArchitecture :> submethods { @StepStatus; }
+         bind modelSolutionArchitecture.designEngineer = designEngineer;
+ 
+-        connection :> responsibleFor connect systemArchitect to modelSubProject;
+-        connection :> supports connect projectManager to modelSubProject;
+-        connection :> supports connect requirementsEngineer to modelSubProject;
+-        connection :> productOwnership connect projectManager to modelSubProject.subProject;
+-        connection :> productOwnership connect systemArchitect to modelSubProject.requirementFlowDown;
++        connection :> responsibleFor connect systemArchitect to modelSubProjectForConnections;
++        connection :> supports connect projectManager to modelSubProjectForConnections;
++        connection :> supports connect requirementsEngineer to modelSubProjectForConnections;
++        connection :> productOwnership connect projectManager to modelSubProjectForConnections.subProject;
++        connection :> productOwnership connect systemArchitect to modelSubProjectForConnections.requirementFlowDown;
+         action modelSubProject : Methods::ModelSubProject :> submethods { @StepStatus; }
+         bind modelSubProject.projectManager = projectManager;
+         bind modelSubProject.requirementsEngineer = requirementsEngineer;
+ 
+-        connection :> responsibleFor connect systemArchitect to integrateSubProjects;
+-        connection :> supports connect integrationEngineer to integrateSubProjects;
+-        connection :> productOwnership connect systemArchitect to integrateSubProjects.productArchitecture;
++        connection :> responsibleFor connect systemArchitect to integrateSubProjectsForConnections;
++        connection :> supports connect integrationEngineer to integrateSubProjectsForConnections;
++        connection :> productOwnership connect systemArchitect to integrateSubProjectsForConnections.productArchitecture;
+         action integrateSubProjects : Methods::IntegrateSubProjects :> submethods { @StepStatus; }
+         bind integrateSubProjects.integrationEngineer = integrationEngineer;
+ 
+-        connection :> responsibleFor connect verificationEngineer to specifyVerificationContext;
+-        connection :> supports connect systemArchitect to specifyVerificationContext;
+-        connection :> supports connect testEngineer to specifyVerificationContext;
+-        connection :> supports connect validationEngineer to specifyVerificationContext;
+-        connection :> productOwnership connect verificationEngineer to specifyVerificationContext.verificationSpecification;
++        connection :> responsibleFor connect verificationEngineer to specifyVerificationContextForConnections;
++        connection :> supports connect systemArchitect to specifyVerificationContextForConnections;
++        connection :> supports connect testEngineer to specifyVerificationContextForConnections;
++        connection :> supports connect validationEngineer to specifyVerificationContextForConnections;
++        connection :> productOwnership connect verificationEngineer to specifyVerificationContextForConnections.verificationSpecification;
+         action specifyVerificationContext : Methods::SpecifyVerificationContext :> submethods { @StepStatus; }
+         bind specifyVerificationContext.systemArchitect = systemArchitect;
+         bind specifyVerificationContext.testEngineer = testEngineer;
+         bind specifyVerificationContext.validationEngineer = validationEngineer;
+ 
+-        connection :> responsibleFor connect testEngineer to performVerification;
+-        connection :> supports connect verificationEngineer to performVerification;
+-        connection :> productOwnership connect testEngineer to performVerification.verificationReports;
++        connection :> responsibleFor connect testEngineer to performVerificationForConnections;
++        connection :> supports connect verificationEngineer to performVerificationForConnections;
++        connection :> productOwnership connect testEngineer to performVerificationForConnections.verificationReports;
+         action performVerification : Methods::PerformVerification :> submethods { @StepStatus; }
+         bind performVerification.verificationEngineer = verificationEngineer;
+ 
+         // No succession: performed for any architecture decision with alternatives.
+-        connection :> responsibleFor connect systemArchitect to specifyTradeStudy;
+-        connection :> supports connect systemAnalyst to specifyTradeStudy;
+-        connection :> productOwnership connect systemArchitect to specifyTradeStudy.tradeStudyReport;
++        connection :> responsibleFor connect systemArchitect to specifyTradeStudyForConnections;
++        connection :> supports connect systemAnalyst to specifyTradeStudyForConnections;
++        connection :> productOwnership connect systemArchitect to specifyTradeStudyForConnections.tradeStudyReport;
+         action specifyTradeStudy : Methods::SpecifyTradeStudy [0..*] :> submethods { @StepStatus; }
+         bind specifyTradeStudy.systemAnalyst = systemAnalyst;
+         view sysmodMapView :> views, setupProject.sysmodMapView {
+@@ -992,9 +1015,12 @@
+             ref part verificationEngineer : ISO15288Processes::Stakeholders::VerificationEngineer :> additionalPerformers {
+                 doc /* The verification engineer, who is responsible for the verification cases and supports the system requirements. */
+             }
+-            connection :> responsibleFor connect verificationEngineer to specifyVerificationCases;
+-            connection :> supports connect primaryPerformer to specifyVerificationCases;
+-            connection :> supports connect verificationEngineer to specifySystemRequirements;
++            private derived ref action specifyVerificationCasesForConnections[*] : MBSEMethodology::Method = specifyVerificationCases;
++            private derived ref action specifySystemRequirementsForConnections[*] : MBSEMethodology::Method = specifySystemRequirements;
++
++            connection :> responsibleFor connect verificationEngineer to specifyVerificationCasesForConnections;
++            connection :> supports connect primaryPerformer to specifyVerificationCasesForConnections;
++            connection :> supports connect verificationEngineer to specifySystemRequirementsForConnections;
+ 
+             first start then modelSpecificationContext;
+             first [0..1]modelSpecificationContext then [0..1]identifyUseCases;
+@@ -1132,7 +1158,9 @@
+             ref part designEngineer : ISO15288Processes::Stakeholders::DesignEngineer :> additionalPerformers {
+                 doc /* The design engineer, who supports the modeling of the product architecture. */
+             }
+-            connection :> supports connect designEngineer to modelProductArchitecture;
++            private derived ref action modelProductArchitectureForConnections[*] : MBSEMethodology::Method = modelProductArchitecture;
++
++            connection :> supports connect designEngineer to modelProductArchitectureForConnections;
+ 
+             first start then [0..1]modelFunctionalArchitecture;
+             first [0..1]modelFunctionalArchitecture then [0..1]modelLogicalArchitecture;
+@@ -2318,7 +2346,7 @@
+     }
+     attribute def Percentage :> ScalarValues::Real {
+         doc /* A fraction between 0.0 (0 %) and 1.0 (100 %). */
+-        assert constraint { that >= 0.0 and that <= 1.0 }
++        ref assert constraint { that >= 0.0 and that <= 1.0 }
+     }
+     metadata def StepStatus {
+         doc /* The status and progress of a SYSMOD step (an action usage) in a project, e.g., for the SYSMOD Map. */

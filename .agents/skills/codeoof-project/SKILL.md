@@ -5,23 +5,28 @@ description: Apply or review the CodeOOf Engineering Framework for one engineeri
 
 # CodeOOf project workflow
 
+This optional adapter uses the project's local adopted framework. It needs no personal guidance
+repository, global skill or live modeling service. The same workflow can be performed by hand.
+
 1. Start at the target project's root. Read its `AGENTS.md` and adoption record, usually
-   `docs/framework-adoption.md`. Identify the authorized scope, full framework revision, selected
-   profiles and project check. Verify the managed files against the declared lock. If the record,
-   selected files or hashes are missing or inconsistent, report the gap and stop applying that
-   baseline. For a requested first adoption, propose one slice using `docs/quick-start.md` and
-   `templates/adoption.md` from the reviewed framework release supplied for the task. Ask for the
-   source location if needed. Follow the project's approved adoption procedure when it has one.
+   `docs/framework-adoption.md`. Identify authorized scope, full framework revision, selected
+   profiles and project check. Verify managed file hashes and the actual path inventory against
+   the declared lock. If the record, files or hashes are inconsistent, report the gap and stop
+   applying that baseline. For a requested first adoption, propose one slice using
+   `docs/quick-start.md` and `templates/adoption.md` from the reviewed public source supplied for
+   the task. Follow the project's approved adoption procedure when it has one.
 2. Read the pinned core, selected profiles and verification guide from the project's snapshot.
-   Identify one observable outcome and the owning contract. For modeled scope, inspect the affected
+   Identify one observable outcome and the owning contract. For modeled scope, inspect affected
    native SysML files and imports. Trace their obligations through the owning code or infrastructure,
    changed consumers and verification. Ask the owner to resolve material changes to accepted intent.
 3. Carry the authorized change through the affected paths. Run the project's declared native
-   validation where applicable and the relevant project gate. Report the newest result, scope and
-   any failed, missing, skipped, blocked or stale evidence against the accepted outcome.
-4. For a review or framework update, compare the selected guidance and check requirements with the
-   accepted pin. Preview the managed-file diff and surface drift for resolution before replacement.
-   Leave project-authored inputs and acceptance decisions with their owners.
+   validation where applicable and relevant project gate. Report the newest result, tested scope
+   and any failed, missing, skipped, blocked or stale evidence against the accepted outcome.
+4. For a review or framework update, compare selected guidance and check requirements with the
+   accepted pin. Preview the managed-file diff and surface modified, missing, extra or symlinked
+   paths for resolution before replacement. Leave project-authored inputs and acceptance decisions
+   with their owners. Use the reviewed rollback baseline if an update cannot be completed.
 
-Framework guidance and the skill are versioned with the project. Apply local policy, including
-review and release permissions, from the project instructions.
+Framework guidance and this adapter are versioned with the project. Apply local policy, including
+review, signing and release permissions, from the project instructions. Do not install guidance,
+change a consumer baseline or publish code merely because this adapter is available.

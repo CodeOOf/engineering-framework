@@ -1,6 +1,6 @@
 # Standards and method tailoring
 
-Checked 2026-12-05 against the primary sources below. This is a practical, topic-level tailoring based on
+Reference status rechecked 2026-12-10 against the primary sources below. This is a practical, topic-level tailoring based on
 published abstracts, status pages and publicly available guidance. Licensed ISO/IEEE texts were not
 obtained or audited clause by clause. No formal compliance, certification or complete coverage is claimed.
 
@@ -24,6 +24,22 @@ substituted for the final 1.1 baseline. Recheck status before each framework min
 SYSMOD's library repository identifies Apache-2.0 [10]. No library, AI prompts, book text or standard
 text is copied into this foundation. Native library adoption requires exact version, rights review,
 full import validation and semantic checks. The present process uses original tailored guidance.
+
+## Optional native methodology intake
+
+For the v0.2.0 guidance scope, the [native MBSE conventions](native-mbse.md) distinguish native
+actor/stakeholder memberships, context-relative methodology labels and graphical presentation.
+The [optional SYSMOD lock](../libraries/sysmod/lock.json) identifies release 5.1.8 at full source
+`34866a076ec17e7afc4607854562b041160b7226`, its three-file native dependency closure and Apache-2.0
+license. The upstream commit is unsigned; the lock supplies independently checked file hashes.
+Its metamodel declaration and absent upstream checksums do not prove compatibility. View definitions
+are now in `SYSMODMethodology`; the views website is an evolving, separately versioned explanation.
+
+Native validation, metadata/binding semantics, view selection, notation, exchange and conformance
+are separate claims. The lock is candidate intake data, not library or consumer approval. Library
+distribution must preserve the license, relevant source notices, modified-file notices where needed,
+and applicable NOTICE material if supplied. Book, website, editor and AI-prompt rights are separate.
+The guidance payload includes no upstream model source, prompt library or licensed standards text.
 
 Agile MBSE, Architecture as Code and Roadmap as Code describe the working approach here: small connected
 iterations, versioned engineering sources, reproducible derived views and issue-linked release intent.

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "record_id": "SYSMOD-Q-2026-12-10-002-PUBLIC-1",
+  "source_record_id": "SYSMOD-Q-2026-12-10-002",
+  "form": "sanitized_public_summary_not_original_raw_report",
+  "summary_date": "2026-12-10",
+  "source_record_sha256": "9d9f96ff9e8b7d18725e908097542c56454f09476fb15c892cb5306ac1953a1e",
+  "raw_evidence": "Original record and raw artifacts retained outside the public source tree; no private location or consumer evidence is required to use this framework",
+  "upstream": {
+    "repository": "https://github.com/MBSE4U/sysmod-sysmlv2",
+    "release": "5.1.8",
+    "commit": "34866a076ec17e7afc4607854562b041160b7226",
+    "license": "Apache-2.0",
+    "source_sha256": {
+      "SYSMOD.sysml": "daf74cedded49250f1d6334e21708dd98127aca73c536d07176ce6d27e90fe46",
+      "MBSEMethodology.sysml": "519c8ce1abe818bf4652dce40f070831e63dad8190d400e7c21ec6bda5be442d",
+      "SYSMODMethodology.sysml": "f18cc87df2a939ecb22c12dfaa8fc34dca3ee1581edc3193a00c90aae0a71cb4"
+    }
+  },
+  "outcome": {
+    "status": "completed_upstream_failed",
+    "upstream_closure": {
+      "completed": true,
+      "files_checked": 3,
+      "errors": 76,
+      "warnings": 17,
+      "seconds": 69.773
+    },
+    "diagnostic_codes": {
+      "validateConnectorTypeFeaturing": 75,
+      "validateConnectorRelatedFeatures": 1,
+      "validateOperatorExpressionCastConformance": 17
+    },
+    "tool_baseline": {
+      "SkyView_source": "408ccca048d581c71ba93156f651f25a9a08e01b",
+      "SkyView_executable_sha256": "468dc62853ce7fee0c93b9e86fadb46a768666240b226272acede392a2baba12",
+      "SkyView_build": "Clean source; reported v0.13.0 Unofficial, not a released product baseline",
+      "Pilot_version": "0.59.0",
+      "Pilot_commit": "20897e3122f2c2f8b29389745f0caaaeb7c6e21a",
+      "standards_release": "2026-04",
+      "specification": "SysML 2.0 / KerML 1.0",
+      "standards_source": "9baca5908ca28b53da085de69336fde48420ea8f",
+      "kernel_jar_sha256": "2e09b13aec0a5c0d5e32f241bf7633edbe40a526f54add7ee369964ced4e8abb",
+      "installed_library_file_count": 117,
+      "Java": "Red Hat OpenJDK 21.0.13.1"
+    },
+    "native_controls": "Independent positive/refusal/corrected and decisive connector controls matched expected verdicts",
+    "timeout": "Did not recur; no causal implementation fix established"
+  },
+  "rerun_for_public_summary": false,
+  "prior_outcomes_preserved": true
+}

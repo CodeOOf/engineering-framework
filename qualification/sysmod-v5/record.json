@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "record_id": "SYSMOD-Q-2026-12-10-005-PUBLIC-1",
+  "source_record_id": "SYSMOD-Q-2026-12-10-005",
+  "form": "sanitized_public_summary_not_original_raw_report",
+  "summary_date": "2026-12-10",
+  "source_record_sha256": "6e63ba82eeb1078350522741d2f955be244704cdaf13e4be8fa47d42d826b8dd",
+  "raw_evidence": "Original record and raw artifacts retained outside the public source tree; no private location or consumer evidence is required to use this framework",
+  "upstream": {
+    "repository": "https://github.com/MBSE4U/sysmod-sysmlv2",
+    "release": "5.1.8",
+    "commit": "34866a076ec17e7afc4607854562b041160b7226",
+    "license": "Apache-2.0",
+    "source_sha256": {
+      "SYSMOD.sysml": "daf74cedded49250f1d6334e21708dd98127aca73c536d07176ce6d27e90fe46",
+      "MBSEMethodology.sysml": "519c8ce1abe818bf4652dce40f070831e63dad8190d400e7c21ec6bda5be442d",
+      "SYSMODMethodology.sysml": "f18cc87df2a939ecb22c12dfaa8fc34dca3ee1581edc3193a00c90aae0a71cb4"
+    }
+  },
+  "outcome": {
+    "status": "both_implemented_static_gates_passed_with_visible_warnings",
+    "candidate_id": "sysmod-5.1.8-codeoof-native-002",
+    "tool_baseline": {
+      "SkyView_source": "408ccca048d581c71ba93156f651f25a9a08e01b",
+      "SkyView_executable_sha256": "468dc62853ce7fee0c93b9e86fadb46a768666240b226272acede392a2baba12",
+      "SkyView_build": "Clean source; reported v0.13.0 Unofficial, not a released product baseline",
+      "Pilot_version": "0.59.0",
+      "Pilot_commit": "20897e3122f2c2f8b29389745f0caaaeb7c6e21a",
+      "standards_release": "2026-04",
+      "specification": "SysML 2.0 / KerML 1.0",
+      "standards_source": "9baca5908ca28b53da085de69336fde48420ea8f",
+      "kernel_jar_sha256": "2e09b13aec0a5c0d5e32f241bf7633edbe40a526f54add7ee369964ced4e8abb",
+      "installed_library_file_count": 117,
+      "Java": "Red Hat OpenJDK 21.0.13.1"
+    },
+    "direct_Pilot": {
+      "mode": "CheckMode.ALL",
+      "files_checked": 3,
+      "exit": 0,
+      "errors": 0,
+      "warnings": 17,
+      "seconds": 93.917951,
+      "report_sha256": "a18ec01ca83e513b88359748e1cc8a4688a8005e88bf61c855c85aa21b0aae00"
+    },
+    "full_SkyView": {
+      "files_checked": 3,
+      "exit": 0,
+      "errors": 0,
+      "warnings": 17,
+      "official_library_findings": 0,
+      "seconds": 91.848298,
+      "report_sha256": "88273253f8ee6dfdab0274428ab963f228d6a9126c2ad881a6dce459c94eea33"
+    },
+    "independent_report_parity": "Both raw report digests match the separate application-side runs",
+    "candidate_manifest": "candidates/native-002/manifest.json",
+    "semantic_review": {
+      "assertions": "Both remain non-negated asserted invariants with the same predicates, native operands, owners, types and inherited uses",
+      "source_delta_from_connector_candidate": "Two ref prefixes before assert constraint plus modification notices",
+      "controls": "Composite assertions reproduce the findings; referential/scalar controls pass; genuine composite-part negatives remain refused",
+      "unasserted_control": "An ordinary referential constraint passes lint but fails the separate assertion-preservation guard",
+      "range_evaluation": "Reduced inputs -0.01, 0, 0.37, 1, 1.01 gave false,true,true,true,false for both predicates",
+      "range_limit": "Percentage evaluation explicitly supplied the native that referent; automatic runtime binding or full invariant enforcement was not proved"
+    },
+    "warnings": {
+      "count": 17,
+      "resolved": 0,
+      "waived": 0,
+      "introduced_by_fix": 0,
+      "ledger": "warnings-005.json",
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claims"
+    },
+    "full_library_qualification": "incomplete",
+    "native_view_execution_qualified": false,
+    "runtime_invariant_enforcement_qualified": false,
+    "API_exchange_qualified": false,
+    "consumer_adoption_approved": false,
+    "claim_limit": "Exact source passed the two pinned implemented static gates. No full language/method conformance, native view execution, runtime safety or adoption/release approval follows."
+  },
+  "rerun_for_public_summary": false,
+  "prior_outcomes_preserved": true
+}

@@ -1,0 +1,36 @@
+--- a/SYSMOD.sysml
++++ b/SYSMOD.sysml
+@@ -1,3 +1,6 @@
++// Modified by CodeOOf on 2026-12-10 for an unapproved Engineering Framework candidate.
++// Modified Assessment::scoreRange to make the existing assertion referential.
++
+ library package SYSMOD {
+     doc
+     /* 
+@@ -580,7 +583,7 @@
+         attribute weightedScore : ScalarValues::Real = weight * score {
+             doc /* The contribution of this assessment to the evaluation of the alternative. */
+         }
+-        assert constraint scoreRange {
++        ref assert constraint scoreRange {
+             doc /* The score is a degree between 0.0 and 1.0. */
+             score >= 0.0 and score <= 1.0
+         }
+--- a/SYSMODMethodology.sysml
++++ b/SYSMODMethodology.sysml
+@@ -1,3 +1,6 @@
++// Modified by CodeOOf on 2026-12-10 for an unapproved Engineering Framework candidate.
++// Modified the Percentage range assertion to make it referential.
++
+ // Derived from SYSMOD 5.1.8 for an unapproved Engineering Framework qualification candidate.
+ // Modified 2026-12-10. Modified connector endpoint bindings for process and method relationships.
+ 
+@@ -2343,7 +2346,7 @@
+     }
+     attribute def Percentage :> ScalarValues::Real {
+         doc /* A fraction between 0.0 (0 %) and 1.0 (100 %). */
+-        assert constraint { that >= 0.0 and that <= 1.0 }
++        ref assert constraint { that >= 0.0 and that <= 1.0 }
+     }
+     metadata def StepStatus {
+         doc /* The status and progress of a SYSMOD step (an action usage) in a project, e.g., for the SYSMOD Map. */

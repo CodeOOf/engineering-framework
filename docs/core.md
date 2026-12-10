@@ -66,8 +66,12 @@ supported constructs, pinned tools, conflict detection and protected project inp
 against their originating baseline. Preview and review changes; reject ambiguous mappings and drift.
 Regenerate only owned output paths. Prove a meaningful contract change through consumers and checks.
 
+Modeling tool limitations shall not redefine authoritative system semantics. Preserve the modeled
+meaning and record unsupported constructs or notation as tool limitations; do not invent replacement
+semantics to obtain a picture. See the [native MBSE conventions](native-mbse.md).
+
 Native parser acceptance, semantic correctness, source preservation, view fidelity, generated-output
-reproducibility and implemented behavior are separate claims. SkyView is the primary modeling environment;
+reproducibility and implemented behavior are separate claims. SkyView is a reference modeling environment; adopting projects select and qualify their tools.
 Git remains the accepted project baseline. A live server, diagram or trace is not proof of synchronization.
 
 ## Tailoring

@@ -18,6 +18,13 @@
     "templates/README.md": "templates/README.md",
     "templates/adoption.md": "templates/adoption.md",
     "templates/decision.md": "templates/decision.md",
-    "templates/verification.md": "templates/verification.md"
+    "templates/verification.md": "templates/verification.md",
+    "docs/native-mbse.md": "docs/native-mbse.md",
+    "libraries/sysmod/lock.json": "libraries/sysmod/lock.json",
+    "LICENSE": "LICENSE",
+    "RIGHTS.md": "RIGHTS.md",
+    "THIRD_PARTY_NOTICES.md": "THIRD_PARTY_NOTICES.md",
+    "docs/adoption.md": "docs/adoption.md",
+    "distribution/README.md": "distribution/README.md"
   }
 }

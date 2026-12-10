@@ -14,6 +14,8 @@ import unicodedata
 from pathlib import Path, PurePosixPath
 from urllib.parse import unquote, urlsplit
 
+from publication import source_findings
+
 
 IGNORED = {".git", "__pycache__", ".venv", "node_modules", "artifacts"}
 REPOSITORY = "CodeOOf/engineering-framework"
@@ -176,6 +178,9 @@ def report_errors(errors):
 def check(root: Path, tag: str | None = None, *, docs_only: bool = False) -> int:
     errors = []
     fail = errors.append
+    errors.extend(source_findings(root))
+    if errors:
+        return report_errors(errors)
     files = sorted(p for p in foundation_files(root) if p.is_file())
     doc_count, link_count = check_documents(root, files, fail)
     if docs_only:
@@ -292,7 +297,7 @@ def check(root: Path, tag: str | None = None, *, docs_only: bool = False) -> int
                 continue
             lowered = value.lower()
             forbidden = {".env", "credentials", "secrets", "id_rsa", "id_ed25519"}
-            if lowered.startswith("docs/research/") or lowered == "docs/establishment.md" or any(p.lower() in forbidden for p in parts) or lowered.endswith((".pem", ".key", ".pfx", ".p12")):
+            if lowered.startswith(("docs/research/", "qualification/", "artifacts/")) or lowered == "docs/establishment.md" or any(p.lower() in forbidden for p in parts) or lowered.endswith((".pem", ".key", ".pfx", ".p12")):
                 fail(f"distribution/files.json: restricted export path {value}")
             if lowered in seen:
                 fail(f"distribution/files.json: duplicate path {value}")

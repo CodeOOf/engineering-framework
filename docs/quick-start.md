@@ -1,88 +1,88 @@
 # Start with one project change
 
-Use the CodeOOf method in a repository you own or maintain. For a first infrastructure slice,
-model how an operator restores one test file. The restore passes when the recovered file matches
-the original checksum. Keep production credentials and data out of the rehearsal.
+Use the CodeOOf method in a repository you own or maintain. Select one observable outcome, preserve
+existing practices and record only the guidance you adopt. This path works by hand without an agent,
+private repository, credentials or running modeling service.
 
-To explore the modeling workflow first, open SkyView's [Starter system example][starter] and
-duplicate it into an editable project. The [SkyView quick start][skyview] covers setup.
-The lock commands below use the standard GNU tools available on Linux.
+For an isolated rehearsal, use the public source checkout's
+[standalone example](https://github.com/CodeOOf/engineering-framework/tree/main/examples/standalone).
+It uses synthetic file recovery and checks the recovered bytes against the original checksum. Run
+its documented command before adapting that example to a real project.
 
 ## Set up the project
 
-1. **Pick the slice and profiles.** Use [systems](../profiles/systems.md) for connected architecture,
-   [infrastructure](../profiles/infrastructure.md) for provisioning or operations, and
-   [software](../profiles/software.md) for application changes. Start with systems and infrastructure
-   for the restore example.
-2. **Copy the selected guidance.** Use a reviewed framework release with an approved license.
-   In that release checkout, use `git rev-parse HEAD` to confirm the full commit against the release
-   record. In your project, create `.engineering/framework/`. Copy
-   `docs/core.md`, `docs/standards.md`, `docs/verification.md` and your selected profile files
-   under it, keeping their relative paths. Include the release's `LICENSE` and applicable notices.
-   For a private bundle, use its approved adoption procedure and manifest.
-3. **Record the baseline.** Create `docs/framework-adoption.md` from the
-   [adoption template](../templates/adoption.md). Fill in scope, owner, source, tag, full commit,
-   selected files, tool pins and the project's local and CI checks. Merge the
-   [agent entry point](../templates/AGENTS.md) into your root `AGENTS.md`. Name the adoption
-   record, the selected core/profile paths and the command that checks the project.
-4. **Add the skill if you use Codex.** Copy the
-   [`codeoof-project` folder](../.agents/skills/codeoof-project/SKILL.md) into your project's
-   `.agents/skills/` from the same baseline. Keep any existing skill contents for review before
-   replacing them.
+Use Linux with Git and GNU checksum tools for the commands below. A source checkout's foundation
+checks require Python 3.11 or later. A consuming project uses its own implementation tools and checks.
 
-Create the managed-file lock from the root of your project after reviewing the copies.
-Check that the managed files are regular files and that the files and their parent directories
-contain no symlinks.
+1. **Pick the slice and profiles.** State the outcome, boundaries and owner. Use
+   [systems](../profiles/systems.md) for connected architecture,
+   [infrastructure](../profiles/infrastructure.md) for provisioning or operations, and
+   [software](../profiles/software.md) for application changes. Select only applicable profiles.
+2. **Select the baseline.** Use a reviewed framework release and verify its full source commit
+   against its release record. v0.2.0 preparation is an unreleased candidate until the signed source,
+   tag, hosted checks and publication are verified. Do not treat a working tree or floating branch
+   as a released baseline. Review [rights](../RIGHTS.md) for historical v0.1.0 terms.
+3. **Copy the guidance.** In your project, create `.engineering/framework/`. From the reviewed
+   baseline, copy `docs/core.md`, `docs/native-mbse.md`, `docs/standards.md`,
+   `docs/verification.md`, `libraries/sysmod/lock.json` and the selected profile files,
+   preserving their relative paths. Include `LICENSE`, `RIGHTS.md` and
+   `THIRD_PARTY_NOTICES.md`. The library lock is intake information, not an installed dependency.
+4. **Record the scope.** Create `docs/framework-adoption.md` from the
+   [adoption template](../templates/adoption.md). Fill in owner, scope, source tag/full commit,
+   selected paths, license/notices and the project's local and CI checks. Keep project extensions
+   outside the copied guidance. Follow the [adoption procedure](adoption.md) for the full selection,
+   review and update contract.
+5. **Choose agent integration if needed.** The method works without `AGENTS.md` or a skill.
+   For an agent-enabled project, merge the [entry-point template](../templates/AGENTS.md) into the
+   project's own instructions. Codex users may also copy the
+   [`codeoof-project` folder](../.agents/skills/codeoof-project/SKILL.md) into
+   `.agents/skills/` from the same baseline. Review existing contents before adding or replacing it.
+
+From the project root, check that the managed files are regular files and that neither the files nor
+their parent directories are symlinks. Review the selected paths, then create the checksum lock:
 
 ```sh
 find .engineering/framework -type f -print0 | sort -z | xargs -0 sha256sum > .engineering/framework.sha256
 ```
 
-If you copied the skill, add its hash from the same directory.
+If you copied the optional skill, add its hash from the same directory:
 
 ```sh
 sha256sum .agents/skills/codeoof-project/SKILL.md >> .engineering/framework.sha256
 ```
 
-For review, run `sha256sum --strict -c .engineering/framework.sha256` from the project root.
-Compare the paths in the lock to the reviewed selection. Commit the lock with the adoption record.
+Run `sha256sum --strict -c .engineering/framework.sha256` from the project root. Compare the lock's
+paths to the reviewed selection as well as checking their hashes; a checksum command alone does not
+detect unlisted extra files. Review and commit the adoption record, selected files and lock together.
 
-If you use Codex, open a fresh session at your project root and select `$codeoof-project`.
-Check that it can name the adoption record, selected revision and verification command.
-The project instructions also work without the skill.
+If you use Codex, open a fresh session at the project root and select `$codeoof-project`. Check that it
+can identify the local adoption record, selected revision and verification command. No personal skill
+installation is required.
 
-## Model, implement and check
+## Design, implement and check
 
-| Project path | What goes there |
-| --- | --- |
-| `architecture/README.md` | Start at System Overall and link to focused subsystem views. |
-| `architecture/models/` | Accepted native SysML v2, organized by system and subsystem ownership. |
-| `architecture/generated/` | Derived SVGs and Markdown matrices, with the same ownership structure. |
-| Existing code, infrastructure and test paths | Implementation, configuration and project-owned checks. |
+1. **Describe the expected behavior.** Start from the project's accepted contract. For the recovery
+   example, state which test file is restored and require a matching checksum. Model the affected scope
+   when a native model is its accepted owner; a profile selection does not authorize an unrelated
+   architecture migration.
+2. **Validate the adopted design.** For native SysML v2, pin a supported native parser and its libraries,
+   validate the complete affected sources/imports and review meaning. Choose a suitable tool, such as
+   [SkyView](https://github.com/Rexus/SkyView), for the project's actual constructs. Parser acceptance,
+   view fidelity and executed behavior are separate checks. No optional methodology library becomes
+   qualified merely because this guidance references it.
+3. **Implement and exercise it.** Make the smallest change that satisfies the accepted scenario. Run
+   the same project-owned gate locally and in CI. Record the newest result, source/input/tool pins,
+   scope and remaining gaps. Obtain acceptance against the design and evidence.
 
-1. **Describe the expected behavior.** In SkyView, model the operator, backup and restore path
-   and the checksum criterion. Keep the affected native model in Git. Review proposed SkyView
-   edits against the accepted baseline before incorporating them.
-2. **Check the model.** Pin the SkyView release and native checker in the project. Validate the
-   affected model and imports using the [native validation guide][native]. Review whether the
-   model expresses the intended behavior, then derive the views you need.
-3. **Implement and exercise it.** Make the smallest change that satisfies the accepted scenario.
-   Run the same project-owned check locally and in CI. For the example, restore the test file and
-   compare its checksum. Record the newest result, revision, inputs and environment. Decide on
-   acceptance after reviewing both the design and the evidence.
+For a modeled project, keep native sources under `architecture/models/` and derived views under
+`architecture/generated/`, organized by the owning system/subsystem. Preserve existing source
+organization until a bounded migration is authorized. The framework supplies method and review
+criteria; the project's validators and checks supply evidence.
 
-For a Codex rehearsal, ask it to read the adoption record and model and propose the restore
-change with its check before editing. The framework supplies instructions and review criteria.
-The native validator and project checks supply evidence.
+## Update or roll back
 
-## Revise the framework baseline
-
-Check the current lock, then compare the old and new selected paths and bytes. Resolve missing
-or edited managed files, links and unexpected files before replacement. Keep project-specific
-instructions outside the snapshot. Review the new release, update the selected files, lock and
-adoption record together, and run the project checks. To roll back, revert that adoption change
-in Git and rerun the affected checks.
-
-[starter]: https://github.com/Rexus/SkyView/tree/v0.9.0/examples/starter
-[skyview]: https://github.com/Rexus/SkyView/blob/v0.9.0/README.md#quick-start
-[native]: https://github.com/Rexus/SkyView/blob/v0.9.0/docs/standards.md#run-locally
+Check the existing lock and actual managed path inventory before replacing anything. Resolve modified,
+missing, extra or symlinked paths explicitly. Review the selected new baseline and exact diff; update
+files, notices, lock and adoption record together. Keep the old reviewed snapshot in Git. To roll back,
+revert the adoption change and rerun the affected project checks. The
+[update procedure](adoption.md#adopt-update-and-roll-back) is manual; no installer is implied.

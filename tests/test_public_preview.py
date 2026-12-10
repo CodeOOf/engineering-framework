@@ -21,6 +21,9 @@ class PublicPreviewTests(unittest.TestCase):
         self.sources = {
             "distribution/public/README.md.in": b"# Public preview\n",
             "docs/core.md": b"# Shared guidance\n",
+            "LICENSE": b"synthetic MIT license\n",
+            "RIGHTS.md": b"# Synthetic rights\n",
+            "THIRD_PARTY_NOTICES.md": b"# Synthetic notices\n",
             "docs/research/private.md": b"# Private research\n",
             ".git/config": b"[core]\n",
         }
@@ -31,15 +34,17 @@ class PublicPreviewTests(unittest.TestCase):
         self.write_selection({"distribution/public/README.md.in": "README.md", "docs/core.md": "docs/core.md"})
 
     def write_selection(self, files):
+        files = {**{name: name for name in ("LICENSE", "RIGHTS.md", "THIRD_PARTY_NOTICES.md")}, **files}
         (self.root / "distribution/public-files.json").write_text(
             json.dumps({"schema": 1, "files": files}), encoding="utf-8")
 
     def test_preview_copies_only_selected_bytes_to_the_mapped_paths(self):
-        self.assertEqual(build_preview(self.root, self.output), 2)
+        self.assertEqual(build_preview(self.root, self.output), 5)
         self.assertEqual(
             {path.relative_to(self.output).as_posix(): path.read_bytes()
              for path in self.output.rglob("*") if path.is_file()},
-            {"README.md": self.sources["distribution/public/README.md.in"], "docs/core.md": self.sources["docs/core.md"]},
+            {"README.md": self.sources["distribution/public/README.md.in"], "docs/core.md": self.sources["docs/core.md"],
+             **{name: self.sources[name] for name in ("LICENSE", "RIGHTS.md", "THIRD_PARTY_NOTICES.md")}},
         )
 
     def test_existing_destination_is_unchanged(self):
@@ -91,6 +96,20 @@ class PublicPreviewTests(unittest.TestCase):
             return original_open(path, mode, *args, **kwargs)
 
         with patch.object(Path, "open", fail_second_write), self.assertRaisesRegex(OSError, "synthetic write failure"):
+            build_preview(self.root, self.output)
+        self.assertFalse(self.output.exists())
+
+    def test_missing_legal_file_is_refused_before_output(self):
+        (self.root / "distribution/public-files.json").write_text(
+            json.dumps({"schema": 1, "files": {"docs/core.md": "README.md"}}), encoding="utf-8")
+        with self.assertRaisesRegex(BundleError, "requires LICENSE"):
+            build_preview(self.root, self.output)
+        self.assertFalse(self.output.exists())
+
+    def test_leaking_selected_content_is_refused_before_output(self):
+        (self.root / "docs/core.md").write_text(
+            "C:" + "/Users/" + "synthetic-person/project", encoding="utf-8")
+        with self.assertRaisesRegex(BundleError, "personal machine"):
             build_preview(self.root, self.output)
         self.assertFalse(self.output.exists())
 

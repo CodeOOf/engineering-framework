@@ -1,12 +1,18 @@
 {
   "schema": 1,
   "files": [
+    "LICENSE",
+    "RIGHTS.md",
+    "THIRD_PARTY_NOTICES.md",
+    "docs/adoption.md",
+    "docs/quick-start.md",
+    ".agents/skills/codeoof-project/SKILL.md",
     ".github/ISSUE_TEMPLATE/change.yml",
     ".github/ISSUE_TEMPLATE/config.yml",
     ".github/pull_request_template.md",
-    "RIGHTS.md",
     "distribution/README.md",
     "docs/core.md",
+    "docs/native-mbse.md",
     "docs/standards.md",
     "docs/verification.md",
     "profiles/infrastructure.md",
@@ -16,6 +22,7 @@
     "templates/README.md",
     "templates/adoption.md",
     "templates/decision.md",
-    "templates/verification.md"
+    "templates/verification.md",
+    "libraries/sysmod/lock.json"
   ]
 }

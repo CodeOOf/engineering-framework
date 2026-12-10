@@ -7,6 +7,7 @@ or when connected architecture is needed to control implementation. Adopt one us
 
 - [Plan one increment](#plan-one-increment)
 - [Own the engineering meaning](#own-the-engineering-meaning)
+- [Native modeling conventions](#native-modeling-conventions)
 - [Connect realization and verification](#connect-realization-and-verification)
 - [Finish the increment](#finish-the-increment)
 
@@ -56,6 +57,22 @@ Qualification limited to the bounded sequential presentation in [SkyView #113](h
 does not establish advanced control-flow support. Qualify additional constructs separately, following
 [behavioural modelling #95](https://github.com/Rexus/SkyView/issues/95). Rendering a flow does not verify
 its behavior; native validation and product verification retain their separate evidence gates.
+
+## Native modeling conventions
+
+For the v0.2.0 guidance scope, use [native MBSE conventions](../docs/native-mbse.md) to identify the
+system of interest, distinguish its boundary from its context, and connect typed participants to
+native actor/stakeholder roles. Context composition is not automatically system composition; a
+methodology label is not automatically a native actor membership or semantic type.
+
+The guide recommends system context, stakeholder needs, use cases, requirements, functional,
+logical and product architecture, and verification concerns. Use these for top-down navigation
+and bounded recursive refinement, not a mandatory sequence or diagram inventory. Black-box and
+white-box views preserve their subjects, shared identities and explicit refinement relationships.
+
+Prefer qualified upstream methodology constructs. The candidate [SYSMOD intake lock](../libraries/sysmod/lock.json)
+identifies an optional dependency; it does not install it or certify its tool support. Keep the
+released v0.1.0 guidance and existing consumer pins until a separately reviewed adoption/update.
 
 ## Connect realization and verification
 

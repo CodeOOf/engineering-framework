@@ -2,35 +2,50 @@
 
 ## Unreleased
 
+Future changes follow the reviewed v0.2.0 candidate.
+
+## 0.2.0
+
+Release candidate prepared 2026-12-10. This heading records intended content; no signed source,
+tag, hosted CI or release publication is asserted by version preparation.
+
 ### Added
 
-- Prepared a public source preview with a quick-start guide and an optional project-scoped Codex skill.
+- Public MIT licensing for CodeOOf's original framework, with retained third-party notices.
+- A self-contained manual adoption path and optional project-scoped Codex adapter.
+- Native MBSE context, participant/role, classification, view-selection and refinement guidance.
+- A standalone synthetic adoption rehearsal with managed-file checks, protected inputs and rollback.
+- Bounded current-tree publication checks alongside foundation and export safety checks.
+- Sanitized optional SYSMOD intake and qualification evidence that distinguishes original-source
+  failures, corrected-source static compatibility and unresolved executable-view limitations.
 
-### Clarified
+### Changed
 
-- Separate engineering concerns, native SysML meaning and tool presentations; prefer built-in SkyView
-  projections/scopes and reserve saved views and portable exports for a deliberate reader need.
+- Explicitly re-scope v0.2.0 from a named-consumer pilot to a reusable public foundation.
+  Consumer implementation pilots and advanced tool/view qualification remain open follow-ups.
+- Remove private-source summaries and personal-machine dependencies from the current public tree.
+- Separate current public source review from historical disclosure, signed release and adoption gates.
+- Include license and notices in public snapshots; no automatic adoption or updater is introduced.
+
+### Migration
+
+- Existing v0.1.0 snapshots and assets retain their historical terms and immutable identities.
+- Adopt v0.2.0 through a separately reviewed project change: select files/profiles, retain MIT and
+  third-party notices, compare source/hash locks, run project checks, and retain a rollback.
+- No consuming project, shared service, default toolchain or personal agent installation is updated.
 
 ## 0.1.0
 
-Preparation snapshot (2026-12-05): signed release commit, exact-revision hosted checks, tag and private
-publication are pending. The version heading records intended release content, not a publication receipt.
+Published 2026-12-05 under the original private CodeOOf distribution scope.
+See [historical release evidence](docs/releases/v0.1.0.md).
 
 ### Added
 
 - Common scenario-led engineering method, systems/software/infrastructure profiles and agent guidance.
 - Architecture/implementation ownership, current-evidence acceptance and change/release governance.
-- Security, commercial component intake and reserved-rights private CodeOOf distribution policy.
-- Engineering records, issue/PR templates, a pinned adoption contract and a 16-file private bundle.
-- Deterministic bundle export with per-file hashes, safe path checks and failure controls.
-- Foundation CI, roadmap generation and six capability groups across 13 issues and three milestones.
-- Read-only VERSION/changelog/release-tag consistency checks, informed by SkyView's release approach.
+- Security, component intake and reserved-rights private CodeOOf distribution policy.
+- Engineering records, templates, pinned manual adoption contract and deterministic private bundle.
+- Foundation CI, roadmap generation, hosted backlog and read-only version/tag consistency checks.
 
-### Clarified
-
-- Owner acceptance of the method, private CodeOOf distribution and manual controls for v0.1.0.
-- Separate pre-tag readiness, pre-publication verification and observed publication evidence.
-- Historical signed-foundation CI evidence remains distinct from pending release-commit evidence.
-
-Consumer adoption, live model-tool qualification, automated updates and public distribution follow
-later milestones. No consumer repository was changed and no standards compliance is claimed.
+Later releases do not rewrite the v0.1.0 source, tag or published assets. No formal standards
+compliance or consuming-project adoption follows from the historical foundation release.

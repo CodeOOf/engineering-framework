@@ -1,11 +1,12 @@
-# Review the public edition
+# Review public source and exports
 
-The public preview is the CodeOOf method, a quick-start path, reusable records and a project-scoped
-Codex skill. The [file selection](public-files.json) defines the proposed tree.
+The framework source repository is public. Review every source change, issue, release asset and
+export for public suitability. The [public file selection](public-files.json) creates a smaller
+reader-facing tree; it does not make excluded source files or Git history private.
 
-## Make a local preview
+## Prepare a local preview
 
-From the framework root in Linux, choose a new output directory under `artifacts/`.
+From the framework root in Linux, choose a new output directory under `artifacts/`:
 
 ```sh
 mkdir -p artifacts
@@ -13,22 +14,32 @@ python3 tools/public_preview.py artifacts/public-preview
 python3 tools/check.py --root artifacts/public-preview --docs-only
 ```
 
-Open the preview's `README.md` and walk the quick start. Check the file contents and paths for
-private links, implementation details and operational inputs. Validate the skill and project
-`AGENTS.md` in a fresh Codex session without personal guidance. Use a synthetic project to test
-the chosen model and check path.
+Open the preview's `README.md` and follow its quick start, manual adoption and update routes. Check
+selected content and source-only links. Original framework material must carry the approved
+[MIT license](../LICENSE), [rights boundary](../RIGHTS.md) and
+[third-party notices](../THIRD_PARTY_NOTICES.md).
 
-## Approve and publish
+## Review the whole publication
 
-1. Review the exact public tree and provenance with the rights owner. Agree on the copyright
-   holder and scoped grant. [MIT](https://opensource.org/license/mit) is proposed for original
-   framework content and permits copying and adaptation with the required notice.
-2. Put the approved license at the root of the public tree and retain applicable third-party
-   notices. SkyView is referenced as the architecture tool under its own
-   [MIT license](https://github.com/Rexus/SkyView/blob/v0.9.0/LICENSE).
-   The [standards register](../docs/standards.md) identifies the referenced methods and their terms.
-3. Start a new public repository from the reviewed tree with fresh history. After owner approval,
-   verify the public source revision, release and downloaded contents. Keep the private repository
-   and its issues, research, evidence and history private.
+1. Check both the source diff and exported trees. Exclude credentials, operational inputs, private
+   consumer details, personal machine paths and dependencies on personal agent installations.
+2. Keep raw confidential evidence outside the public source tree. Publish only reviewed summaries
+   bound to portable commands, public source identities and retained report hashes. An excluded
+   archive path is not a confidentiality control for the public repository.
+3. Exercise the [standalone synthetic example](../examples/standalone/README.md) with no personal
+   guidance or live tool service. Inspect the optional project adapter and retain a complete manual
+   path. The synthetic result does not qualify every real project, tool or modeling construct.
+4. Compare the bundle and public preview independently with their selections. Retain the license
+   and notices, check local links and verify the included quick start from the exported tree.
+5. Review the [v0.2.0 acceptance record](../docs/releases/v0.2.0.md). Publish only after the reviewed
+   signed source, hosted checks, immutable tag and release assets have been verified and accepted.
 
-The preview remains covered by the [current rights policy](../RIGHTS.md).
+## Preserve release and history evidence
+
+Keep historical release commits, tags and asset hashes unchanged. Record the current repository
+visibility separately from conditions observed at an earlier release.
+
+A forward cleanup does not remove previously published material from Git history, cached views,
+issue revisions or existing clones. The [security policy](../SECURITY.md) owns disclosure handling.
+Do not claim historical erasure from a passing source scan or export check. History changes require
+a separate coordinated decision; this review does not rewrite signed history.

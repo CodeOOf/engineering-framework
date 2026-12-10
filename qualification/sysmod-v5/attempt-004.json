@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "record_id": "SYSMOD-Q-2026-12-10-004-PUBLIC-1",
+  "source_record_id": "SYSMOD-Q-2026-12-10-004",
+  "form": "sanitized_public_summary_not_original_raw_report",
+  "summary_date": "2026-12-10",
+  "source_record_sha256": "adcb763b83609ffdf258940592b67fee84aee917fe46edf868548f7f1d0429c1",
+  "raw_evidence": "Original record and raw artifacts retained outside the public source tree; no private location or consumer evidence is required to use this framework",
+  "upstream": {
+    "repository": "https://github.com/MBSE4U/sysmod-sysmlv2",
+    "release": "5.1.8",
+    "commit": "34866a076ec17e7afc4607854562b041160b7226",
+    "license": "Apache-2.0",
+    "source_sha256": {
+      "SYSMOD.sysml": "daf74cedded49250f1d6334e21708dd98127aca73c536d07176ce6d27e90fe46",
+      "MBSEMethodology.sysml": "519c8ce1abe818bf4652dce40f070831e63dad8190d400e7c21ec6bda5be442d",
+      "SYSMODMethodology.sysml": "f18cc87df2a939ecb22c12dfaa8fc34dca3ee1581edc3193a00c90aae0a71cb4"
+    }
+  },
+  "outcome": {
+    "status": "connector_candidate_full_gate_failed",
+    "candidate_id": "sysmod-5.1.8-codeoof-connector-001",
+    "direct_Pilot": {
+      "status": "passed_implemented_static_subset",
+      "errors": 0,
+      "warnings": 17,
+      "seconds": 68.519692,
+      "report_sha256": "a81060bda8cce4289df022ebb1ace7d7102723df2e459c216cd545702126794a"
+    },
+    "full_SkyView": {
+      "status": "failed",
+      "supplemental_attribute_errors": 4,
+      "report_sha256": "77f94880e176379e8471caabb1fe4d9a9941cb461f2b74b3cac8cc606dbf00e9"
+    },
+    "candidate_manifest": "candidates/connector-001/manifest.json",
+    "claim_limit": "The direct Pilot pass does not replace the mandatory full lint failure"
+  },
+  "rerun_for_public_summary": false,
+  "prior_outcomes_preserved": true
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "decision_id": "SYSMOD-PUBLIC-BOUNDARY-2026-12-10",
+  "form": "sanitized_public_scope_decision",
+  "replaces_publication_of_original_decision_sha256": "34ff6f5efbf5299b439abf09e05188acdb48b961c1b24ccac8924dd9140d6766",
+  "optional_candidate": "sysmod-5.1.8-codeoof-native-002",
+  "static_verdict": "passed_declared_checks_with_17_visible_reviewed_warnings",
+  "complete_library_qualification": "incomplete",
+  "upstream_518": "Still failed on the tested strict toolchains; derivative is distinct",
+  "warnings": "All17 reviewed, unresolved for executable viewpoint claims; no waivers",
+  "record": "attempt-005.json",
+  "candidate_manifest": "candidates/native-002/manifest.json",
+  "framework_v020_scope": "Standalone public method, conventions and synthetic adoption; optional upstream library or derivative execution is not included in that capability",
+  "scope_change_effect": "Separating optional library research does not convert an incomplete tool, view, runtime or consumer pilot outcome to passed",
+  "framework_release_acceptance": "Owned by docs/releases/v0.2.0.md and its signed source/CI/tag/distribution gates",
+  "no_consumer_or_shared_service_changes": true
+}

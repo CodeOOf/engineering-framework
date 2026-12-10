@@ -1,16 +1,20 @@
 # CodeOOf Engineering Framework
 
-A lightweight way to connect design, implementation and verification in a small software, systems
-or infrastructure project. Use the method for one change at a time, or adapt its practices to your
-own workflow. [SkyView](https://github.com/Rexus/SkyView) is the reference tool for SysML v2 models.
+A reusable way to connect accepted intent, implementation and verification in a systems, software
+or infrastructure project. Adopt one useful scope and preserve your project's established practices.
 
-1. Follow the [quick start](docs/quick-start.md) for one project change.
-2. Read the [common core](docs/core.md) and choose a profile for the work.
-3. Use the [verification guide](docs/verification.md) to check the outcome before accepting it.
+1. Follow the [quick start](docs/quick-start.md) for a complete manual first-use path.
+2. Read the [common core](docs/core.md) and choose the applicable
+   [systems](profiles/systems.md), [software](profiles/software.md) or
+   [infrastructure](profiles/infrastructure.md) profiles.
+3. Use [versioned adoption and updates](docs/adoption.md) and the
+   [verification guide](docs/verification.md) to review the outcome.
 
-Codex can use the project’s `AGENTS.md` and the optional
-[`$codeoof-project` skill](.agents/skills/codeoof-project/SKILL.md). The same method works by hand.
-Your project owns its checks, tool versions and acceptance decisions.
+The method works without personal agents, private sources, credentials or a running modeling service.
+The optional [`$codeoof-project` adapter](.agents/skills/codeoof-project/SKILL.md) reads only your
+project's adopted guidance and check entry points. Your project owns its acceptance decisions.
 
-Use the [templates](templates/README.md) when a change needs a record. See
-[framework maintenance](AGENTS.md) when editing the framework itself.
+Use [templates](templates/README.md) when a record is needed. Original v0.2.0 content is available
+under [MIT](LICENSE); retain [rights information](RIGHTS.md) and
+[third-party notices](THIRD_PARTY_NOTICES.md). See [maintenance instructions](AGENTS.md)
+when editing the framework itself.

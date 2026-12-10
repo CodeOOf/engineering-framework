@@ -3,12 +3,36 @@
   "repository": "CodeOOf/engineering-framework",
   "bootstrapOnly": true,
   "capabilities": [
-    {"id": "C01", "name": "Common engineering practice", "label": "capability:core"},
-    {"id": "C02", "name": "Architecture and model contracts", "label": "capability:architecture"},
-    {"id": "C03", "name": "Verification and evidence", "label": "capability:verification"},
-    {"id": "C04", "name": "Versioned adoption", "label": "capability:adoption"},
-    {"id": "C05", "name": "Backlog and configuration governance", "label": "capability:governance"},
-    {"id": "C06", "name": "Security, rights and supply chain", "label": "capability:security"}
+    {
+      "id": "C01",
+      "name": "Common engineering practice",
+      "label": "capability:core"
+    },
+    {
+      "id": "C02",
+      "name": "Architecture and model contracts",
+      "label": "capability:architecture"
+    },
+    {
+      "id": "C03",
+      "name": "Verification and evidence",
+      "label": "capability:verification"
+    },
+    {
+      "id": "C04",
+      "name": "Versioned adoption",
+      "label": "capability:adoption"
+    },
+    {
+      "id": "C05",
+      "name": "Backlog and configuration governance",
+      "label": "capability:governance"
+    },
+    {
+      "id": "C06",
+      "name": "Security, rights and supply chain",
+      "label": "capability:security"
+    }
   ],
   "milestones": [
     {
@@ -16,75 +40,284 @@
       "githubUrl": "https://github.com/CodeOOf/engineering-framework/milestone/1",
       "title": "v0.1.0 — Useful foundation",
       "goal": "A private, reviewable core with profiles, templates, an explicit adoption contract and a real hosted backlog.",
-      "exitCriteria": ["Complete docs/releases/v0.1.0.md acceptance with owner evidence", "Verify private hosted repository, issues, milestones and native lifecycle field", "Pass local and hosted foundation checks; review immutable signed baseline and private candidate bundle"]
+      "exitCriteria": [
+        "Complete docs/releases/v0.1.0.md acceptance with owner evidence",
+        "Verify private hosted repository, issues, milestones and native lifecycle field",
+        "Pass local and hosted foundation checks; review immutable signed baseline and private candidate bundle"
+      ]
     },
     {
       "id": "v0.2.0",
       "githubUrl": "https://github.com/CodeOOf/engineering-framework/milestone/2",
-      "title": "v0.2.0 — First qualified adoption",
-      "goal": "Prove one Nordverk slice and the required SkyView tool interface without rewriting either product.",
-      "exitCriteria": ["Authorized Nordverk adoption records an immutable baseline and one contract-to-evidence change", "Qualify actual native model imports and selected views in SkyView", "Prove reviewed update and rollback on a synthetic fixture before consumer use"]
+      "title": "v0.2.0 — Public standalone foundation",
+      "goal": "Make the public method independently adoptable with MIT rights, project-owned checks and synthetic snapshot safety evidence.",
+      "exitCriteria": [
+        "Complete docs/releases/v0.2.0.md and explicit remaining owner decisions",
+        "Verify manual adoption and project behavior on the public synthetic example without personal guidance or a live modeling service",
+        "Pass Linux foundation, regression, bounded publication and deterministic export checks",
+        "Verify signed source, exact-revision hosted CI, signed tag and approved public release assets"
+      ]
     },
     {
       "id": "v0.3.0",
       "githubUrl": "https://github.com/CodeOOf/engineering-framework/milestone/3",
       "title": "v0.3.0 — Cross-domain reuse",
-      "goal": "Demonstrate infrastructure and software tailoring with explicit rights boundaries.",
-      "exitCriteria": ["Authorized Homelab and Eron slices retain their own accepted sources and gates", "Public-consumer distribution has explicit scoped rights approval before publication", "Record compatibility, limitations and maintenance cost from the pilots"]
+      "goal": "Demonstrate separately authorized implementation pilots, broader native tool/view qualification and cross-domain reuse.",
+      "exitCriteria": [
+        "Authorized pilots retain their own accepted sources, rights and gates",
+        "Qualify selected native view, classification, exchange and implemented behavior claims against exact tools",
+        "Record supported scope, compatibility, remaining gaps and maintenance cost"
+      ]
     }
   ],
   "work": [
     {
-      "id": "EF-001", "title": "Publish and accept the private v0.1.0 foundation", "capability": "C01", "milestone": "v0.1.0", "dependsOn": ["EF-002", "EF-003", "EF-004", "EF-005", "EF-006"], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/6",
-      "acceptance": ["Human owner accepts the core, profiles and v0.1.0 scope", "Every mandatory v0.1.0 criterion is met with current evidence; unmet criteria block release", "Signed immutable source baseline and private candidate bundle are verified; no consumer adoption claimed"]
+      "id": "EF-001",
+      "title": "Publish and accept the private v0.1.0 foundation",
+      "capability": "C01",
+      "milestone": "v0.1.0",
+      "dependsOn": [
+        "EF-002",
+        "EF-003",
+        "EF-004",
+        "EF-005",
+        "EF-006"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/6",
+      "acceptance": [
+        "Human owner accepts the core, profiles and v0.1.0 scope",
+        "Every mandatory v0.1.0 criterion is met with current evidence; unmet criteria block release",
+        "Signed immutable source baseline and private candidate bundle are verified; no consumer adoption claimed"
+      ]
     },
     {
-      "id": "EF-002", "title": "Consolidate source practices and standards tailoring", "capability": "C01", "milestone": "v0.1.0", "dependsOn": [], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/1",
-      "acceptance": ["Four read-only source reviews retain exact refs and evidence limits", "Common practices, conflicting decisions and capability gaps are resolved or recorded", "Primary standards/method sources and editions are verified without a compliance claim"]
+      "id": "EF-002",
+      "title": "Consolidate source practices and standards tailoring",
+      "capability": "C01",
+      "milestone": "v0.1.0",
+      "dependsOn": [],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/1",
+      "acceptance": [
+        "Historical source reviews retained exact inputs and evidence limits; public summaries exclude nonpublic detail",
+        "Common practices, conflicting decisions and capability gaps are resolved or recorded",
+        "Primary standards/method sources and editions are verified without a compliance claim"
+      ]
     },
     {
-      "id": "EF-003", "title": "Establish native backlog and release governance", "capability": "C05", "milestone": "v0.1.0", "dependsOn": ["EF-002"], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/2",
-      "acceptance": ["Repository verified private; capability labels, issues and three milestones exist", "Available native Issue Status or Projects Status fallback is configured and read back", "Main/release controls are checked against actual plan/permissions; gaps have an owner", "Roadmap issue URLs resolve to created work without duplicates"]
+      "id": "EF-003",
+      "title": "Establish native backlog and release governance",
+      "capability": "C05",
+      "milestone": "v0.1.0",
+      "dependsOn": [
+        "EF-002"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/2",
+      "acceptance": [
+        "Repository verified private; capability labels, issues and three milestones exist",
+        "Available native Issue Status or Projects Status fallback is configured and read back",
+        "Main/release controls are checked against actual plan/permissions; gaps have an owner",
+        "Roadmap issue URLs resolve to created work without duplicates"
+      ]
     },
     {
-      "id": "EF-004", "title": "Verify the foundation and profile journeys", "capability": "C03", "milestone": "v0.1.0", "dependsOn": ["EF-002"], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/3",
-      "acceptance": ["Same foundation entry point passes in Linux locally and on hosted CI", "Broken links and invalid dependencies fail; all guidance is reachable", "Systems, software and infrastructure first-use paths preserve local project authority", "Scope of this check is explicit: no semantic or product verification engine claimed"]
+      "id": "EF-004",
+      "title": "Verify the foundation and profile journeys",
+      "capability": "C03",
+      "milestone": "v0.1.0",
+      "dependsOn": [
+        "EF-002"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/3",
+      "acceptance": [
+        "Same foundation entry point passes in Linux locally and on hosted CI",
+        "Broken links and invalid dependencies fail; all guidance is reachable",
+        "Systems, software and infrastructure first-use paths preserve local project authority",
+        "Scope of this check is explicit: no semantic or product verification engine claimed"
+      ]
     },
     {
-      "id": "EF-005", "title": "Qualify a bounded private guidance bundle", "capability": "C04", "milestone": "v0.1.0", "dependsOn": ["EF-002"], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/4",
-      "acceptance": ["Explicit allowlist exports core/profiles/templates with exact source commit and hashes", "Repeated candidate builds are byte-identical and altered input changes the manifest", "Traversal, symlink, invalid revision and output overwrite are refused", "Research/private operational material excluded; public grant remains false", "Manual adoption/update/rollback procedure is reviewable; no updater claimed"]
+      "id": "EF-005",
+      "title": "Qualify a bounded private guidance bundle",
+      "capability": "C04",
+      "milestone": "v0.1.0",
+      "dependsOn": [
+        "EF-002"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/4",
+      "acceptance": [
+        "Explicit allowlist exports core/profiles/templates with exact source commit and hashes",
+        "Repeated candidate builds are byte-identical and altered input changes the manifest",
+        "Traversal, symlink, invalid revision and output overwrite are refused",
+        "Research/private operational material excluded; public grant remains false",
+        "Manual adoption/update/rollback procedure is reviewable; no updater claimed"
+      ]
     },
     {
-      "id": "EF-006", "title": "Accept security and commercial rights boundaries", "capability": "C06", "milestone": "v0.1.0", "dependsOn": ["EF-002"], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/5",
-      "acceptance": ["Original private content has no unsolicited public license grant", "Dependency/action provenance and exact versions are reviewed", "No copied proprietary product source, secrets, standard text or prompt library in distribution", "Owner records permitted private use and reserves external disclosure for a separate decision"]
+      "id": "EF-006",
+      "title": "Accept security and commercial rights boundaries",
+      "capability": "C06",
+      "milestone": "v0.1.0",
+      "dependsOn": [
+        "EF-002"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/5",
+      "acceptance": [
+        "Original private content has no unsolicited public license grant",
+        "Dependency/action provenance and exact versions are reviewed",
+        "No copied proprietary product source, secrets, standard text or prompt library in distribution",
+        "Owner records permitted private use and reserves external disclosure for a separate decision"
+      ]
     },
     {
-      "id": "EF-007", "title": "Qualify the SkyView native model and view interface", "capability": "C02", "milestone": "v0.2.0", "dependsOn": ["EF-001"], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/7",
-      "acceptance": ["Pin actual app, parser, language and library identities", "Validate complete authorized project model/imports and inspect populated selected views", "Prove repeated publication and a contract change through consumers", "Separate source preservation, semantic support, layout fidelity and implemented verification", "Link existing SkyView and Nordverk qualification issues instead of duplicating their implementation"]
+      "id": "EF-007",
+      "title": "Qualify the SkyView native model and view interface",
+      "capability": "C02",
+      "milestone": "v0.3.0",
+      "dependsOn": [
+        "EF-001"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/7",
+      "acceptance": [
+        "Pin actual app, parser, language and library identities",
+        "Validate complete authorized project model/imports and inspect populated selected views",
+        "Prove repeated publication and a contract change through consumers",
+        "Separate source preservation, semantic support, layout fidelity and implemented verification",
+        "Link the owning public tool and authorized project qualification work without duplicating implementation"
+      ]
     },
     {
-      "id": "EF-008", "title": "Pilot Nordverk adoption on one authorized slice", "capability": "C04", "milestone": "v0.2.0", "dependsOn": ["EF-001", "EF-007", "EF-012"], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/9",
-      "acceptance": ["Obtain separate consumer-change authorization", "Record framework pin, scope, profile, extensions and check route", "Carry one accepted contract change through implementation and newest evidence", "Preserve Nordverk-owned backlog, rights and native sources"]
+      "id": "EF-008",
+      "title": "Pilot implementation adoption on one authorized slice",
+      "capability": "C04",
+      "milestone": "v0.3.0",
+      "dependsOn": [
+        "EF-001",
+        "EF-007",
+        "EF-012"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/9",
+      "acceptance": [
+        "Obtain separate consumer-change authorization",
+        "Record framework pin, scope, profile, extensions and check route",
+        "Carry one accepted contract change through implementation and newest evidence",
+        "Preserve project-owned backlog, rights and accepted sources"
+      ]
     },
     {
-      "id": "EF-009", "title": "Decide whether SkyView maintainers adopt framework guidance", "capability": "C04", "milestone": "v0.3.0", "dependsOn": ["EF-001"], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/11",
-      "acceptance": ["Obtain separate consumer-change and public-distribution authorization as needed", "Retain native language/tool qualification in SkyView", "Resolve active-branch policy versus merged baseline before pinning adoption", "Link roadmap #102 and tool backlog; framework roadmap does not replace them"]
+      "id": "EF-009",
+      "title": "Decide whether SkyView maintainers adopt framework guidance",
+      "capability": "C04",
+      "milestone": "v0.3.0",
+      "dependsOn": [
+        "EF-001"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/11",
+      "acceptance": [
+        "Obtain separate consumer-change and public-distribution authorization as needed",
+        "Retain native language/tool qualification in SkyView",
+        "Resolve active-branch policy versus merged baseline before pinning adoption",
+        "Link roadmap #102 and tool backlog; framework roadmap does not replace them"
+      ]
     },
     {
-      "id": "EF-010", "title": "Pilot Homelab infrastructure tailoring", "capability": "C04", "milestone": "v0.3.0", "dependsOn": ["EF-008", "EF-013"], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/12",
-      "acceptance": ["Obtain separate consumer-change authorization and select accepted engineering branch", "Preserve private operational inputs, GitLab adapter and signed human handoff", "Demonstrate one infrastructure contract change with isolated and site obligations reported separately", "Do not turn historical isolated passes into current all-scope acceptance"]
+      "id": "EF-010",
+      "title": "Pilot infrastructure tailoring",
+      "capability": "C04",
+      "milestone": "v0.3.0",
+      "dependsOn": [
+        "EF-015"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/12",
+      "acceptance": [
+        "Obtain separate consumer-change authorization and select its accepted baseline",
+        "Preserve project-owned operational inputs, configuration and signing",
+        "Demonstrate one infrastructure contract change with isolated and site obligations separately reported",
+        "Retain failed, stale and incomplete mandatory evidence without substituting historical passes"
+      ]
     },
     {
-      "id": "EF-011", "title": "Pilot Eron software and contract governance", "capability": "C04", "milestone": "v0.3.0", "dependsOn": ["EF-008"], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/13",
-      "acceptance": ["Obtain separate consumer-change authorization", "Retain canonical diagrams/schemas and existing exit-gated implementation sequence", "Create a project-owned backlog and agent entry point if authorized", "Distinguish design/schema validation from future runtime/hardware evidence"]
+      "id": "EF-011",
+      "title": "Pilot software and contract governance",
+      "capability": "C04",
+      "milestone": "v0.3.0",
+      "dependsOn": [
+        "EF-015"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/13",
+      "acceptance": [
+        "Obtain separate consumer-change authorization",
+        "Retain accepted project contracts, models and implementation sequence",
+        "Connect one bounded implementation change to current design-based evidence",
+        "Distinguish design validation from runtime and deployment evidence"
+      ]
     },
     {
-      "id": "EF-012", "title": "Prove reviewed baseline update and rollback", "capability": "C04", "milestone": "v0.2.0", "dependsOn": ["EF-005"], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/8",
-      "acceptance": ["Use synthetic fixture repositories before any consumer mutation", "Prove repeat no-op, modified/deleted managed-file refusal and project-input preservation", "Detect lock-only drift laundering and mismatched source/hash", "Prove upgrade, interruption recovery and reviewed rollback; add an updater only if justified"]
+      "id": "EF-012",
+      "title": "Prove reviewed baseline update and rollback",
+      "capability": "C04",
+      "milestone": "v0.2.0",
+      "dependsOn": [
+        "EF-005"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/8",
+      "acceptance": [
+        "Use synthetic fixture repositories before any consumer mutation",
+        "Prove repeat no-op, modified/deleted managed-file refusal and project-input preservation",
+        "Detect lock-only drift laundering and mismatched source/hash",
+        "Prove upgrade, interruption recovery and reviewed rollback; add an updater only if justified"
+      ]
     },
     {
-      "id": "EF-013", "title": "Approve a sanitized public-consumer distribution", "capability": "C06", "milestone": "v0.3.0", "dependsOn": ["EF-006", "EF-005"], "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/10",
-      "acceptance": ["Human owner approves exact files, audience, provenance, scoped license and notices", "Inspect synthetic public consumer and CI for private links, source, tokens and dependencies", "Public repository can build/read guidance without this private repo", "No publication occurs before explicit disclosure authorization"]
+      "id": "EF-013",
+      "title": "Prepare public reuse rights and standalone distribution",
+      "capability": "C06",
+      "milestone": "v0.2.0",
+      "dependsOn": [
+        "EF-006",
+        "EF-005"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/10",
+      "acceptance": [
+        "Owner approves MIT for original framework and third-party notices are retained",
+        "Review current public source and exports, with historical disclosure separately disposed",
+        "Demonstrate a synthetic public consumer without personal guidance or private dependencies",
+        "Verify exact reviewed source and distribution identities before release publication"
+      ]
+    },
+    {
+      "id": "EF-014",
+      "title": "Publish native MBSE conventions and bounded optional SYSMOD evidence",
+      "capability": "C02",
+      "milestone": "v0.2.0",
+      "dependsOn": [
+        "EF-001"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/14",
+      "acceptance": [
+        "Review reusable context, actor/stakeholder, classification and selected-view guidance",
+        "Publish sanitized provenance and exact optional-library qualification scope without a conformance claim",
+        "Keep original-source failures, derivative static pass and unresolved native-view evidence distinct",
+        "Preserve historical baselines and separately authorize each consumer adoption"
+      ]
+    },
+    {
+      "id": "EF-015",
+      "title": "Prepare the public standalone v0.2.0 release",
+      "capability": "C05",
+      "milestone": "v0.2.0",
+      "dependsOn": [
+        "EF-012",
+        "EF-013",
+        "EF-014"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/17",
+      "acceptance": [
+        "Complete the public v0.2.0 acceptance and migration record",
+        "Pass standalone adoption, Linux verification and deterministic exports",
+        "Resolve public-source/history decisions before release acceptance",
+        "Verify signed source, hosted CI, signed tag and accepted public release with actual receipts"
+      ]
     }
-  ]
+  ],
+  "publicTransition": "2026-12-10: owner authorized standalone public v0.2.0 preparation and MIT original content; nonpublic seed detail redacted, original records retained outside public source."
 }

@@ -17,6 +17,8 @@ jobs:
         run: python3 tools/check.py
       - name: Verify export tools
         run: python3 -m unittest discover -s tests -p 'test_*.py'
+      - name: Rehearse standalone adoption and rollback
+        run: python3 -B examples/standalone/rehearse.py --output artifacts/standalone-adoption.json
       - name: Review public preview links
         run: |
           python3 -B tools/public_preview.py artifacts/public-preview

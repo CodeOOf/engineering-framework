@@ -1,39 +1,40 @@
-# Rights and distribution boundary
+# Rights and distribution
 
-Copyright (c) 2026 CodeOOf. All rights reserved in original framework content.
-No public license or external redistribution grant is provided by this foundation.
-Existing third-party rights remain with their owners.
+Copyright (c) 2026 CodeOOf. Original framework guidance, tools, templates and examples in the
+v0.2.0 source tree are provided under the [MIT license](LICENSE). The owner approved this grant
+on 2026-12-10. Include the copyright and permission notice in copies or substantial portions.
 
-This private repository may contain practice summaries derived from authorized read-only inspection.
-Research records and consumer references are excluded from distribution bundles. Do not copy consumer
-implementation, operational data or confidential rationale into shared templates.
+Third-party material retains its own terms. See [third-party notices](THIRD_PARTY_NOTICES.md).
+This grant does not license private project material, third-party standards, books, websites,
+prompt collections or consuming projects. Referencing a method or standard does not reproduce it.
 
-For v0.1.0, the owner authorized private use and internal distribution of original allowlisted
-framework material within CodeOOf-owned projects on 2026-12-05. The selected files remain those in
-`distribution/files.json`. Public redistribution and unrelated employer/client use need separate
-rights-holder authorization. Existing third-party rights and notices remain applicable.
+## Releases and adoption
 
-Before distribution outside the private authorized context, the owner must select the exact files,
-check their provenance and third-party obligations, and record a suitable scoped grant. A public
-consumer must not publish closed-source framework material or depend on access to this private repo.
+The public framework can be copied and adapted for other organizations and projects under MIT.
+Select a reviewed release, retain the license and notices, and record the full source commit and
+selected file hashes. Each project accepts its own scope, exceptions and verification routes.
+Neither a company account nor personal agent guidance is required.
 
-Upstream SYSMOD code is referenced, not vendored. Its repository advertises Apache-2.0; importing an
-exact version later requires checking that version's license, notices and incorporated materials.
-Books, standards, websites and generated outputs may have separate rights. This repository does not
-relicense consuming projects, third-party libraries or the engineering concepts described here.
+The original v0.1.0 source, tag and assets retain their historical reserved-rights statements.
+This candidate does not rewrite those assets or pretend they already carried MIT. For public
+adoption use the reviewed v0.2.0 MIT tree when released; existing private snapshots stay pinned
+until their owners separately review an upgrade.
 
-For component intake, record source, exact version/hash, purpose, license/edition, commercial and
-redistribution permissions, transitive/bundled terms, required notices, security/maintenance health,
-owner and review trigger. Prefer suitable maintained permissive options without mandatory subscriptions.
+Research and qualification records are excluded from guidance bundles. The public source itself
+must also be reviewed: an export allowlist does not protect source, issue discussions or history.
+Use only public provenance and synthetic examples in new shared content.
 
-## Foundation dependency intake
+## Component intake
 
-Checked 2026-12-05: the single external CI action is `actions/checkout` v7.0.1 at full commit
-`3d3c42e5aac5ba805825da76410c181273ba90b1`. Its exact-revision
+Record source, exact version/hash, purpose, license/edition, commercial and redistribution
+permissions, bundled terms, required notices, security/maintenance health, owner and review trigger.
+Retain upstream notices and identify modifications. Keep credentials and operational inputs outside
+source and exported artifacts.
+
+The pinned CI dependency is actions/checkout v7.0.1 at
+`3d3c42e5aac5ba805825da76410c181273ba90b1`. Its
 [license](https://github.com/actions/checkout/blob/3d3c42e5aac5ba805825da76410c181273ba90b1/LICENSE)
-is MIT; its [action definition](https://github.com/actions/checkout/blob/3d3c42e5aac5ba805825da76410c181273ba90b1/action.yml)
-declares Node 24. It is the maintained official GitHub checkout action, invoked with read-only contents
-permission and credential persistence disabled. It is referenced by hash, not copied into a bundle.
-Review updates for source, bundled/transitive dependencies, security advisories and runner compatibility;
-this initial intake is not a full transitive audit. No self-hosted runner or paid feature is required
-by the local checks. Private hosted Actions availability/usage remains subject to the actual account.
+is MIT and its
+[action definition](https://github.com/actions/checkout/blob/3d3c42e5aac5ba805825da76410c181273ba90b1/action.yml)
+declares Node 24. CI uses read-only contents permission with persisted credentials disabled.
+The action is referenced, not copied into a guidance bundle. This is not a full transitive audit.

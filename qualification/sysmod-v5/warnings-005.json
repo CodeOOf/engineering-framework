@@ -1,0 +1,317 @@
+{
+  "schema": 1,
+  "form": "sanitized_public_summary_not_original_raw_report",
+  "source_ledger_sha256": "6129693b9cfcd60afd7b0a7a6f3b8206334e64f7516a590e24c178aef152af9f",
+  "date": "2026-12-10",
+  "candidate_id": "sysmod-5.1.8-codeoof-native-002",
+  "source_sha256": "a407b3b2078cd04c4763d5cffc3df79bba56417ed1d733453fecb6cba3b92977",
+  "count": 17,
+  "diagnostic": {
+    "code": "validateOperatorExpressionCastConformance",
+    "severity": "warning",
+    "message": "Cast argument should have conforming types"
+  },
+  "shared_native_facts": {
+    "expression": "theView as SysML::ViewUsage",
+    "argument_type": "Views::View",
+    "cast_result_type": "SysML::Systems::ViewUsage",
+    "subject_reference_matches_own_viewpoint": true,
+    "universal_cast_failure_established": false,
+    "value_execution_performed": false
+  },
+  "raw_native_type_facts_sha256": "cd2753f71c61d1646263737f84af47981a4412257d2cbb1b9ef3ab2b25978287",
+  "resolved": 0,
+  "waived": 0,
+  "suppressed": 0,
+  "required_evidence": [
+    "Real bound subject and cast values",
+    "Nonempty eligible exposure and exact included/excluded IDs",
+    "Forbidden-content refusal",
+    "Wrong-subject refusal or explicit guard",
+    "Actual native expose and inherited filter execution for each claimed view"
+  ],
+  "entries": [
+    {
+      "id": "W01",
+      "viewpoint": "SYSMODMethodology::Viewpoints::AgreementViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::AgreementViewpoint::onlyAgreementElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1794,
+      "column": 18,
+      "allowed_element_types": [
+        "ExtendedConcern",
+        "VerificationCases::VerificationCase"
+      ],
+      "direct_satisfying_views": [],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W02",
+      "viewpoint": "SYSMODMethodology::Viewpoints::PortfolioViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::PortfolioViewpoint::onlyProjectElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1809,
+      "column": 32,
+      "allowed_element_types": [
+        "Project"
+      ],
+      "direct_satisfying_views": [],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W03",
+      "viewpoint": "SYSMODMethodology::Viewpoints::QualityViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::QualityViewpoint::onlyQualityElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1819,
+      "column": 18,
+      "allowed_element_types": [
+        "ExtendedRequirement",
+        "VerificationCases::VerificationCase"
+      ],
+      "direct_satisfying_views": [],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W04",
+      "viewpoint": "SYSMODMethodology::Viewpoints::ProjectViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::ProjectViewpoint::onlyProjectElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1835,
+      "column": 38,
+      "allowed_element_types": [
+        "Project"
+      ],
+      "direct_satisfying_views": [
+        "SYSMODMethodology::ViewDefinitions::ProjectView"
+      ],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W05",
+      "viewpoint": "SYSMODMethodology::Viewpoints::ProcessViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::ProcessViewpoint::onlyProcessStepElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1843,
+      "column": 32,
+      "allowed_element_types": [
+        "SYSMODDefaultProcess",
+        "Methods::SetupProject",
+        "Methods::ModelBrownfieldSystem",
+        "Methods::DescribeProblemStatement",
+        "Methods::IdentifyStakeholders",
+        "Methods::IdentifyStakeholderNeeds",
+        "Methods::DescribeSystemIdea",
+        "Methods::DefineSystemObjectives",
+        "Methods::SpecifySystem",
+        "Methods::ModelSolutionArchitecture",
+        "Methods::ModelSubProject",
+        "Methods::IntegrateSubProjects",
+        "Methods::SpecifyVerificationContext",
+        "Methods::PerformVerification",
+        "Methods::SpecifyTradeStudy"
+      ],
+      "direct_satisfying_views": [],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W06",
+      "viewpoint": "SYSMODMethodology::Viewpoints::RiskViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::RiskViewpoint::onlyRiskElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1853,
+      "column": 18,
+      "allowed_element_types": [
+        "ExtendedStakeholder",
+        "ExtendedConcern"
+      ],
+      "direct_satisfying_views": [],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W07",
+      "viewpoint": "SYSMODMethodology::Viewpoints::ConfigurationViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::ConfigurationViewpoint::onlyConfigurationElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1865,
+      "column": 18,
+      "allowed_element_types": [
+        "Project",
+        "SystemContext"
+      ],
+      "direct_satisfying_views": [],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W08",
+      "viewpoint": "SYSMODMethodology::Viewpoints::ProblemSolutionViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::ProblemSolutionViewpoint::onlyProblemSolutionElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1882,
+      "column": 18,
+      "allowed_element_types": [
+        "ExtendedConcern",
+        "ExtendedStakeholder",
+        "SystemContext"
+      ],
+      "direct_satisfying_views": [
+        "SYSMODMethodology::ViewDefinitions::ProblemStatementView",
+        "SYSMODMethodology::ViewDefinitions::SystemIdeaView",
+        "SYSMODMethodology::ViewDefinitions::SystemObjectivesView"
+      ],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W09",
+      "viewpoint": "SYSMODMethodology::Viewpoints::RequirementsViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::RequirementsViewpoint::onlyRequirementsElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1894,
+      "column": 18,
+      "allowed_element_types": [
+        "ExtendedStakeholder",
+        "ExtendedConcern"
+      ],
+      "direct_satisfying_views": [
+        "SYSMODMethodology::ViewDefinitions::StakeholdersView",
+        "SYSMODMethodology::ViewDefinitions::StakeholderNeedsView",
+        "SYSMODMethodology::ViewDefinitions::SystemRequirementsView"
+      ],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W10",
+      "viewpoint": "SYSMODMethodology::Viewpoints::ArchitectureViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::ArchitectureViewpoint::onlyArchitectureElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1909,
+      "column": 18,
+      "allowed_element_types": [
+        "SystemContext",
+        "ExtendedRequirement",
+        "Allocations::Allocation",
+        "SysML::Dependency"
+      ],
+      "direct_satisfying_views": [
+        "SYSMODMethodology::ViewDefinitions::SolutionArchitectureView",
+        "SYSMODMethodology::ViewDefinitions::ArchitectureAllocationView"
+      ],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W11",
+      "viewpoint": "SYSMODMethodology::Viewpoints::SpecificationTreeViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::SpecificationTreeViewpoint::onlySpecificationTreeElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1925,
+      "column": 18,
+      "allowed_element_types": [
+        "Project",
+        "ExtendedRequirement",
+        "DerivationConnections::Derivation"
+      ],
+      "direct_satisfying_views": [
+        "SYSMODMethodology::ViewDefinitions::SpecificationTreeView"
+      ],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W12",
+      "viewpoint": "SYSMODMethodology::Viewpoints::TradeOffViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::TradeOffViewpoint::onlyTradeOffElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1938,
+      "column": 18,
+      "allowed_element_types": [
+        "SystemContext",
+        "ExtendedConcern",
+        "AnalysisCases::AnalysisCase"
+      ],
+      "direct_satisfying_views": [
+        "SYSMODMethodology::ViewDefinitions::TradeStudyView"
+      ],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W13",
+      "viewpoint": "SYSMODMethodology::Viewpoints::InterfaceViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::InterfaceViewpoint::onlyInterfaceElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1950,
+      "column": 18,
+      "allowed_element_types": [
+        "SystemContext",
+        "ActorSystemInterface"
+      ],
+      "direct_satisfying_views": [
+        "SYSMODMethodology::ViewDefinitions::SpecificationSystemView"
+      ],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W14",
+      "viewpoint": "SYSMODMethodology::Viewpoints::VerificationViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::VerificationViewpoint::onlyVerificationElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1963,
+      "column": 18,
+      "allowed_element_types": [
+        "ExtendedRequirement",
+        "VerificationCases::VerificationCase"
+      ],
+      "direct_satisfying_views": [
+        "SYSMODMethodology::ViewDefinitions::VerificationAndValidationView",
+        "SYSMODMethodology::ViewDefinitions::VerificationMatrixView"
+      ],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W15",
+      "viewpoint": "SYSMODMethodology::Viewpoints::ValidationViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::ValidationViewpoint::onlyValidationElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1975,
+      "column": 18,
+      "allowed_element_types": [
+        "ExtendedConcern",
+        "SystemUseCase",
+        "VerificationCases::VerificationCase"
+      ],
+      "direct_satisfying_views": [
+        "SYSMODMethodology::ViewDefinitions::VerificationAndValidationView"
+      ],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W16",
+      "viewpoint": "SYSMODMethodology::Viewpoints::UseCaseViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::UseCaseViewpoint::onlyUseCaseElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1987,
+      "column": 18,
+      "allowed_element_types": [
+        "SystemContext",
+        "SystemUseCase"
+      ],
+      "direct_satisfying_views": [
+        "SYSMODMethodology::ViewDefinitions::UseCasesView",
+        "SYSMODMethodology::ViewDefinitions::UseCaseFlowView"
+      ],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    },
+    {
+      "id": "W17",
+      "viewpoint": "SYSMODMethodology::Viewpoints::MaintenanceViewpoint",
+      "constraint": "SYSMODMethodology::Viewpoints::MaintenanceViewpoint::onlyMaintenanceElements",
+      "file": "SYSMODMethodology.sysml",
+      "line": 1999,
+      "column": 18,
+      "allowed_element_types": [
+        "SystemContext",
+        "SystemUseCase"
+      ],
+      "direct_satisfying_views": [],
+      "disposition": "reviewed_unresolved_for_executable_viewpoint_claim"
+    }
+  ]
+}

@@ -1,17 +1,21 @@
-# Private guidance bundle
+# Framework guidance bundle
 
-This bounded snapshot contains the common core, verification guidance, standards references, three
-profiles, reusable records and their linked issue/PR templates. Start at `docs/core.md`, select profiles
-for the adopted scope, and use only the records needed for the current change.
+This bounded snapshot contains the common method, verification guidance, standards references,
+systems/software/infrastructure profiles and reusable records. Start at `docs/core.md`, select profiles
+for the adopted scope and use only the records needed for the current change.
 
-The source repository defines the full adoption procedure and framework governance. This candidate
-bundle does not include research, source roadmap, establishment records, an installer or a CI workflow.
-The consuming project retains its own governance, accepted architecture, backlog, check entry point and
-agent instructions. Record its selected files and exceptions in a local adoption record and hash lock.
+Original v0.2.0 framework content is supplied under `LICENSE` (MIT), with `RIGHTS.md` and
+`THIRD_PARTY_NOTICES.md`. Retain the applicable notices when copying or adapting it. Third-party
+methods, specifications and libraries retain their own terms.
 
-The archive's `manifest.json` identifies the supplied source commit, version and file hashes. Reconcile
-them with the clean reviewed source baseline before acceptance. A manifest is not a signature or proof
-that the supplied revision is authentic. `-dev` builds are unreleased rehearsals.
+The source repository's [adoption procedure](../docs/adoption.md) describes selection, drift refusal,
+reviewed updates and rollback. This bundle does not supply an installer, project CI or live modeling
+tool. The consumer keeps its own contracts, implementation, backlog and acceptance decisions.
 
-Private use only, subject to `RIGHTS.md`; public redistribution is not approved. Review the allowlist and
-provenance before any external disclosure. Updates and rollback are separate reviewed project changes.
+The archive's `manifest.json` records the supplied source commit, version, license and per-file hashes.
+Reconcile them with the clean reviewed source baseline before acceptance. A manifest is not a
+signature or proof that the supplied revision is authentic. Working-tree `-dev` exports are unreleased
+rehearsals. Record the selected paths and profiles in the consumer's adoption record and hash lock.
+
+No private repository, personal agent configuration or credential is needed to use the guidance.
+An optional project-scoped adapter may be copied separately from the same reviewed public baseline.

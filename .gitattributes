@@ -2,3 +2,9 @@
 *.png binary
 *.jpg binary
 *.zip binary
+
+# Frozen qualification artifacts retain exact acquired/replayed bytes.
+qualification/sysmod-v5/*.sysml -text
+qualification/sysmod-v5/candidates/**/LICENSE -text
+# Unified diffs retain upstream context spaces; do not strip patch bytes.
+qualification/sysmod-v5/candidates/**/*.patch -text whitespace=-blank-at-eol

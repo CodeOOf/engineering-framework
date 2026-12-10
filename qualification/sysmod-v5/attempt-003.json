@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "record_id": "SYSMOD-Q-2026-12-10-003-PUBLIC-1",
+  "source_record_id": "SYSMOD-Q-2026-12-10-003",
+  "form": "sanitized_public_summary_not_original_raw_report",
+  "summary_date": "2026-12-10",
+  "source_record_sha256": "38105bf6aeb4cf374f77d8b0926bc8362f5b4c4c52a931ef4391ffa5d47a9a7b",
+  "raw_evidence": "Original record and raw artifacts retained outside the public source tree; no private location or consumer evidence is required to use this framework",
+  "upstream": {
+    "repository": "https://github.com/MBSE4U/sysmod-sysmlv2",
+    "release": "5.1.8",
+    "commit": "34866a076ec17e7afc4607854562b041160b7226",
+    "license": "Apache-2.0",
+    "source_sha256": {
+      "SYSMOD.sysml": "daf74cedded49250f1d6334e21708dd98127aca73c536d07176ce6d27e90fe46",
+      "MBSEMethodology.sysml": "519c8ce1abe818bf4652dce40f070831e63dad8190d400e7c21ec6bda5be442d",
+      "SYSMODMethodology.sysml": "f18cc87df2a939ecb22c12dfaa8fc34dca3ee1581edc3193a00c90aae0a71cb4"
+    }
+  },
+  "outcome": {
+    "status": "no_qualified_unchanged_source_toolchain_in_bounded_search",
+    "official_Pilot_trials": [
+      {
+        "version": "0.63.1",
+        "commit": "d81b2ad5016f2e2d3d4364b3d06d01d8bb12a896",
+        "errors": 76,
+        "warnings": 17,
+        "report_sha256": "d5fe4ca3a153714434971dc1b890394c634ee2a71e03da664e1afcd295857e7a"
+      },
+      {
+        "version": "0.64.0",
+        "commit": "82d26f18a72569263f1971e1156c0f5f100e0b05",
+        "errors": 76,
+        "warnings": 17,
+        "report_sha256": "d5fe4ca3a153714434971dc1b890394c634ee2a71e03da664e1afcd295857e7a"
+      }
+    ],
+    "trial_editions": "Each paired with its corresponding SysML 2.1 / KerML 1.1 Beta 2 release libraries",
+    "publisher_toolkit": {
+      "version": "0.12.0",
+      "source": "ab3d590fa8bf3602eeae7fcf9e5e263f1e5b4768",
+      "closure_findings": 0,
+      "qualified": false,
+      "reason": "Failed mandatory connector negatives in WebAssembly and strict Linux CLI"
+    },
+    "independent_rerun_guard": "Failed after an active review note changed; material pins were separately reconciled. The aggregate attempt is not relabeled passed.",
+    "claim_limit": "This bounded search does not establish universal incompatibility"
+  },
+  "rerun_for_public_summary": false,
+  "prior_outcomes_preserved": true
+}

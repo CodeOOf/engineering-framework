@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "version": "0.2.0",
+  "status": "local_candidate_checks_passed",
+  "signed_source_or_release_claim": false,
+  "python": "3.12.11",
+  "steps": [
+    {
+      "name": "foundation",
+      "command": [
+        "python3",
+        "-B",
+        "tools/check.py"
+      ],
+      "exit_code": 0,
+      "seconds": 22.009,
+      "log": "artifacts/v0.2.0-preparation-002/foundation.log",
+      "log_sha256": "e31d5876f056a809ac2019f9e746659bc81c7b711e77bc5c8ae336f8f374314b"
+    },
+    {
+      "name": "regressions",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "exit_code": 0,
+      "seconds": 16.075,
+      "log": "artifacts/v0.2.0-preparation-002/regressions.log",
+      "log_sha256": "2533369a77637c3ec973a0cc681f70530e3ef46c91e4451fccf3f84b4cd69fab"
+    },
+    {
+      "name": "standalone",
+      "command": [
+        "python3",
+        "-B",
+        "examples/standalone/rehearse.py",
+        "--output",
+        "artifacts/v0.2.0-preparation-002/standalone.json"
+      ],
+      "exit_code": 0,
+      "seconds": 2.979,
+      "log": "artifacts/v0.2.0-preparation-002/standalone.log",
+      "log_sha256": "5ab9e04d4242064ec82c014f6e060aecbf5e44d1585cb4e5e34b0f1c9eeefead"
+    },
+    {
+      "name": "public-preview",
+      "command": [
+        "python3",
+        "-B",
+        "tools/public_preview.py",
+        "artifacts/v0.2.0-preparation-002/public-preview"
+      ],
+      "exit_code": 0,
+      "seconds": 2.116,
+      "log": "artifacts/v0.2.0-preparation-002/public-preview.log",
+      "log_sha256": "b9a6c04cc02a858954a935defe08881dda469d5d12306f19a534ee2a7665b2e0"
+    },
+    {
+      "name": "preview-links",
+      "command": [
+        "python3",
+        "-B",
+        "tools/check.py",
+        "--root",
+        "artifacts/v0.2.0-preparation-002/public-preview",
+        "--docs-only"
+      ],
+      "exit_code": 0,
+      "seconds": 9.573,
+      "log": "artifacts/v0.2.0-preparation-002/preview-links.log",
+      "log_sha256": "76307dbe22a575a0e75ba174436ce8fbbf91682fefab665f8f929c3bee766206"
+    },
+    {
+      "name": "guidance-a.tar",
+      "command": [
+        "python3",
+        "-B",
+        "tools/bundle.py",
+        "--revision",
+        "7f9e04bb963adcfc78f7ebb088af74f74314aefe",
+        "--version",
+        "v0.2.0-dev",
+        "--output",
+        "artifacts/v0.2.0-preparation-002/guidance-a.tar"
+      ],
+      "exit_code": 0,
+      "seconds": 3.047,
+      "log": "artifacts/v0.2.0-preparation-002/guidance-a.tar.log",
+      "log_sha256": "f392ffbcb9aade64082574f8920c9018bcaae0b22578b20331fe3e0c4c5cafac"
+    },
+    {
+      "name": "guidance-b.tar",
+      "command": [
+        "python3",
+        "-B",
+        "tools/bundle.py",
+        "--revision",
+        "7f9e04bb963adcfc78f7ebb088af74f74314aefe",
+        "--version",
+        "v0.2.0-dev",
+        "--output",
+        "artifacts/v0.2.0-preparation-002/guidance-b.tar"
+      ],
+      "exit_code": 0,
+      "seconds": 2.476,
+      "log": "artifacts/v0.2.0-preparation-002/guidance-b.tar.log",
+      "log_sha256": "78a1f7a426c624722a367c2baf950f1a025a006ac5b0bad83e32be7a01319e34"
+    }
+  ],
+  "foundation_summary": "Foundation checks passed: 41 Markdown files, 195 local links, 17 JSON files, 15 work items, 23 export files.",
+  "tests": 32,
+  "standalone": {
+    "checks": 19,
+    "report": "standalone.json",
+    "sha256": "e318215aaf6e1cbbedc9bf3237f5fa15b3e6aa530ea2b5a17242bc33e4222e03"
+  },
+  "preview_summary": "Documentation checks passed: 21 Markdown files, 81 local links.",
+  "bundle": {
+    "version": "v0.2.0-dev",
+    "source_commit_argument_is_base_only": true,
+    "base_commit_argument": "7f9e04bb963adcfc78f7ebb088af74f74314aefe",
+    "candidate_identity": "Actual file hashes in the manifest; not an authenticated source commit",
+    "bytes": 102400,
+    "sha256": "e58e3524a9d07d960f98e9ff43a5aa909419de4d1973c4443931325ac763a260",
+    "identical_builds": 2,
+    "selected_files": 23,
+    "member_hashes_match_current_sources": true,
+    "license": "MIT",
+    "manifest_sha256": "a85459070c21ddfaaf69555142a320537d40df7b15cf1709b6a08063f5eb9753"
+  },
+  "input_scope": "Current public working-tree candidate; final release assets must be rebuilt from clean accepted signed source"
+}
