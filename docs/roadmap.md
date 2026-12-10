@@ -17,14 +17,15 @@ completion remain GitHub-owned. This plan has no invented due dates.
 | Horizon | Milestone | Outcome |
 | --- | --- | --- |
 | Historical | v0.1.0 | Original private foundation; immutable source/tag and release evidence |
-| Candidate | v0.2.0 | Standalone public MIT framework, native modeling guidance, portable adoption and synthetic update/rollback evidence |
+| Released | v0.2.0 | Standalone public MIT framework, native modeling guidance, portable adoption and synthetic update/rollback evidence |
 | Later | v0.3.0 | Separately authorized implementation pilots, broader tool/view qualification and cross-domain reuse |
 
 ## Public v0.2.0 scope decision
 
 On 2026-12-10 the owner requested a public, independently usable framework and authorized completing
 the proposed public cleanup and release preparation. The owner separately approved MIT for original
-framework content. [The acceptance record](releases/v0.2.0.md) owns the exact candidate gates.
+framework content. [The acceptance record](releases/v0.2.0.md) records the completed release gates
+and links the verified publication receipt.
 
 This explicitly replaces the former consumer-specific **First qualified adoption** release scope.
 That pilot and the missing native view execution evidence are not relabeled complete. They remain
@@ -47,10 +48,11 @@ The library is optional and is not included in guidance bundles.
   actual selected model/view, classification, exchange and implemented behavior evidence.
 - [Implementation pilot / #9](https://github.com/CodeOOf/engineering-framework/issues/9):
   separately authorized adoption carrying an accepted contract through implementation and checks.
-- [Manual snapshot safety / #8](https://github.com/CodeOOf/engineering-framework/issues/8):
-  scoped rehearsal evidence; automation needs its own justification and qualification.
 - [Optional maintainer adoption / #11](https://github.com/CodeOOf/engineering-framework/issues/11):
   an independent tool's contributors choose their own workflow. Adoption is never a product dependency.
+
+The completed [manual snapshot safety scope / #8](https://github.com/CodeOOf/engineering-framework/issues/8)
+is limited to its 19 declared rehearsal cases. Automation needs separate justification and qualification.
 
 SkyView remains a general-purpose tool for other organizations and methods. Generic tool improvements
 stay in its backlog, including [native viewpoints #51](https://github.com/Rexus/SkyView/issues/51),
