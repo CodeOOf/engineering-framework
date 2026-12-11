@@ -11,6 +11,7 @@ the strict dependency-inclusive check failed, and broader qualification remains 
 - [Library findings and verdict scope](#library-findings-and-verdict-scope)
 - [Exchange API continuation](#exchange-api-continuation)
 - [Selected saved-view browser review](#selected-saved-view-browser-review)
+- [Native contract to numerical implementation](#native-contract-to-numerical-implementation)
 - [Replay and remaining work](#replay-and-remaining-work)
 
 ## Inputs and provenance
@@ -111,6 +112,29 @@ and saved-view payloads byte-for-byte. The owned server exited cleanly and its l
 Native viewpoint execution, changed-contract propagation and the strict-library gate were not
 cleared by this browser review.
 
+## Native contract to numerical implementation
+
+The isolated [attempt 005](../../qualification/skyview-v0.3.0/attempt-005/public-summary.json)
+changed only the public example's native `PendulumParameters::forceLimit` from 15 N to 12 N,
+preserving the other native contracts and acceptance criteria. The real published exporter and
+projector regenerated the numerical input; only that limit and the source fingerprint changed.
+
+| Check | Actual result |
+| --- | --- |
+| Unchanged 15 N baseline | Full numerical caller passed; command reached 15 N |
+| Changed native source with stale projection | Refused by the existing stale-input guard |
+| Regenerated 12 N input and clean implementation | Initial and final full calls passed; command stayed at 12 N |
+| Real limiting expression deliberately kept at 15 N | Refused by nominal/disturbance limit checks; observed command reached 15 N |
+| Restoration | Exact clean code restored; final report hash equals the initial clean report |
+
+All declared scenario, numerical and component checks were evaluated; fifteen child commands had
+no timeout. Baseline, original inputs and the complete installed toolchain remained unchanged.
+Both eight-file native project checks passed with zero project diagnostics, while both strict
+checks failed on the exact retained 96 library errors. This proves bounded native-parameter
+propagation and refusal sensitivity through the actual numerical consumer. It does not qualify
+changed-contract publication through the graphical tool, native exchange/viewpoint execution,
+a real consuming project, physical hardware or hosted checks for this derivative.
+
 ## Replay and remaining work
 
 Use the pinned public sources, an independently verified official executable and the matching
@@ -118,8 +142,8 @@ installed toolchain. Choose fresh isolated output paths. The public result provi
 portable command forms; preserve successful and unsuccessful reports before another attempt.
 
 [Framework #7](https://github.com/CodeOOf/engineering-framework/issues/7) remains open. Broader layout
-parity and navigation coverage, native exchange semantics, a changed contract through implementation/
-consumers and real-project acceptance remain incomplete. The later API attempt is limited to the precise
+parity and navigation coverage, native exchange semantics, changed-contract publication through the
+graphical tool and real-project acceptance remain incomplete. The later API attempt is limited to the precise
 payload/reimport/refusal scope above. Native viewpoint/expose/
 condition execution and broader actor/context/behavior claims remain separate owning-tool work.
 

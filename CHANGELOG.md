@@ -15,6 +15,8 @@
   attempt; keep native/changed-contract gaps explicit.
 - Record populated selected saved views and two source-navigation routes in the built-in browser;
   broader layout/navigation coverage and native viewpoint execution remain unqualified.
+- Exercise native force-limit propagation through the published numerical consumer, including stale
+  projection and wrong-limit refusals; retain the formal strict-library failure and broader tool gaps.
 - Record #9's owner-delegated first-implementation acceptance without claiming a native contract revision.
 - Record the owner-approved anonymous local software pilot and its bounded evidence; retain
   separate implementation-adoption, infrastructure, tool and release gates.

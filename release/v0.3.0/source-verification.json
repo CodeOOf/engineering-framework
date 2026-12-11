@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "record_id": "FRAMEWORK-v0.3.0-SOURCE-2026-12-11",
+  "observed_on": "2026-12-11",
+  "status": "verified_signed_pushed_preparation_not_release",
+  "repository": "CodeOOf/engineering-framework",
+  "branch": "codex/v0.3.0",
+  "commit": "c13401e458a50c37e4976a64057dd8306317c0d1",
+  "tree": "e9fa1d273243ca2ed51b52b70b284dfe1bef7aff",
+  "parent": "1cf8b701d06d85f6b12fdf4bc257c8edb66c1276",
+  "reviewed_changed_files": 22,
+  "reviewed_handoff_tree_matches": true,
+  "GitHub_signature": {
+    "verified": true,
+    "reason": "valid",
+    "verified_at": "2026-12-11T20:17:32Z"
+  },
+  "local_OpenPGP": {
+    "exit": 0,
+    "result": "GOODSIG and VALIDSIG using unchanged configured signing installation"
+  },
+  "CI": {
+    "event": "push",
+    "run": 48867240193,
+    "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/48867240193",
+    "head_sha": "c13401e458a50c37e4976a64057dd8306317c0d1",
+    "status": "completed",
+    "conclusion": "success",
+    "attempt": 1,
+    "job": "foundation",
+    "runner_image": "ubuntu-24.04",
+    "steps": [
+      {
+        "name": "Verify foundation",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify export tools",
+        "conclusion": "success"
+      },
+      {
+        "name": "Rehearse standalone adoption and rollback",
+        "conclusion": "success"
+      },
+      {
+        "name": "Review public preview links",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "draft_PR": {
+    "number": 21,
+    "url": "https://github.com/CodeOOf/engineering-framework/pull/21",
+    "head": "c13401e458a50c37e4976a64057dd8306317c0d1",
+    "draft": true,
+    "merged": false
+  },
+  "VERSION": "0.2.0",
+  "qualification_platform": {
+    "selected": "Linux / AlmaLinux",
+    "Windows_tests_required": false,
+    "decision": "Owner confirmed Windows testing is excluded from remaining v0.3.0 qualification on 2026-12-11; previous attempts remain historical evidence."
+  },
+  "release_created": false,
+  "consumers_changed": false,
+  "Windows_controls_changed": false,
+  "limits": "Verifies the reviewed preparation branch only; does not complete remaining tool, infrastructure, cross-domain, integration, tag or publication gates."
+}

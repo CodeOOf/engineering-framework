@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "record_id": "FRAMEWORK-Q-CONTRACT-2026-12-11-005",
+  "observed_on": "2026-12-11",
+  "status": "passed_bounded_public_fixture_native_contract_propagation",
+  "public_baseline": "SkyView v0.13.0",
+  "source": "8384bfcdf27756af7f285c1143a7efdf57e1aa6f",
+  "public_inputs": "../attempt-001/public-inputs.json",
+  "derivative": "Separate qualification copy of the public example; no publisher or consuming checkout changed.",
+  "contract": {
+    "native_parameter": "PendulumParameters::forceLimit",
+    "baseline_N": 15,
+    "trial_N": 12,
+    "obligation": "PendulumRequirements::respectLimits (IP-03)",
+    "other_native_contracts_and_acceptance_criteria": "unchanged"
+  },
+  "native_validation": {
+    "complete_native_files": 8,
+    "project_errors": 0,
+    "project_warnings": 0,
+    "default_lint_exit": 0,
+    "strict_lint_exit": 1,
+    "retained_library_errors": 96,
+    "finding_comparison": "Exact diagnostic multiset retained from the pinned prior report; no waiver.",
+    "baseline_source_sha256": "7ff9bc3e50b05013dd41fb73278a8a5fb1b096c39061c9358d5def7490f02396",
+    "trial_source_sha256": "e288042448a34c8967b5986cf8cdfd4503ea5983b0a8c09fbea7d9e0cde63e82"
+  },
+  "results": {
+    "published_baseline_caller": "passed all declared scenarios, numerical and component checks at15N",
+    "stale_projection": "exit1 at the existing stale-model-input guard",
+    "native_export_and_projection": "Published exporter/projector passed; generated input changed only forceLimit15→12 and the native source fingerprint.",
+    "clean_initial_and_final": "exit0; all declared scenarios, numerical and component checks passed; both raw report hashes identical.",
+    "wrong_15N_actuator": "exit1; real limiting expression deliberately retained15N, both nominal/disturbance respectLimits checks and dependent refinement acceptance failed as intended; other declared checks retained their expected outcomes.",
+    "source_restoration": "Exact clean implementation restored before the final same-entry-point rerun."
+  },
+  "observed_nominal_peaks_N": {
+    "clean_command": 12.0,
+    "clean_actuator": 11.999968450565413,
+    "wrong_command": 15.0,
+    "wrong_actuator": 14.996666878378834
+  },
+  "commands": 15,
+  "timeouts": 0,
+  "preserved": {
+    "original_public_inputs": true,
+    "untouched_baseline": true,
+    "official_toolchain": true
+  },
+  "raw_report_sha256": {
+    "baseline_native_default": "377eef3a77bd8cdc6013e172f6c7eb922011990c4e1f7008cc95df7cd232acb7",
+    "baseline_native_strict": "da7e302ccc9016dbcb29abb2c9ee00661cfd18dd6cb79646ee60ec77e0f274e1",
+    "trial_native_default": "4a3f5d5436919278ea3b9ef5b6f43343e3f9e45ac69ac9db2f40619872828593",
+    "trial_native_strict": "b74fc519aef905de075934152b01d4d10b8c60c7f3f36faf54769a9e7327df9c",
+    "clean_initial": "6765a05a6600c979402f3817b67f33b1fba862a1db823fd3a105b09ff8086a9e",
+    "wrong_15N_actuator": "e1862afb2ebb0eb469263e39836d48a3d74d76d46ac0b808cc127d7d18fc5ba8",
+    "clean_final": "6765a05a6600c979402f3817b67f33b1fba862a1db823fd3a105b09ff8086a9e"
+  },
+  "driver_sha256": "4ffa770b24e5d0dce3b69a8e8b06b77c4912616adba0815d9c06f519c0b82c53",
+  "not_qualified": [
+    "clean dependency-inclusive native validation",
+    "changed-contract publication through the graphical tool",
+    "native exchange/viewpoint execution semantics",
+    "real-project adoption/acceptance",
+    "hosted CI for this derivative",
+    "physical hardware or deployed operation"
+  ],
+  "platform": "Linux / AlmaLinux; no Windows test is required or claimed.",
+  "raw_evidence": "Retained separately; no public raw downloads claimed.",
+  "consumers_changed": false,
+  "shared_services_changed": false,
+  "Windows_controls_changed": false,
+  "full_issue_7_complete": false,
+  "release_created": false
+}

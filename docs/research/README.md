@@ -28,4 +28,4 @@ history, discussions, caches or clones have been purged. The [publication review
 owns that boundary.
 
 - [SkyView reference-project trial for v0.3.0](skyview-v030-qualification.md): fresh attested-tool,
-  native/render/behavior evidence; strict dependency errors and untested exchange/project scope retained.
+  bounded native/render/behavior, API, browser and contract trials; strict dependency and broader project gaps retained.

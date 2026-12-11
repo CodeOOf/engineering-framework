@@ -10,7 +10,7 @@
     "publication_receipt": "../v0.2.0/publication.json"
   },
   "preparation_base": "1cf8b701d06d85f6b12fdf4bc257c8edb66c1276",
-  "preparation_source_state": "Uncommitted working tree; supplied development-export revision identifies base context only.",
+  "preparation_source_state": "Reviewed preparation c13401e458a50c37e4976a64057dd8306317c0d1 is signed and pushed with passing exact-revision push CI. Later qualification/recording edits remain uncommitted; no v0.3.0 release is claimed.",
   "current_VERSION": "0.2.0",
   "intended_release": "v0.3.0",
   "hosted_tracking": {
@@ -88,10 +88,10 @@
     }
   },
   "incomplete_outcomes": {
-    "tool_qualification": "Public reference native/render/numerical checks, API payload/reimport/stale-save/unsafe-import checks, and selected saved-view browser/navigation review passed their bounded scopes. Strict-library lint still failed on 96 errors; broader layout/navigation coverage, native exchange semantics, changed-contract and real-project acceptance remain incomplete.",
+    "tool_qualification": "Bounded public native/render/numerical, API payload/refusal, selected browser and native-parameter-to-numerical-consumer checks passed. Strict-library lint still failed on the retained 96 errors; broader layout/navigation, native exchange/viewpoint semantics, graphical changed-contract publication and real-project acceptance remain incomplete.",
     "implementation_and_cross_domain_pilots": "Bounded local software pilot #13 completed. #9 retains its required tool dependency and recorded scoped assessment; infrastructure #12 needs an authorized project-owned change and current checks.",
     "compatibility_and_maintenance": "Bounded software limits are recorded. The accepted cross-domain compatibility and maintenance assessment remains incomplete; no measurements are fabricated.",
-    "signed_source_integration_tag_CI_and_publication": "Pending completed candidate and human handoffs/acceptance."
+    "signed_source_integration_tag_CI_and_publication": "Signed preparation push and exact-revision push CI verified. Accepted integration, completed-candidate/tag CI, final assets and release publication remain pending."
   },
   "preserved": {
     "v010_and_v020_release_identities": true,
@@ -140,5 +140,33 @@
     "owned_listener_closed": true,
     "full_issue_7_complete": false,
     "pixel_exact_or_native_viewpoint_claim": false
+  },
+  "verified_preparation_source": {
+    "record": "source-verification.json",
+    "record_sha256": "e8d5f12404f0ff0ec1c77e8f41a47a640858c5b630d7a20b39d175e8380d526b",
+    "source": "c13401e458a50c37e4976a64057dd8306317c0d1",
+    "tree": "e9fa1d273243ca2ed51b52b70b284dfe1bef7aff",
+    "signed_push_verified": true,
+    "exact_push_CI": "passed",
+    "draft_PR": 21,
+    "merged": false
+  },
+  "qualification_platform": {
+    "selected": "Linux / AlmaLinux",
+    "Windows_tests_required": false,
+    "owner_decision": "2026-12-11: Windows testing excluded from remaining v0.3.0 qualification; historical attempts preserved.",
+    "Windows_controls_changed": false
+  },
+  "bounded_tool_contract": {
+    "record": "../../qualification/skyview-v0.3.0/attempt-005/public-summary.json",
+    "record_sha256": "c38e8ad9d698d118eb427f528ff36ca8c578dfb364f7e4134915238eef312015",
+    "result": "passed_bounded_public_fixture_native_contract_propagation",
+    "force_limit_N": 12,
+    "stale_input_and_wrong_implementation_refused": true,
+    "clean_initial_final_reports_identical": true,
+    "strict_dependency_result": "failed_on_retained_96_library_errors",
+    "full_issue_7_complete": false,
+    "consumer_changes": false,
+    "hosted_derivative_CI_claimed": false
   }
 }
