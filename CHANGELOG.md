@@ -4,6 +4,21 @@
 
 ### Documentation
 
+- Prepare the v0.3.0 acceptance record with explicit real-project gates and the owner-delegated #9 scope decision.
+- Add a portable pilot workflow linking accepted contracts, implementation, current checks and
+  compatibility/maintenance lessons; include it in both reviewed guidance selections.
+- Clarify the published v0.2.0 source pin and keep v0.3.0 preparation explicitly unreleased.
+- Retain fresh attested SkyView reference-project results, including the failed strict dependency gate,
+  96 library errors and untested exchange/project claims; broader qualification remains incomplete.
+
+- Retain the bounded public ZIP/reimport/stale-save trial, its corrected fixture and original failed
+  attempt; keep native/changed-contract gaps explicit.
+- Record populated selected saved views and two source-navigation routes in the built-in browser;
+  broader layout/navigation coverage and native viewpoint execution remain unqualified.
+- Record #9's owner-delegated first-implementation acceptance without claiming a native contract revision.
+- Record the owner-approved anonymous local software pilot and its bounded evidence; retain
+  separate implementation-adoption, infrastructure, tool and release gates.
+
 - Record the published v0.2.0 baseline, downloaded asset verification and release backlog closeout.
   Released source, tags, assets and consuming projects stay unchanged.
 

@@ -19,9 +19,11 @@ checks require Python 3.11 or later. A consuming project uses its own implementa
    [infrastructure](../profiles/infrastructure.md) for provisioning or operations, and
    [software](../profiles/software.md) for application changes. Select only applicable profiles.
 2. **Select the baseline.** Use a reviewed framework release and verify its full source commit
-   against its release record. v0.2.0 preparation is an unreleased candidate until the signed source,
-   tag, hosted checks and publication are verified. Do not treat a working tree or floating branch
-   as a released baseline. Review [rights](../RIGHTS.md) for historical v0.1.0 terms.
+   against its release record. The published
+   [v0.2.0 release](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.2.0) names source
+   `c0bf20167ed53a7404ebe766f9b7385291d583e9`. Check its signed tag and release evidence before using
+   that pin. Later working-tree changes and v0.3.0 preparation remain unreleased until their own gates
+   pass. Review [rights](../RIGHTS.md) for historical v0.1.0 terms.
 3. **Copy the guidance.** In your project, create `.engineering/framework/`. From the reviewed
    baseline, copy `docs/core.md`, `docs/native-mbse.md`, `docs/standards.md`,
    `docs/verification.md`, `libraries/sysmod/lock.json` and the selected profile files,
@@ -73,6 +75,9 @@ installation is required.
 3. **Implement and exercise it.** Make the smallest change that satisfies the accepted scenario. Run
    the same project-owned gate locally and in CI. Record the newest result, source/input/tool pins,
    scope and remaining gaps. Obtain acceptance against the design and evidence.
+
+For a real adoption pilot, follow [the project-owned trial](pilots.md) and record compatibility,
+remaining limits and actual maintenance effort with its accepted evidence.
 
 For a modeled project, keep native sources under `architecture/models/` and derived views under
 `architecture/generated/`, organized by the owning system/subsystem. Preserve existing source

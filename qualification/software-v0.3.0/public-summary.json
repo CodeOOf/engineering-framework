@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "record_id": "FRAMEWORK-SW-PILOT-2026-12-11-001",
+  "observed_on": "2026-12-11",
+  "status": "passed_bounded_local_software_pilot",
+  "issue": "https://github.com/CodeOOf/engineering-framework/issues/13",
+  "public_disclosure": "Human approved this anonymous summary on 2026-12-11; project identities and raw records remain private.",
+  "approved_summary": "An owner-approved local command-line component was implemented against existing accepted contracts,\npreserving project-owned sources, implementation order and licensing. A pinned Linux toolchain built\nthe component and its checker with zero warnings and errors. All sixteen design-based cases passed\non the initial and final clean runs; two deliberate production mutations were rejected at the intended\nassertions. The local source commit's OpenPGP signature was verified.\n\nThe outcome is bounded to the component's command-line callers. Hosted CI, web editing, authorization,\ndraft/session behavior, deployment, independent delivery and crash/concurrency guarantees were not\nqualified. Immutable revision content remains an input-owner obligation, and explicitly selecting an\nolder identical output remains allowed. Exact source/tool identities and unsuccessful attempts are\nretained in owner-held evidence; this summary does not claim those private records are publicly\ndownloadable or that a persistent framework snapshot was installed.",
+  "ordinary_cases": 16,
+  "child_commands_per_clean_run": 48,
+  "clean_runs": 2,
+  "intended_production_mutations_rejected": 2,
+  "local_source_signature": "verified OpenPGP",
+  "persistent_framework_snapshot_installed": "not claimed",
+  "hosted_CI_or_deployment_qualified": false,
+  "broader_implementation_adoption_complete": false,
+  "evidence_boundary": "Exact identities and unsuccessful attempts are retained by the owner; this record is not a public download receipt for private evidence."
+}

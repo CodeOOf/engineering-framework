@@ -31,7 +31,9 @@ selected content and source-only links. Original framework material must carry t
    path. The synthetic result does not qualify every real project, tool or modeling construct.
 4. Compare the bundle and public preview independently with their selections. Retain the license
    and notices, check local links and verify the included quick start from the exported tree.
-5. Review the [v0.2.0 acceptance record](../docs/releases/v0.2.0.md). Publish only after the reviewed
+5. Review the acceptance record for the intended release: current
+   [v0.3.0 preparation](../docs/releases/v0.3.0.md) and published
+   [v0.2.0 evidence](../docs/releases/v0.2.0.md) remain distinct. Publish only after the reviewed
    signed source, hosted checks, immutable tag and release assets have been verified and accepted.
 
 ## Preserve release and history evidence

@@ -11,6 +11,7 @@ ready. Adopt the parts that fit your project and preserve its established practi
   [software](profiles/software.md) or [infrastructure](profiles/infrastructure.md) profiles.
 - Follow [versioned adoption and updates](docs/adoption.md); use [templates](templates/README.md)
   when a change needs a record.
+- [Prove one adoption](docs/pilots.md) through a project-owned contract change and current checks.
 - Try the [standalone example](examples/standalone/README.md) using synthetic data and project-owned checks.
 
 No personal agent configuration, private repository, account credential or running modeling server is
@@ -30,7 +31,8 @@ python3 tools/check.py
 - [Publication review](distribution/publication.md) covers the whole public source and selected exports.
 - [Research summaries](docs/research/README.md), [roadmap](docs/roadmap.md) and
   [establishment record](docs/establishment.md) retain provenance and outstanding work.
-- [v0.2.0 acceptance and migration](docs/releases/v0.2.0.md), [v0.1.0 history](docs/releases/v0.1.0.md)
+- [v0.3.0 preparation and remaining gates](docs/releases/v0.3.0.md),
+  [v0.2.0 acceptance and migration](docs/releases/v0.2.0.md), [v0.1.0 history](docs/releases/v0.1.0.md)
   and [changelog](CHANGELOG.md) distinguish preparation from published releases.
 - [Agent instructions](AGENTS.md), [contributing](CONTRIBUTING.md) and [security](SECURITY.md)
   cover work on this repository.

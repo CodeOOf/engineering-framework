@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "repository": "https://github.com/Rexus/SkyView",
+  "commit": "8384bfcdf27756af7f285c1143a7efdf57e1aa6f",
+  "files": [
+    {
+      "path": "LICENSE",
+      "git_blob": "ef0393204170526345fc05d1de3137eb93aea46f",
+      "sha256": "c3cab1c3192b0b0319708f19479857a9ba22f9e3893ee902b4e6d901ffbb66db",
+      "bytes": 1103
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "git_blob": "cd4b667130d428bccfef10752fc500164c16e395",
+      "sha256": "ce7a34a1a41dfdca159cc6e1d2c996306d2236306a4b7225b143b903a8c5f8c9",
+      "bytes": 76727
+    },
+    {
+      "path": "examples/inverted-pendulum/.skyview.project.json",
+      "git_blob": "0a582824467245f7fb290ef058abdebd376794a2",
+      "sha256": "1a3a284a2908ec93dac4bc58af75c4dabec0d087064633d39f4262668a1fa9e4",
+      "bytes": 223
+    },
+    {
+      "path": "examples/inverted-pendulum/README.md",
+      "git_blob": "4044f625c8d32b55551401a664cc85b235c4d291",
+      "sha256": "7d5fa652f9a53e0cdaf5b765c814433e7c41bf36fcfd4ea0fad5c2332c59ac9f",
+      "bytes": 607
+    },
+    {
+      "path": "examples/inverted-pendulum/models/.InvertedPendulum.views.json",
+      "git_blob": "814ddcc2228572eda317521bc3b7eb29f1e2603b",
+      "sha256": "d6002aa76232b6d9e0d12d2d9d25af2e3226f75bd118a93dd7dc4cda0ea4f580",
+      "bytes": 966
+    },
+    {
+      "path": "examples/inverted-pendulum/models/InvertedPendulum.sysml",
+      "git_blob": "c071417fbd9204203ed31e15cd940cea4abe7648",
+      "sha256": "d0a9791e481ec1c942f9c2c1cc5f89829ef76fcf78d69982dc1e0b7232065b31",
+      "bytes": 1389
+    },
+    {
+      "path": "examples/inverted-pendulum/models/PendulumParameters.sysml",
+      "git_blob": "1751808a0b977bc625e7760426cd34733f1d019f",
+      "sha256": "e0db7181ad76b425dbbbca7cd3a2748ca54b1834cbc6f118c935ea9228de227b",
+      "bytes": 3132
+    },
+    {
+      "path": "examples/inverted-pendulum/models/PendulumRequirements.sysml",
+      "git_blob": "b58b8af039b4073acd6375766026cea69d8a7fa0",
+      "sha256": "64b686e49f7eba8c33554636329acd40e97400d17fef13e179e2142f0a3758c6",
+      "bytes": 2588
+    },
+    {
+      "path": "examples/inverted-pendulum/models/PendulumVerification.sysml",
+      "git_blob": "ee0e34d19b06860370a404aafafd5cc5e8e82bdc",
+      "sha256": "b32eaeb86545e4fba6ba6819976dc29104bcf090f0284811df9b267aaedea91c",
+      "bytes": 1640
+    },
+    {
+      "path": "examples/inverted-pendulum/models/control/.PendulumControl.views.json",
+      "git_blob": "a39508036031e70fb9184bd0111c7dfee05d5611",
+      "sha256": "5408a99cb205d18174878eb738685e8ad3cab2b73946d936ccdacf2faf1bc78c",
+      "bytes": 5115
+    },
+    {
+      "path": "examples/inverted-pendulum/models/control/PendulumControl.sysml",
+      "git_blob": "884781ec78318880c2b41c1d5fa7a2043d0acc9e",
+      "sha256": "d91b33c0c7df7766afd46d546388c4065bb84a526872eedcec8c1def80d88116",
+      "bytes": 7668
+    },
+    {
+      "path": "examples/inverted-pendulum/models/control/PendulumControlLaws.sysml",
+      "git_blob": "2d0782a3cb3589d4f3a0f9d2de672fd73ead4b0c",
+      "sha256": "3ac5bd508c816d90c6950ba4f3b63c96d58a08781a0d68e9b5f1f17bb4b16acb",
+      "bytes": 3287
+    },
+    {
+      "path": "examples/inverted-pendulum/models/mechanics/PendulumDynamics.sysml",
+      "git_blob": "e9db2e7e48672fce416dd3d32f8433d8f08a4909",
+      "sha256": "bc6912f6715164c002722153fa506d7ebd03f07df0fa128ae272e9f1f4977808",
+      "bytes": 2523
+    },
+    {
+      "path": "examples/inverted-pendulum/models/mechanics/PendulumMechanics.sysml",
+      "git_blob": "9ba096c22c016efd9f5407718994244388a00113",
+      "sha256": "17942776c9131d9d455941f6adc993a829e3e56069d0ed18acb805f75909849b",
+      "bytes": 1533
+    },
+    {
+      "path": "examples/inverted-pendulum/simulation/dynamics.py",
+      "git_blob": "ce6c471f15b9b682e3784e8c3fe7df26d79c2cf9",
+      "sha256": "87c9640c4ec4100fe61729a04caaa8617071b711e510e644f3ae623aed14d212",
+      "bytes": 6888
+    },
+    {
+      "path": "examples/inverted-pendulum/simulation/equations.py",
+      "git_blob": "26b70010b9ffc3a974c3fefb0f7793b2d0bbb892",
+      "sha256": "79a0b47839913fcad531123a9bc3eb9c94357fd593639ae41a9d5cc5f6374ea3",
+      "bytes": 5357
+    },
+    {
+      "path": "examples/inverted-pendulum/simulation/model.json",
+      "git_blob": "0785d57bd350102c9a4c75607fe624c318f6e439",
+      "sha256": "a494e8997abd81339694464663e397afc10eea2e011103fe10e8a0c4c62348dc",
+      "bytes": 21310
+    },
+    {
+      "path": "examples/inverted-pendulum/simulation/model.py",
+      "git_blob": "4fa08a61a4235dc0400c0d1e45e819e6911b4962",
+      "sha256": "8cde7b04ac94bc74eb0ab579c7e0dc3e8ceab3048e124f1adeb8427fe2991b56",
+      "bytes": 7443
+    },
+    {
+      "path": "examples/inverted-pendulum/simulation/plots.py",
+      "git_blob": "324613b58489c3c8451c9966a44354665f1d0a43",
+      "sha256": "a07e7f26e2849a0f94c0d4e313384f946a0d542e7116f8caf06d6f3160651b91",
+      "bytes": 5934
+    },
+    {
+      "path": "examples/inverted-pendulum/simulation/requirements.txt",
+      "git_blob": "92a0641269132667173cfea607e0dadcd8459b24",
+      "sha256": "a4ee9111f316419d5f1403cc45af2592f9e63e89587e47ad59e9734b45d89699",
+      "bytes": 46
+    },
+    {
+      "path": "examples/inverted-pendulum/simulation/run.py",
+      "git_blob": "e0849c59b0b475e7b1e0929e92d5182b3f3cc0df",
+      "sha256": "633149b7ced6ab1e4525fdbf2799fb931f44e8dfa4db6cc42172b24f7d0fc19a",
+      "bytes": 11190
+    }
+  ]
+}

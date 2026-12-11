@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "record_id": "FRAMEWORK-Q-EXCHANGE-2026-12-11-003",
+  "observed_on": "2026-12-11",
+  "status": "passed_bounded_public_payload_exchange_API",
+  "official_tool": "SkyView v0.13.0",
+  "source": "8384bfcdf27756af7f285c1143a7efdf57e1aa6f",
+  "public_inputs": "../attempt-001/public-inputs.json",
+  "selected_native_files": 8,
+  "selected_saved_view_files": 2,
+  "selection": [
+    "models/.InvertedPendulum.views.json",
+    "models/InvertedPendulum.sysml",
+    "models/PendulumParameters.sysml",
+    "models/PendulumRequirements.sysml",
+    "models/PendulumVerification.sysml",
+    "models/control/.PendulumControl.views.json",
+    "models/control/PendulumControl.sysml",
+    "models/control/PendulumControlLaws.sysml",
+    "models/mechanics/PendulumDynamics.sysml",
+    "models/mechanics/PendulumMechanics.sysml"
+  ],
+  "project_root": "Synthetic root .skyview.project.json preserves declared models/ paths.",
+  "retained_unsuccessful_attempt": "Attempt 002 stopped at a filename assertion because its fixture omitted the root manifest; the tagged importer intentionally strips one enclosing folder. It remains failed, not relabeled.",
+  "results": {
+    "health_and_identity": "passed",
+    "ZIP_import_export": "HTTP201/200; all ten model/view payload bytes and declared paths preserved",
+    "two_reimports": "Distinct intentional clone catalog IDs with identical source/view payloads; not in-place identity synchronization",
+    "stale_save": "HTTP409; every exported member unchanged from immediately before refusal",
+    "source_restoration": "Original source restored with its current revision precondition",
+    "unsafe_archive": "HTTP400; catalog unchanged, no escaped file, source export unchanged",
+    "cleanup": "Owned process exited after SIGTERM; temporary listener verified closed; no shared service or consumer changed"
+  },
+  "HTTP_requests": 19,
+  "not_qualified": [
+    "browser navigation and layout parity",
+    "native model or library semantics in this attempt",
+    "changed native contract through implementation/consumers",
+    "native viewpoint/expose/condition execution"
+  ],
+  "strict_dependency_inclusive_gate": "Prior actual failure on 96 library errors remains unsatisfied and is not waived.",
+  "raw_evidence": "Retained separately; this record does not claim public raw downloads.",
+  "consumers_changed": false,
+  "shared_services_changed": false,
+  "Windows_controls_changed": false,
+  "full_issue_7_complete": false
+}

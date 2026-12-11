@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "record_id": "FRAMEWORK-v0.3.0-PREPARATION-2026-12-11",
+  "status": "unreleased_preparation_required_pilot_and_release_gates_pending",
+  "observed_on": "2026-12-11",
+  "repository": "CodeOOf/engineering-framework",
+  "accepted_baseline": {
+    "release": "v0.2.0",
+    "source": "c0bf20167ed53a7404ebe766f9b7385291d583e9",
+    "publication_receipt": "../v0.2.0/publication.json"
+  },
+  "preparation_base": "1cf8b701d06d85f6b12fdf4bc257c8edb66c1276",
+  "preparation_source_state": "Uncommitted working tree; supplied development-export revision identifies base context only.",
+  "current_VERSION": "0.2.0",
+  "intended_release": "v0.3.0",
+  "hosted_tracking": {
+    "issue": "https://github.com/CodeOOf/engineering-framework/issues/20",
+    "milestone": "https://github.com/CodeOOf/engineering-framework/milestone/3",
+    "milestone_state": "open",
+    "dependent_issues": [
+      7,
+      9,
+      11,
+      12,
+      13
+    ],
+    "mandatory_outcomes_complete": false,
+    "accepted_maintainer_decision": {
+      "issue": 11,
+      "state": "closed",
+      "state_reason": "completed",
+      "native_status": "Done",
+      "closed_at": "2026-12-11T07:59:30Z",
+      "url": "https://github.com/CodeOOf/engineering-framework/issues/11"
+    },
+    "completed_software_pilot": {
+      "issue": 13,
+      "state": "closed",
+      "state_reason": "completed",
+      "closed_at": "2026-12-11T19:06:08Z",
+      "url": "https://github.com/CodeOOf/engineering-framework/issues/13",
+      "scope": "owner-approved bounded local CLI technical outcome only"
+    }
+  },
+  "owner_scope": {
+    "framework_work_and_chat_coordination": "authorized",
+    "replacement_software_pilot": "selected; private details retained by owner",
+    "initial_implementation_proposal": "Superseded by the separately approved bounded local software pilot; exact private source remains owner-held.",
+    "consumer_application": "Separately authorized for the bounded local pilot; Framework maintenance grants no other consumer-change authority.",
+    "optional_maintainer_decision": "Accepted 2026-12-11: retain existing SkyView guidance; no managed snapshot and no consumer changes.",
+    "software_summary_disclosure": "Human approved the anonymous summary on 2026-12-11; no private identities, code, paths or source hashes are published.",
+    "implementation_pilot_acceptance": "Owner delegated the choice on 2026-12-11: accept a bounded first implementation of existing intent for #9, with explicit task record and unchanged dependencies; no native contract revision claimed."
+  },
+  "local_preparation_checks": {
+    "foundation": {
+      "result": "passed",
+      "command": "python3 -B tools/check.py",
+      "scope": "Foundation consistency and bounded current-tree publication rules; no native, product or hosted-state claim."
+    },
+    "regression_suite": {
+      "result": "passed",
+      "tests": 32,
+      "command": "python3 -B -m unittest discover -s tests -p 'test_*.py'"
+    },
+    "standalone_rehearsal": {
+      "result": "passed",
+      "declared_cases": 19,
+      "command": "python3 -B examples/standalone/rehearse.py --output <new-report>",
+      "scope": "Synthetic snapshot and sample behavior only; not a real consumer pilot."
+    },
+    "public_preview": {
+      "result": "passed",
+      "files": 26,
+      "markdown_files": 22,
+      "local_links": 94,
+      "all_bytes_match_separate_selection": true
+    },
+    "development_exports": {
+      "result": "passed",
+      "version_label": "v0.3.0-dev",
+      "selected_files": 24,
+      "bytes": 112640,
+      "repeat_archives_identical": true,
+      "sha256": "2ee716a7f4f01530e4220480bd04a2ec882f63501a394563d0091996e492bac4",
+      "all_member_hashes_match_current_selected_source": true,
+      "license_and_notices_present": true,
+      "immutable_release_asset": false
+    }
+  },
+  "incomplete_outcomes": {
+    "tool_qualification": "Public reference native/render/numerical checks, API payload/reimport/stale-save/unsafe-import checks, and selected saved-view browser/navigation review passed their bounded scopes. Strict-library lint still failed on 96 errors; broader layout/navigation coverage, native exchange semantics, changed-contract and real-project acceptance remain incomplete.",
+    "implementation_and_cross_domain_pilots": "Bounded local software pilot #13 completed. #9 retains its required tool dependency and recorded scoped assessment; infrastructure #12 needs an authorized project-owned change and current checks.",
+    "compatibility_and_maintenance": "Bounded software limits are recorded. The accepted cross-domain compatibility and maintenance assessment remains incomplete; no measurements are fabricated.",
+    "signed_source_integration_tag_CI_and_publication": "Pending completed candidate and human handoffs/acceptance."
+  },
+  "preserved": {
+    "v010_and_v020_release_identities": true,
+    "prior_unsuccessful_qualification_evidence": true,
+    "existing_consumer_practices_and_adoptions": true
+  },
+  "consuming_projects_changed": false,
+  "release_publication_performed": false,
+  "bounded_tool_trial": {
+    "record": "../../qualification/skyview-v0.3.0/attempt-001/public-summary.json",
+    "record_sha256": "c83b9587b6242f888a20d842ded9b51180295a01f1199ab6da347c2cd0cdfa66",
+    "input_manifest": "../../qualification/skyview-v0.3.0/attempt-001/public-inputs.json",
+    "input_manifest_sha256": "6a500a27fed59b50936d850d7553113743ff14be857a5af2a146fd0ff6605939",
+    "pinned_public_source": "8384bfcdf27756af7f285c1143a7efdf57e1aa6f",
+    "scoped_project_result": "passed; eight native files, zero project errors and warnings",
+    "official_library_errors": 96,
+    "strict_dependency_result": "failed, exit 1",
+    "full_framework_issue_7_complete": false,
+    "errors_waived": false
+  },
+  "consuming_projects_changed_scope": "This Framework preparation does not change consumers; the separately authorized software pilot is recorded independently.",
+  "bounded_software_pilot": {
+    "record": "../../qualification/software-v0.3.0/public-summary.json",
+    "record_sha256": "cfadb7868129344ab5a175815f91cdd4d3fd0b00444189366b5832c69c42068d",
+    "issue": 13,
+    "result": "passed_bounded_local_software_pilot",
+    "public_summary_approved": true,
+    "full_implementation_adoption_issue_9_complete": false,
+    "hosted_consumer_CI_or_deployment_claimed": false
+  },
+  "bounded_tool_exchange": {
+    "record": "../../qualification/skyview-v0.3.0/attempt-003/public-summary.json",
+    "record_sha256": "ba02b1ab83dd043d6de0c86eefbabc2a0206478625ce534fe7a3bce714a44fc0",
+    "result": "passed_bounded_public_payload_exchange_API",
+    "earlier_fixture_failure_retained": true,
+    "full_issue_7_complete": false,
+    "browser_or_new_native_semantic_claim": false
+  },
+  "bounded_tool_browser": {
+    "record": "../../qualification/skyview-v0.3.0/attempt-004/public-summary.json",
+    "record_sha256": "030860953f70e109c027eff75dbaa401327992325387aef18086b5ccc41f7d36",
+    "result": "passed_bounded_selected_saved_view_browser_review",
+    "selected_saved_views": 2,
+    "selected_source_navigation_routes": 2,
+    "all_ten_model_view_payloads_preserved": true,
+    "owned_listener_closed": true,
+    "full_issue_7_complete": false,
+    "pixel_exact_or_native_viewpoint_claim": false
+  }
+}

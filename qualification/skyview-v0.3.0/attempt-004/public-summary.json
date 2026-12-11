@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "record_id": "FRAMEWORK-Q-BROWSER-2026-12-11-004",
+  "observed_on": "2026-12-11",
+  "status": "passed_bounded_selected_saved_view_browser_review",
+  "official_tool": "SkyView v0.13.0",
+  "source": "8384bfcdf27756af7f285c1143a7efdf57e1aa6f",
+  "public_inputs": "../attempt-001/public-inputs.json",
+  "route": "Built-in browser through fresh isolated project picker, files and saved-view buttons.",
+  "selected_views": [
+    {
+      "file": "models/InvertedPendulum.sysml",
+      "view": "system-overall",
+      "populated_nodes": 3,
+      "connections": 0,
+      "result": "Experiment and its mechanics/control parts displayed with expected hierarchy and types; selected control Show in Code reached its matching source breadcrumb/declaration."
+    },
+    {
+      "file": "models/control/PendulumControl.sysml",
+      "view": "control-loop",
+      "populated_nodes": 7,
+      "connections": 7,
+      "result": "The seven selected parts and named control-loop connections displayed in the saved arrangement; selected controller Show in Code reached its matching source breadcrumb/declaration."
+    }
+  ],
+  "method": "Manual built-in-browser AX and screenshot review; selection/navigation only, no source or layout editing.",
+  "source_preservation": "All eight native and two saved-view payloads remained byte-identical; no extra exported members.",
+  "cleanup": "Owned temporary server exited 0 after SIGTERM; listener verified closed.",
+  "not_qualified": [
+    "pixel-exact layout parity",
+    "every node or cross-file navigation route",
+    "native viewpoint/expose/condition execution",
+    "changed-contract propagation",
+    "full native exchange semantics",
+    "clean strict-library validation"
+  ],
+  "strict_dependency_inclusive_gate": "Prior actual failure on 96 library errors remains unsatisfied and is not waived.",
+  "raw_evidence": "Retained separately; no public raw downloads claimed.",
+  "consumers_changed": false,
+  "shared_services_changed": false,
+  "Windows_controls_changed": false,
+  "full_issue_7_complete": false
+}

@@ -38,7 +38,7 @@
     {
       "id": "v0.1.0",
       "githubUrl": "https://github.com/CodeOOf/engineering-framework/milestone/1",
-      "title": "v0.1.0 — Useful foundation",
+      "title": "v0.1.0 \u2014 Useful foundation",
       "goal": "A private, reviewable core with profiles, templates, an explicit adoption contract and a real hosted backlog.",
       "exitCriteria": [
         "Complete docs/releases/v0.1.0.md acceptance with owner evidence",
@@ -49,7 +49,7 @@
     {
       "id": "v0.2.0",
       "githubUrl": "https://github.com/CodeOOf/engineering-framework/milestone/2",
-      "title": "v0.2.0 — Public standalone foundation",
+      "title": "v0.2.0 \u2014 Public standalone foundation",
       "goal": "Make the public method independently adoptable with MIT rights, project-owned checks and synthetic snapshot safety evidence.",
       "exitCriteria": [
         "Complete docs/releases/v0.2.0.md and explicit remaining owner decisions",
@@ -61,7 +61,7 @@
     {
       "id": "v0.3.0",
       "githubUrl": "https://github.com/CodeOOf/engineering-framework/milestone/3",
-      "title": "v0.3.0 — Cross-domain reuse",
+      "title": "v0.3.0 \u2014 Cross-domain reuse",
       "goal": "Demonstrate separately authorized implementation pilots, broader native tool/view qualification and cross-domain reuse.",
       "exitCriteria": [
         "Authorized pilots retain their own accepted sources, rights and gates",
@@ -199,7 +199,7 @@
       "acceptance": [
         "Obtain separate consumer-change authorization",
         "Record framework pin, scope, profile, extensions and check route",
-        "Carry one accepted contract change through implementation and newest evidence",
+        "Carry the owner-accepted bounded first implementation of existing intent through current checks; do not claim a native contract revision",
         "Preserve project-owned backlog, rights and accepted sources"
       ]
     },
@@ -317,7 +317,35 @@
         "Resolve public-source/history decisions before release acceptance",
         "Verify signed source, hosted CI, signed tag and accepted public release with actual receipts"
       ]
+    },
+    {
+      "id": "EF-016",
+      "title": "Qualify and release cross-domain v0.3.0",
+      "capability": "C05",
+      "milestone": "v0.3.0",
+      "dependsOn": [
+        "EF-007",
+        "EF-008",
+        "EF-009",
+        "EF-010",
+        "EF-011"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/20",
+      "acceptance": [
+        "Complete the accepted tool qualification, real implementation and cross-domain pilot outcomes with current project-owned evidence",
+        "Resolve optional maintainer guidance independently of product behavior and record compatibility, limitations and maintenance effort",
+        "Pass Linux checks, reviewed public first-use paths and deterministic selected exports while preserving rights and confidential inputs",
+        "Verify signed source, accepted integration, exact-revision CI, signed immutable tag and explicitly accepted public release with downloaded asset receipts"
+      ]
     }
   ],
-  "publicTransition": "2026-12-10: owner authorized standalone public v0.2.0 preparation and MIT original content; nonpublic seed detail redacted, original records retained outside public source."
+  "publicTransition": "2026-12-10: owner authorized standalone public v0.2.0 preparation and MIT original content; nonpublic seed detail redacted, original records retained outside public source.",
+  "releaseScopeDecisions": [
+    {
+      "observedOn": "2026-12-11",
+      "work": "EF-008",
+      "decision": "Owner delegated the choice; accept a bounded first implementation of existing intent for this pilot instead of requiring a new contract revision.",
+      "limits": "Explicit framework record and all tool/update-rollback dependencies remain; no native contract-change pass is claimed."
+    }
+  ]
 }
