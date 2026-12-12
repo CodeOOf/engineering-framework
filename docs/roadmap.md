@@ -18,7 +18,7 @@ completion remain GitHub-owned. This plan has no invented due dates.
 | --- | --- | --- |
 | Historical | v0.1.0 | Original private foundation; immutable source/tag and release evidence |
 | Released | v0.2.0 | Standalone public MIT framework, native modeling guidance, portable adoption and synthetic update/rollback evidence |
-| Later | v0.3.0 | Separately authorized implementation pilots, broader tool/view qualification and cross-domain reuse |
+| In preparation | v0.3.0 | Separately authorized implementation pilots, broader tool/view qualification and cross-domain reuse |
 
 ## Public v0.2.0 scope decision
 
@@ -44,10 +44,19 @@ The library is optional and is not included in guidance bundles.
 
 ## Independent follow-up work
 
+The [v0.3.0 acceptance record](releases/v0.3.0.md) owns the current preparation gates;
+[release preparation #20](https://github.com/CodeOOf/engineering-framework/issues/20) tracks completion.
+Use the [pilot workflow](pilots.md) for each separately authorized project change. Existing
+v0.2.0 synthetic evidence does not complete these real-project outcomes.
+
 - [Tool qualification / #7](https://github.com/CodeOOf/engineering-framework/issues/7):
   actual selected model/view, classification, exchange and implemented behavior evidence.
 - [Implementation pilot / #9](https://github.com/CodeOOf/engineering-framework/issues/9):
   separately authorized adoption carrying an accepted contract through implementation and checks.
+- [Infrastructure pilot / #12](https://github.com/CodeOOf/engineering-framework/issues/12):
+  an authorized operational contract change, with isolated and applicable site evidence kept distinct.
+- [Software pilot / #13](https://github.com/CodeOOf/engineering-framework/issues/13):
+  a bounded accepted contract carried through its owning implementation, callers and current checks.
 - [Optional maintainer adoption / #11](https://github.com/CodeOOf/engineering-framework/issues/11):
   an independent tool's contributors choose their own workflow. Adoption is never a product dependency.
 

@@ -68,6 +68,9 @@ specifications or libraries. Research and operational records are not adoption g
    relevant project gate. Record failures and recovery rather than marking an interrupted update
    complete. Restore any manually changed files from the retained baseline before retrying.
 
+Use the [pilot workflow](pilots.md) to carry one authorized contract change through implementation,
+current checks and a compatibility/maintenance assessment in the owning project.
+
 This is a manual procedure. The isolated
 [standalone rehearsal](https://github.com/CodeOOf/engineering-framework/tree/main/examples/standalone)
 exercises bounded synthetic adoption, drift refusal and rollback; it is not a general installer or
