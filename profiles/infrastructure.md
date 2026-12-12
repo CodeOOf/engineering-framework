@@ -58,3 +58,6 @@ never restore a passing status from older evidence. Report isolated and site res
 Claim high availability or recovery only after relevant live fault/restore evidence meets the agreed
 criteria. A successful build, deployment, simulation or replication setting alone proves neither.
 Record accepted exceptions and the remaining owner/operator action without marking unmet obligations done.
+
+For an adoption pilot, use the [project-owned trial](../docs/pilots.md) and record compatibility,
+conflicts, remaining limits and actual maintenance effort with the accepted evidence.

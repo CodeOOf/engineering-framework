@@ -26,3 +26,6 @@ Nonpublic project records are excluded from this public tree. Original research 
 were preserved separately before cleanup. Removal from the current tree is not a claim that earlier
 history, discussions, caches or clones have been purged. The [publication review](../../distribution/publication.md)
 owns that boundary.
+
+- [SkyView reference-project trial for v0.3.0](skyview-v030-qualification.md): fresh attested-tool,
+  bounded native/render/behavior, API, browser and contract trials; strict dependency and broader project gaps retained.

@@ -62,11 +62,12 @@
       "id": "v0.3.0",
       "githubUrl": "https://github.com/CodeOOf/engineering-framework/milestone/3",
       "title": "v0.3.0 — Cross-domain reuse",
-      "goal": "Demonstrate separately authorized implementation pilots, broader native tool/view qualification and cross-domain reuse.",
+      "goal": "Demonstrate explicitly scoped tool, software and infrastructure reuse while preserving project-owned practices, evidence and independent release gates.",
       "exitCriteria": [
         "Authorized pilots retain their own accepted sources, rights and gates",
         "Qualify selected native view, classification, exchange and implemented behavior claims against exact tools",
-        "Record supported scope, compatibility, remaining gaps and maintenance cost"
+        "Record supported scope, compatibility, remaining gaps and maintenance cost",
+        "Explicitly accept any release tailoring; a source-copy gate is not owning-checkout application or deployment"
       ]
     }
   ],
@@ -178,11 +179,11 @@
       ],
       "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/7",
       "acceptance": [
-        "Pin actual app, parser, language and library identities",
-        "Validate complete authorized project model/imports and inspect populated selected views",
-        "Prove repeated publication and a contract change through consumers",
-        "Separate source preservation, semantic support, layout fidelity and implemented verification",
-        "Link the owning public tool and authorized project qualification work without duplicating implementation"
+        "Pin actual official app, parser, formal language and library identities, and identify the external derived native procedure separately",
+        "Validate both selected complete eight-file project/import closures and inspect two populated views with selected native identity/type preservation",
+        "Prove repeat ZIP publication and the actual Properties 15 N to 12 N change through the numerical consumer with retained refusal controls",
+        "Separate source preservation, semantic support, selected presentation and implemented verification; retain original official strict failures",
+        "Link the owning public tool and bounded qualification record; no default experimental checker, automatic invariants or general interchange claim"
       ]
     },
     {
@@ -199,7 +200,7 @@
       "acceptance": [
         "Obtain separate consumer-change authorization",
         "Record framework pin, scope, profile, extensions and check route",
-        "Carry one accepted contract change through implementation and newest evidence",
+        "Carry the owner-accepted bounded first implementation of existing intent through current checks; do not claim a native contract revision",
         "Preserve project-owned backlog, rights and accepted sources"
       ]
     },
@@ -229,10 +230,10 @@
       ],
       "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/12",
       "acceptance": [
-        "Obtain separate consumer-change authorization and select its accepted baseline",
-        "Preserve project-owned operational inputs, configuration and signing",
-        "Demonstrate one infrastructure contract change with isolated and site obligations separately reported",
-        "Retain failed, stale and incomplete mandatory evidence without substituting historical passes"
+        "Record explicit owner acceptance of the frozen real-project source-copy baseline, scope and task-local guidance for this release; defer owning-checkout application",
+        "Preserve project-owned operational inputs, configuration and signing without modifying the consuming checkout",
+        "Demonstrate the actual source/generated-role policy revision, denial and exact restoration in isolation; keep uncovered site obligations separate",
+        "Retain failed, stale and incomplete mandatory attempts with their original inputs and verdicts; publish only the separately approved anonymous summary"
       ]
     },
     {
@@ -317,7 +318,55 @@
         "Resolve public-source/history decisions before release acceptance",
         "Verify signed source, hosted CI, signed tag and accepted public release with actual receipts"
       ]
+    },
+    {
+      "id": "EF-016",
+      "title": "Qualify and release cross-domain v0.3.0",
+      "capability": "C05",
+      "milestone": "v0.3.0",
+      "dependsOn": [
+        "EF-007",
+        "EF-008",
+        "EF-009",
+        "EF-010",
+        "EF-011"
+      ],
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/20",
+      "acceptance": [
+        "Complete the explicitly accepted bounded tool, software and infrastructure reuse outcomes with current project-owned evidence and recorded scope tailoring",
+        "Resolve optional maintainer guidance independently of product behavior and record compatibility, limitations and maintenance effort",
+        "Pass Linux checks, reviewed public first-use paths and deterministic selected exports while preserving rights and confidential inputs",
+        "Verify signed source, accepted integration, exact-revision CI, signed immutable tag and explicitly accepted public release with downloaded asset receipts"
+      ]
     }
   ],
-  "publicTransition": "2026-12-10: owner authorized standalone public v0.2.0 preparation and MIT original content; nonpublic seed detail redacted, original records retained outside public source."
+  "publicTransition": "2026-12-10: owner authorized standalone public v0.2.0 preparation and MIT original content; nonpublic seed detail redacted, original records retained outside public source.",
+  "releaseScopeDecisions": [
+    {
+      "observedOn": "2026-12-11",
+      "work": "EF-008",
+      "decision": "Owner delegated the choice; accept a bounded first implementation of existing intent for this pilot instead of requiring a new contract revision.",
+      "limits": "Explicit framework record and all tool/update-rollback dependencies remain; no native contract-change pass is claimed."
+    },
+    {
+      "observedOn": "2026-12-12",
+      "work": "EF-007",
+      "status": "owner_accepted",
+      "decision": "Accept the bounded public reference scope, separating official workbench/Properties/ZIP publication from the external derived native validation procedure.",
+      "limits": "Original official strict failures remain failures; no default experimental checker, automatic invariants or whole-library/interchange certification."
+    },
+    {
+      "observedOn": "2026-12-12",
+      "work": "EF-010",
+      "status": "owner_accepted_2026-12-12",
+      "decision": "For v0.3.0 accept the successful frozen real-project source-copy policy revision/restoration outcome, bounded compatibility/maintenance assessment and exact anonymous disclosure; explicitly defer owning-checkout application.",
+      "limits": "No consumer application, persistent adoption, site pass or deployment claim. Project/site obligations and original unsuccessful evidence remain intact.",
+      "originalAcceptance": [
+        "Obtain separate consumer-change authorization and select its accepted baseline",
+        "Preserve project-owned operational inputs, configuration and signing",
+        "Demonstrate one infrastructure contract change with isolated and site obligations separately reported",
+        "Retain failed, stale and incomplete mandatory evidence without substituting historical passes"
+      ]
+    }
+  ]
 }

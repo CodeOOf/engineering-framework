@@ -1,8 +1,8 @@
 # Rights and distribution
 
-Copyright (c) 2026 CodeOOf. Original framework guidance, tools, templates and examples in the
-v0.2.0 source tree are provided under the [MIT license](LICENSE). The owner approved this grant
-on 2026-12-10. Include the copyright and permission notice in copies or substantial portions.
+Copyright (c) 2026 CodeOOf. Original framework guidance, tools, templates and examples in this tree
+are provided under the [MIT license](LICENSE). The owner approved public MIT distribution on
+2026-12-10. Include the copyright and permission notice in copies or substantial portions.
 
 Third-party material retains its own terms. See [third-party notices](THIRD_PARTY_NOTICES.md).
 This grant does not license private project material, third-party standards, books, websites,
@@ -16,9 +16,9 @@ selected file hashes. Each project accepts its own scope, exceptions and verific
 Neither a company account nor personal agent guidance is required.
 
 The original v0.1.0 source, tag and assets retain their historical reserved-rights statements.
-This candidate does not rewrite those assets or pretend they already carried MIT. For public
-adoption use the reviewed v0.2.0 MIT tree when released; existing private snapshots stay pinned
-until their owners separately review an upgrade.
+Public MIT distribution began with v0.2.0; later source changes do not rewrite or relicense those
+historical artifacts. For public adoption select a reviewed MIT release and verify its full source
+commit. Existing snapshots stay pinned until their owners separately review an upgrade.
 
 Research and qualification records are excluded from guidance bundles. The public source itself
 must also be reviewed: an export allowlist does not protect source, issue discussions or history.

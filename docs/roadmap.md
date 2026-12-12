@@ -9,6 +9,7 @@ completion remain GitHub-owned. This plan has no invented due dates.
 
 - [Release increments](#release-increments)
 - [Public v0.2.0 scope decision](#public-v020-scope-decision)
+- [v0.3.0 scope decisions](#v030-scope-decisions)
 - [Independent follow-up work](#independent-follow-up-work)
 - [Maintenance](#maintenance)
 
@@ -18,7 +19,7 @@ completion remain GitHub-owned. This plan has no invented due dates.
 | --- | --- | --- |
 | Historical | v0.1.0 | Original private foundation; immutable source/tag and release evidence |
 | Released | v0.2.0 | Standalone public MIT framework, native modeling guidance, portable adoption and synthetic update/rollback evidence |
-| Later | v0.3.0 | Separately authorized implementation pilots, broader tool/view qualification and cross-domain reuse |
+| Prepared, unreleased | v0.3.0 | Bounded tool and software reuse; accepted infrastructure source-copy tailoring; final source/CI/tag/assets/publication pending |
 
 ## Public v0.2.0 scope decision
 
@@ -42,14 +43,45 @@ The [public qualification summary](research/sysmod-v5.md) retains the unchanged 
 separate corrected-source static pass and all remaining view/execution limitations.
 The library is optional and is not included in guidance bundles.
 
+## v0.3.0 scope decisions
+
+The [acceptance record](releases/v0.3.0.md) owns release readiness. The owner accepted #7's bounded
+split: official SkyView workbench/Properties/ZIP publication and actual numerical consumer, plus a
+separate derived native procedure. Original strict failures and unsupported scope remain visible;
+no experimental checker becomes a default or product dependency.
+
+For #9, the accepted outcome is a bounded first implementation of existing intent with an explicit
+task-local guidance record. No new native contract revision or persistent snapshot is claimed.
+#13 retains its accepted local software scope. #11 retains independent maintainer guidance without
+a managed snapshot.
+
+On 2026-12-12 the owner accepted #12's successful frozen real-project source-copy policy revision,
+denial and restoration gate, its bounded assessment and the separate exact anonymous disclosure.
+Owning-checkout application is deferred, not equated with the copy's success. Applicable site and
+deployment obligations remain project-owned and uncovered here. The accepted bounded
+[compatibility and maintenance record](releases/v0.3.0-compatibility.md) retains those limits.
+
+The roadmap records these decisions explicitly; it does not close hosted work or publish v0.3.0.
+Final combined-source Linux checks, signed source/integration and exact CI, signed tag, reproducible
+assets, publication approval and downloaded-byte verification remain required.
+
 ## Independent follow-up work
 
+The [v0.3.0 acceptance record](releases/v0.3.0.md) owns the current preparation gates;
+[release preparation #20](https://github.com/CodeOOf/engineering-framework/issues/20) tracks completion.
+Use the [pilot workflow](pilots.md) for each separately authorized project change. Existing
+v0.2.0 synthetic evidence does not complete these real-project outcomes.
+
 - [Tool qualification / #7](https://github.com/CodeOOf/engineering-framework/issues/7):
-  actual selected model/view, classification, exchange and implemented behavior evidence.
+  owner-accepted bounded reference scope; integrate its source record and verify hosted closeout.
 - [Implementation pilot / #9](https://github.com/CodeOOf/engineering-framework/issues/9):
-  separately authorized adoption carrying an accepted contract through implementation and checks.
+  accepted first implementation of existing intent, task-local guidance and unchanged dependencies; no native contract revision claimed.
+- [Infrastructure pilot / #12](https://github.com/CodeOOf/engineering-framework/issues/12):
+  accepted source-copy tailoring and exact anonymous disclosure; owning application remains deferred and site obligations remain distinct.
+- [Software pilot / #13](https://github.com/CodeOOf/engineering-framework/issues/13):
+  completed bounded local software scope; broader web/hosted/deployment outcomes are not inferred.
 - [Optional maintainer adoption / #11](https://github.com/CodeOOf/engineering-framework/issues/11):
-  an independent tool's contributors choose their own workflow. Adoption is never a product dependency.
+  completed decision to retain existing self-contained guidance; no managed snapshot or product dependency.
 
 The completed [manual snapshot safety scope / #8](https://github.com/CodeOOf/engineering-framework/issues/8)
 is limited to its 19 declared rehearsal cases. Automation needs separate justification and qualification.

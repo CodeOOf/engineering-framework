@@ -1,0 +1,344 @@
+{
+  "schema": 1,
+  "record_id": "FRAMEWORK-v0.3.0-PREPARATION-2026-12-11",
+  "status": "accepted_bounded_qualification_final_source_signature_CI_integration_tag_assets_publication_pending",
+  "observed_on": "2026-12-12",
+  "repository": "CodeOOf/engineering-framework",
+  "accepted_baseline": {
+    "release": "v0.2.0",
+    "source": "c0bf20167ed53a7404ebe766f9b7385291d583e9",
+    "publication_receipt": "../v0.2.0/publication.json"
+  },
+  "preparation_base": "1cf8b701d06d85f6b12fdf4bc257c8edb66c1276",
+  "preparation_source_state": "Prepared v0.3.0 record overlay. The completed candidate source/signature, exact-revision CI, accepted integration, signed tag, final assets and publication remain pending. Earlier signed preparation and CI fields retain only their dated source scope.",
+  "current_VERSION": "0.3.0",
+  "intended_release": "v0.3.0",
+  "hosted_tracking": {
+    "issue": "https://github.com/CodeOOf/engineering-framework/issues/20",
+    "milestone": "https://github.com/CodeOOf/engineering-framework/milestone/3",
+    "milestone_state": "open",
+    "dependent_issues": [
+      7,
+      9,
+      11,
+      12,
+      13
+    ],
+    "mandatory_outcomes_complete": false,
+    "accepted_maintainer_decision": {
+      "issue": 11,
+      "state": "closed",
+      "state_reason": "completed",
+      "native_status": "Done",
+      "closed_at": "2026-12-11T07:59:30Z",
+      "url": "https://github.com/CodeOOf/engineering-framework/issues/11"
+    },
+    "completed_software_pilot": {
+      "issue": 13,
+      "state": "closed",
+      "state_reason": "completed",
+      "closed_at": "2026-12-11T19:06:08Z",
+      "url": "https://github.com/CodeOOf/engineering-framework/issues/13",
+      "scope": "owner-approved bounded local CLI technical outcome only"
+    },
+    "accepted_tool_scope": {
+      "issue": 7,
+      "technical_scope": "owner accepted bounded reference qualification on 2026-12-12",
+      "hosted_state": "Tracked in the hosted issue; closure is not asserted by this source record",
+      "url": "https://github.com/CodeOOf/engineering-framework/issues/7"
+    },
+    "accepted_infrastructure_scope": {
+      "public_summary_approved": true,
+      "hosted_state": "open_pending_source_integration",
+      "accepted_on": "2026-12-12",
+      "owning_checkout_application": "deferred_not_performed",
+      "url": "https://github.com/CodeOOf/engineering-framework/issues/12",
+      "issue": 12
+    }
+  },
+  "owner_scope": {
+    "framework_work_and_chat_coordination": "authorized",
+    "replacement_software_pilot": "selected; private details retained by owner",
+    "initial_implementation_proposal": "Superseded by the separately approved bounded local software pilot; exact private source remains owner-held.",
+    "consumer_application": "Separately authorized for the bounded local pilot; Framework maintenance grants no other consumer-change authority.",
+    "optional_maintainer_decision": "Accepted 2026-12-11: retain existing SkyView guidance; no managed snapshot and no consumer changes.",
+    "software_summary_disclosure": "Human approved the anonymous summary on 2026-12-11; no private identities, code, paths or source hashes are published.",
+    "implementation_pilot_acceptance": "Owner delegated the choice on 2026-12-11: accept a bounded first implementation of existing intent for #9, with explicit task record and unchanged dependencies; no native contract revision claimed.",
+    "tool_scope_acceptance": "2026-12-12: owner explicitly accepted the bounded #7 reference scope, separating the official workbench/publication role from the external derived native procedure; no default experimental checker or consumer adoption.",
+    "infrastructure_scope_acceptance": "2026-12-12: explicit human acceptance of the frozen real-source-copy outcome and bounded compatibility/maintenance assessment; owning application deferred.",
+    "infrastructure_summary_disclosure": "2026-12-12: human separately approved the exact anonymous public body; private identities, paths, source/runtime hashes and raw evidence remain private."
+  },
+  "local_preparation_checks": {
+    "foundation": {
+      "result": "passed",
+      "command": "python3 -B tools/check.py",
+      "scope": "Foundation consistency and bounded current-tree publication rules; no native, product or hosted-state claim."
+    },
+    "regression_suite": {
+      "result": "passed",
+      "tests": 32,
+      "command": "python3 -B -m unittest discover -s tests -p 'test_*.py'"
+    },
+    "standalone_rehearsal": {
+      "result": "passed",
+      "declared_cases": 19,
+      "command": "python3 -B examples/standalone/rehearse.py --output <new-report>",
+      "scope": "Synthetic snapshot and sample behavior only; not a real consumer pilot."
+    },
+    "public_preview": {
+      "result": "passed",
+      "files": 26,
+      "markdown_files": 22,
+      "local_links": 94,
+      "all_bytes_match_separate_selection": true
+    },
+    "development_exports": {
+      "result": "passed",
+      "version_label": "v0.3.0-dev",
+      "selected_files": 24,
+      "bytes": 112640,
+      "repeat_archives_identical": true,
+      "sha256": "2ee716a7f4f01530e4220480bd04a2ec882f63501a394563d0091996e492bac4",
+      "all_member_hashes_match_current_selected_source": true,
+      "license_and_notices_present": true,
+      "immutable_release_asset": false
+    },
+    "scope_note": "Retained preparation observations for their recorded source and scope; these edits require current final-source Linux checks before release."
+  },
+  "incomplete_outcomes": {
+    "implementation_and_cross_domain_pilots": "Bounded #7, #9 and #12 outcomes and their scoped assessment are accepted. Source integration and hosted closeout remain pending; no deferred owning application or site operation is claimed.",
+    "compatibility_and_maintenance": "Accepted bounded cross-domain assessment retains existing practices, selected extensions, observed effort and unknown future costs. It is not whole-project conformity or deployment qualification.",
+    "signed_source_integration_tag_CI_and_publication": "Prepared source records are not a signed or published v0.3.0 baseline. Current final-source Linux checks, reviewed signed source, exact-revision source/integration/tag CI, final reproducible assets and actual publication/download receipts remain pending."
+  },
+  "preserved": {
+    "v010_and_v020_release_identities": true,
+    "prior_unsuccessful_qualification_evidence": true,
+    "existing_consumer_practices_and_adoptions": true,
+    "historical_platform_observations": true
+  },
+  "consuming_projects_changed": false,
+  "release_publication_performed": false,
+  "bounded_tool_trial": {
+    "record": "../../qualification/skyview-v0.3.0/attempt-001/public-summary.json",
+    "record_sha256": "c83b9587b6242f888a20d842ded9b51180295a01f1199ab6da347c2cd0cdfa66",
+    "input_manifest": "../../qualification/skyview-v0.3.0/attempt-001/public-inputs.json",
+    "input_manifest_sha256": "6a500a27fed59b50936d850d7553113743ff14be857a5af2a146fd0ff6605939",
+    "pinned_public_source": "8384bfcdf27756af7f285c1143a7efdf57e1aa6f",
+    "scoped_project_result": "passed; eight native files, zero project errors and warnings",
+    "official_library_errors": 96,
+    "strict_dependency_result": "failed, exit 1",
+    "full_framework_issue_7_complete": false,
+    "errors_waived": false
+  },
+  "consuming_projects_changed_scope": "This Framework preparation does not change consumers; the separately authorized software pilot is recorded independently.",
+  "bounded_software_pilot": {
+    "record": "../../qualification/software-v0.3.0/public-summary.json",
+    "record_sha256": "cfadb7868129344ab5a175815f91cdd4d3fd0b00444189366b5832c69c42068d",
+    "issue": 13,
+    "result": "passed_bounded_local_software_pilot",
+    "public_summary_approved": true,
+    "full_implementation_adoption_issue_9_complete": false,
+    "hosted_consumer_CI_or_deployment_claimed": false
+  },
+  "bounded_tool_exchange": {
+    "record": "../../qualification/skyview-v0.3.0/attempt-003/public-summary.json",
+    "record_sha256": "ba02b1ab83dd043d6de0c86eefbabc2a0206478625ce534fe7a3bce714a44fc0",
+    "result": "passed_bounded_public_payload_exchange_API",
+    "earlier_fixture_failure_retained": true,
+    "full_issue_7_complete": false,
+    "browser_or_new_native_semantic_claim": false
+  },
+  "bounded_tool_browser": {
+    "record": "../../qualification/skyview-v0.3.0/attempt-004/public-summary.json",
+    "record_sha256": "030860953f70e109c027eff75dbaa401327992325387aef18086b5ccc41f7d36",
+    "result": "passed_bounded_selected_saved_view_browser_review",
+    "selected_saved_views": 2,
+    "selected_source_navigation_routes": 2,
+    "all_ten_model_view_payloads_preserved": true,
+    "owned_listener_closed": true,
+    "full_issue_7_complete": false,
+    "pixel_exact_or_native_viewpoint_claim": false
+  },
+  "verified_preparation_source": {
+    "record": "source-verification.json",
+    "record_sha256": "3dfdbb2490f7454d15b57c7d06e837364fba5df3a7dc60e072e278d61c804f5a",
+    "source": "697a8eab3a4016357d6025e4fbfa1b2b23243e89",
+    "tree": "9755af05c0b9c0385549014d08d626bc6982ef0b",
+    "signed_push_verified": true,
+    "exact_push_CI": "passed",
+    "draft_PR": 21,
+    "merged": false,
+    "exact_PR_CI": "passed",
+    "push_CI_run": 48884398754,
+    "PR_CI_run": 48884407192
+  },
+  "qualification_platform": {
+    "selected": "Linux / AlmaLinux",
+    "evaluation_scope": "Linux is the sole required current testing and qualification platform; no Windows control or evaluation requirement",
+    "owner_decision": "2026-12-12: remove Windows requirements from active qualification while retaining historical actual observations and release identities."
+  },
+  "bounded_tool_contract": {
+    "record": "../../qualification/skyview-v0.3.0/attempt-005/public-summary.json",
+    "record_sha256": "c38e8ad9d698d118eb427f528ff36ca8c578dfb364f7e4134915238eef312015",
+    "result": "passed_bounded_public_fixture_native_contract_propagation",
+    "force_limit_N": 12,
+    "stale_input_and_wrong_implementation_refused": true,
+    "clean_initial_final_reports_identical": true,
+    "strict_dependency_result": "failed_on_retained_96_library_errors",
+    "full_issue_7_complete": false,
+    "consumer_changes": false,
+    "hosted_derivative_CI_claimed": false
+  },
+  "accepted_bounded_tool_qualification": {
+    "record": "../../qualification/skyview-v0.3.0/accepted-scope/public-summary.json",
+    "record_sha256": "107c9914055275a3b5beb91d0347ff2a2e4799ab4625247ca99ff55574fe9d10",
+    "owner_accepted_on": "2026-12-12",
+    "issue": 7,
+    "result": "accepted_bounded_reference_tool_qualification",
+    "selected_native_identities": 3,
+    "external_native_predicate_cases": 8,
+    "invalid_binding_override_refused": true,
+    "complete_project_import_closures": 2,
+    "native_files_per_closure": 8,
+    "original_official_strict_result": "failed on 96 standard-library errors; unchanged and not waived",
+    "external_native_result": "Both selected closures passed with zero project/library errors and native warnings under a separately identified derivative",
+    "official_or_default_checker_claimed": false,
+    "automatic_invariant_or_whole_library_certification_claimed": false,
+    "consumer_adoption_performed": false,
+    "hosted_issue_closure_claimed": false
+  },
+  "historical_tool_attempt_fields": "Earlier attempt-local full_issue_7_complete fields retain their original scope; the later owner-accepted bounded technical outcome is recorded separately above.",
+  "latest_verified_preparation_context": {
+    "source": "0f8930b95613c4ae5d2e591d687f02fed9680d64",
+    "source_url": "https://github.com/CodeOOf/engineering-framework/commit/0f8930b95613c4ae5d2e591d687f02fed9680d64",
+    "verified_push_CI": "https://github.com/CodeOOf/engineering-framework/actions/runs/48956092005",
+    "verified_PR_CI": "https://github.com/CodeOOf/engineering-framework/actions/runs/48956097200",
+    "scope": "Previously verified signed/pushed preparation only; final record edits remain uncommitted and are not covered by these runs",
+    "earlier_source_verification_record": "The existing 697a8eab3a4016357d6025e4fbfa1b2b23243e89 receipt remains historical, not the newest preparation identity"
+  },
+  "release_scope_decisions": [
+    {
+      "issue": 7,
+      "status": "owner_accepted_2026-12-12",
+      "selected_scope": "Official SkyView workbench, Properties and ZIP publication plus a separately identified external derived native validation procedure",
+      "limits": "Original official strict failure remains failed; no experimental default checker, automatic invariant enforcement, general native interchange or whole-library certification."
+    },
+    {
+      "issue": 9,
+      "status": "owner_accepted_bounded_first_implementation",
+      "selected_scope": "First implementation of existing intent with a separate task-local guidance record and original dependencies",
+      "limits": "No native contract revision, retroactive guidance attribution, persistent adoption, hosted CI or deployment claim."
+    },
+    {
+      "issue": 12,
+      "status": "owner_accepted_2026-12-12",
+      "original_criterion": "Owning-checkout application and current project evidence",
+      "owning_checkout_application": "deferred_not_performed",
+      "consumer_and_site_obligations": "Remain project-owned and uncovered here; not waived for later application or deployment",
+      "public_disclosure": "Exact anonymous public body separately approved on 2026-12-12",
+      "acceptance_not_implied_by_technical_pass": true,
+      "selected_release_scope": "Frozen real-project source-copy configuration revision, denial and exact restoration through the actual source/generated roles"
+    }
+  ],
+  "final_release_preparation": {
+    "status": "prepared_unreleased",
+    "current_source_checks": "Working-tree Linux checks and independent exports passed; final exact-revision hosted checks and accepted-Git-source assets remain required.",
+    "signed_source_and_exact_CI": "pending_for_completed_candidate",
+    "accepted_integration_and_CI": "pending",
+    "signed_tag_and_tag_CI": "pending",
+    "final_reproducible_assets": "pending",
+    "publication_acceptance_and_actual_release": "pending",
+    "downloaded_asset_and_hosted_closeout_receipts": "pending",
+    "future_commit_tag_CI_or_publication_identity_invented": false
+  },
+  "accepted_bounded_infrastructure_pilot": {
+    "issue": 12,
+    "record": "../../qualification/infrastructure-v0.3.0/public-summary.md",
+    "status": "accepted_bounded_source_copy_infrastructure_pilot",
+    "source_scope": "Frozen copy of an existing project real source; actual source and generated roles; no consuming-project change",
+    "task_local_guidance": "Released v0.2.0 Core, Systems and Infrastructure; no managed snapshot installation",
+    "normal": {
+      "methods": 4,
+      "subtests_passed": 64
+    },
+    "deliberate_fault": {
+      "subtests_passed": 62,
+      "intended_assertion_failures": 2,
+      "result": "failed_as_intended_not_a_clean_policy_pass"
+    },
+    "corrected": {
+      "methods": 4,
+      "subtests_passed": 64
+    },
+    "native_fixtures": {
+      "count": 12,
+      "exit_zero": 12,
+      "fatal_output": false,
+      "forced_cleanup": false
+    },
+    "preservation_and_cleanup": "Fixed holds preserved; independent check found no owned processes or listeners on the 24 selected ports",
+    "warning": "One loader diagnostic warning retained; clean stderr is not claimed",
+    "own_application_persistent_adoption_or_deployment_claimed": false,
+    "prior_failed_and_interrupted_attempts_preserved": true,
+    "full_issue_12_acceptance_claimed": false,
+    "owner_accepted_on": "2026-12-12",
+    "public_summary_approved": true,
+    "record_sha256": "64dfb574f6bd6f2beb798fbef48cf0e0fc105c113152da4508c341b7fc5c1ff1"
+  },
+  "accepted_bounded_compatibility_record": {
+    "record_sha256": "0c34751a449fcce48c4730e15d1d6595559861a98c0e18e97c89662667fe286f",
+    "record": "../../docs/releases/v0.3.0-compatibility.md",
+    "owner_accepted_on": "2026-12-12",
+    "bounded_assessment_accepted": true,
+    "whole_project_conformity_claimed": false
+  },
+  "owner_decisions": {
+    "signed_source_tag_and_release_gates": "Remain required; no future identity or publication is asserted",
+    "infrastructure_source_copy_tailoring": "explicitly_accepted_2026-12-12",
+    "owning_checkout_application": "Deferred; later action needs fresh owner authorization and current checks",
+    "exact_anonymous_infrastructure_disclosure": "separately_approved_2026-12-12"
+  },
+  "current_candidate_local_verification": {
+    "regressions": {
+      "result": "passed",
+      "command": "python3 -B -m unittest discover -s tests -p 'test_*.py'",
+      "tests": 32
+    },
+    "preview": {
+      "result": "passed",
+      "files": 26,
+      "independently_compared_with_selection": true
+    },
+    "observed_on": "2026-12-12",
+    "foundation": "passed; 46 Markdown files, 277 local links, 27 JSON files, 16 work items, 24 export files",
+    "platform": "Linux / AlmaLinux",
+    "development_bundles": {
+      "result": "passed",
+      "selected_guidance_files": 24,
+      "immutable_release_assets": false,
+      "supplied_commit_is_context_only": true,
+      "version": "v0.3.0-dev",
+      "identical_repeat_builds": true,
+      "bytes": 112640,
+      "sha256": "88b85ed53484d7ba49a950c11d2ee6012cabdb273ae85ff2ae18c088dd1846e2"
+    },
+    "standalone": {
+      "result": "passed",
+      "personal_agents_or_live_service_required": false,
+      "cases": 19
+    },
+    "observation_scope": "Working-tree preparation; provenance-label correction and this factual append are checked separately before handoff. No new signed source, exact-revision CI, tag or release is claimed.",
+    "manual_first_use": {
+      "reuse_basis": "Earlier actual manual first-use receipt matches this exact bundle SHA-256",
+      "selected_files": 9,
+      "protected_project_file_preserved": true,
+      "checksum_and_exact_inventory": "passed",
+      "personal_guidance_network_or_model_server_used": false,
+      "profiles": [
+        "core",
+        "software"
+      ],
+      "result": "passed"
+    }
+  }
+}

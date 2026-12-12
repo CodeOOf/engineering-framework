@@ -20,5 +20,6 @@ This is a dependency/release plan, not live issue Status or proof of completion.
 | v0.3.0 | Versioned adoption | EF-009: Decide whether SkyView maintainers adopt framework guidance | EF-001 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/11) |
 | v0.3.0 | Versioned adoption | EF-010: Pilot infrastructure tailoring | EF-015 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/12) |
 | v0.3.0 | Versioned adoption | EF-011: Pilot software and contract governance | EF-015 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/13) |
+| v0.3.0 | Backlog and configuration governance | EF-016: Qualify and release cross-domain v0.3.0 | EF-007, EF-008, EF-009, EF-010, EF-011 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/20) |
 
 See [adoption sequence and maintenance](../docs/roadmap.md).

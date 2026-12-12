@@ -1,0 +1,586 @@
+{
+  "schema": 1,
+  "record_id": "FRAMEWORK-Q-2026-12-11-001-PUBLIC",
+  "observed_on": "2026-12-11",
+  "form": "public_safe_summary_not_original_raw_reports",
+  "status": "bounded_checks_completed_with_unresolved_library_errors_and_qualification_gaps",
+  "scope": "Exact published public inverted-pendulum project; eight native source files, two selected saved diagrams and the published numerical implementation",
+  "release": {
+    "repository": "https://github.com/Rexus/SkyView",
+    "repository_id": 1474430180,
+    "owner_id": 4867958,
+    "release_id": 471417856,
+    "tag": "v0.13.0",
+    "tag_object": "09e1a0071646be139ab8c8bec0b32c976cd2758f",
+    "source": "8384bfcdf27756af7f285c1143a7efdf57e1aa6f",
+    "tag_signature_github_verified": true,
+    "assets": [
+      {
+        "id": 842004414,
+        "name": "build-info.json",
+        "bytes": 536,
+        "sha256": "0627f6675789f807518289f01a03ae889eb3c053a4c2f13e47845ff928af23c6",
+        "url": "https://github.com/Rexus/SkyView/releases/download/v0.13.0/build-info.json"
+      },
+      {
+        "id": 842004462,
+        "name": "performance-baseline.json",
+        "bytes": 49009,
+        "sha256": "a323d4d75864b29893cf0f3ca4e696e9e511cbb50934922cb9bdc5bde3b641bf",
+        "url": "https://github.com/Rexus/SkyView/releases/download/v0.13.0/performance-baseline.json"
+      },
+      {
+        "id": 842004412,
+        "name": "SHA256SUMS",
+        "bytes": 554,
+        "sha256": "09439079e2b7fa836ac7c67757afdab1db0cff1dc0cd16ff721da31e27e8c923",
+        "url": "https://github.com/Rexus/SkyView/releases/download/v0.13.0/SHA256SUMS"
+      },
+      {
+        "id": 842004413,
+        "name": "skyview-v0.13.0-linux-amd64.tar.gz",
+        "bytes": 8484665,
+        "sha256": "1e3c8b2287fdd4802820487454526576419c93b27eca9e8ba7a0fe29e0082bf4",
+        "url": "https://github.com/Rexus/SkyView/releases/download/v0.13.0/skyview-v0.13.0-linux-amd64.tar.gz"
+      },
+      {
+        "id": 842004407,
+        "name": "skyview-v0.13.0-windows-amd64.zip",
+        "bytes": 8537911,
+        "sha256": "5a3ac466fcafc7270171e056152389cba5c9e879c60dd00bc2c4add1fd2365e5",
+        "url": "https://github.com/Rexus/SkyView/releases/download/v0.13.0/skyview-v0.13.0-windows-amd64.zip"
+      },
+      {
+        "id": 842004450,
+        "name": "standards-badge.json",
+        "bytes": 104,
+        "sha256": "543ec5b7a03028f2024a303b6954216e5cd087491318c2202c677ed2aa9d23f2",
+        "url": "https://github.com/Rexus/SkyView/releases/download/v0.13.0/standards-badge.json"
+      },
+      {
+        "id": 842004415,
+        "name": "sysml-validation.json",
+        "bytes": 1599523,
+        "sha256": "22de0d878f5057b80980204401591ffafe3c9aeb8f3f4a29f4c907a9d00e2760",
+        "url": "https://github.com/Rexus/SkyView/releases/download/v0.13.0/sysml-validation.json"
+      }
+    ]
+  },
+  "provenance": {
+    "all_seven_metadata_hashes_and_sizes_match": true,
+    "SHA256SUMS_passed": true,
+    "all_seven_cryptographic_attestations_verified": true,
+    "verifier": "GitHub CLI 2.106.0 (2026-11-25), existing Linux tool",
+    "verifier_sha256": "8b9e0e460b7373a42296b83d2683b12af7f2c6e0c7007d01252fc066acbf83cb",
+    "workflow": "https://github.com/Rexus/SkyView/.github/workflows/release.yml@refs/tags/v0.13.0",
+    "issuer": "https://token.actions.githubusercontent.com",
+    "source_digest": "8384bfcdf27756af7f285c1143a7efdf57e1aa6f",
+    "source_ref": "refs/tags/v0.13.0",
+    "run": "https://github.com/Rexus/SkyView/actions/runs/47680778041/attempts/1",
+    "policy": "Repository, signer workflow, source digest and source ref constrained; default SLSA provenance predicate enforced",
+    "publisher_standard_and_performance_evidence_checks_passed": true,
+    "published_badge_reproduced_byte_for_byte": true
+  },
+  "tool": {
+    "version": "v0.13.0",
+    "official": true,
+    "source": "8384bfcdf27756af7f285c1143a7efdf57e1aa6f",
+    "binary_sha256": "426fe5a0fc718f37c3e4e9e60bab90be157515f4f540a85074903ea797d21a97",
+    "platform": "linux/amd64",
+    "go": "go1.27.4",
+    "native_release": "2026-04",
+    "language": "SysML 2.0 / KerML 1.0",
+    "pilot_commit": "20897e3122f2c2f8b29389745f0caaaeb7c6e21a",
+    "standards_source": "9baca5908ca28b53da085de69336fde48420ea8f",
+    "compiled_lock_sha256": "045e140dae7f5fc36939818a8e581fd7a4f4f7ae32d9c109586fc5f441942564",
+    "adapter_sha256": "938a4f73a6515ca22b55f651f041b14cfcca5755f89666c263a9aec207567d04",
+    "installed_runtime_sha256": "2e09b13aec0a5c0d5e32f241bf7633edbe40a526f54add7ee369964ced4e8abb",
+    "installed_state": "verified",
+    "library_tree_sha256": "4c98487bb2a30e19b052fa04fa9eecf8ac7295d6e8ec0aeef5ca979f7f3cfe81"
+  },
+  "inputs": {
+    "manifest": "public-inputs.json",
+    "manifest_sha256": "6a500a27fed59b50936d850d7553113743ff14be857a5af2a146fd0ff6605939",
+    "copied_public_files": 21,
+    "native_files": 8,
+    "all_copied_files_match_published_Git_blobs": true,
+    "all_frozen_source_files_preserved": true
+  },
+  "native_default_lint": {
+    "exit": 0,
+    "reported_status": "passed",
+    "files_checked": 8,
+    "project_errors": 0,
+    "project_warnings": 0,
+    "source_sha256": "7ff9bc3e50b05013dd41fb73278a8a5fb1b096c39061c9358d5def7490f02396",
+    "official_library_errors": 96,
+    "histogram": [
+      {
+        "severity": "error",
+        "code": "validateAttributeUsageFeatures",
+        "origin": "standard-library",
+        "count": 96
+      }
+    ],
+    "inherited_feature_histogram": {
+      "orderSum": 48,
+      "boundMatch": 48
+    },
+    "reported_locations": [
+      {
+        "file": "models/PendulumParameters.sysml",
+        "count": 68,
+        "line_column_count": [
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            5,
+            5,
+            2
+          ],
+          [
+            6,
+            5,
+            2
+          ],
+          [
+            9,
+            5,
+            2
+          ],
+          [
+            10,
+            5,
+            2
+          ],
+          [
+            11,
+            5,
+            2
+          ],
+          [
+            12,
+            5,
+            2
+          ],
+          [
+            13,
+            5,
+            2
+          ],
+          [
+            14,
+            5,
+            2
+          ],
+          [
+            15,
+            5,
+            2
+          ],
+          [
+            16,
+            5,
+            2
+          ],
+          [
+            17,
+            5,
+            2
+          ],
+          [
+            18,
+            5,
+            2
+          ],
+          [
+            19,
+            5,
+            2
+          ],
+          [
+            20,
+            5,
+            2
+          ],
+          [
+            21,
+            5,
+            2
+          ],
+          [
+            22,
+            5,
+            2
+          ],
+          [
+            23,
+            5,
+            2
+          ],
+          [
+            24,
+            5,
+            2
+          ],
+          [
+            25,
+            5,
+            2
+          ],
+          [
+            26,
+            5,
+            2
+          ],
+          [
+            35,
+            5,
+            2
+          ],
+          [
+            36,
+            5,
+            2
+          ],
+          [
+            37,
+            5,
+            2
+          ],
+          [
+            38,
+            5,
+            2
+          ],
+          [
+            39,
+            5,
+            2
+          ],
+          [
+            40,
+            5,
+            2
+          ],
+          [
+            41,
+            5,
+            2
+          ],
+          [
+            42,
+            5,
+            2
+          ],
+          [
+            43,
+            5,
+            2
+          ],
+          [
+            44,
+            5,
+            2
+          ],
+          [
+            45,
+            5,
+            2
+          ],
+          [
+            46,
+            5,
+            2
+          ],
+          [
+            47,
+            5,
+            2
+          ]
+        ]
+      },
+      {
+        "file": "models/control/PendulumControl.sysml",
+        "count": 22,
+        "line_column_count": [
+          [
+            6,
+            13,
+            2
+          ],
+          [
+            7,
+            13,
+            2
+          ],
+          [
+            8,
+            13,
+            2
+          ],
+          [
+            9,
+            13,
+            2
+          ],
+          [
+            12,
+            13,
+            2
+          ],
+          [
+            13,
+            13,
+            2
+          ],
+          [
+            17,
+            13,
+            2
+          ],
+          [
+            18,
+            13,
+            2
+          ],
+          [
+            19,
+            13,
+            2
+          ],
+          [
+            20,
+            13,
+            2
+          ],
+          [
+            23,
+            26,
+            2
+          ]
+        ]
+      },
+      {
+        "file": "models/mechanics/PendulumMechanics.sysml",
+        "count": 6,
+        "line_column_count": [
+          [
+            6,
+            9,
+            2
+          ],
+          [
+            9,
+            9,
+            2
+          ],
+          [
+            10,
+            9,
+            2
+          ]
+        ]
+      }
+    ],
+    "library_finding_provenance": "Inherited Quantities::TensorQuantityValue composite features orderSum and boundMatch; diagnostics identify OMG SYSML21-19",
+    "verdict_scope": "Default lint reports project checks passed while retaining 96 official-library ERROR diagnostics. This is not a clean imported-library closure or complete native qualification.",
+    "matches_attested_published_fixture_source_fingerprint": true,
+    "published_fixture_source_sha256": "7ff9bc3e50b05013dd41fb73278a8a5fb1b096c39061c9358d5def7490f02396",
+    "published_fixture_reported_library_errors": 96,
+    "strict_library_mode_executed_separately": true,
+    "errors_waived_or_checker_modified": false,
+    "downstream_impact": "Unknown; no downstream-impact assessment or runtime-invariant enforcement qualification was performed"
+  },
+  "native_strict_dependency_gate": {
+    "exit": 1,
+    "reported_status": "failed",
+    "files_checked": 8,
+    "project_errors": 0,
+    "project_warnings": 0,
+    "official_library_errors": 96,
+    "source_sha256": "7ff9bc3e50b05013dd41fb73278a8a5fb1b096c39061c9358d5def7490f02396",
+    "strict_dependency_gate_satisfied": false,
+    "errors_waived_or_checker_modified": false,
+    "disposition": "Actual strict-library run failed on the retained dependency errors; native/import closure is not qualified clean"
+  },
+  "native_negative": {
+    "exit": 1,
+    "reported_status": "failed",
+    "files_checked": 9,
+    "project_errors": 2,
+    "expected_refusal_observed": true,
+    "control": "Add a separately copied model with a part typed by UndefinedQualificationType",
+    "codes": [
+      "org.eclipse.xtext.diagnostics.Diagnostic.Linking",
+      "validateOccurrenceUsageType_"
+    ]
+  },
+  "direct_Pilot_core": {
+    "exit": 0,
+    "status": "passed",
+    "mode": "ALL",
+    "files_checked": 8,
+    "errors": 0,
+    "warnings": 0,
+    "seconds": 24.332478,
+    "harness_sha256": "8e361ffe4a886770987b8844a48de24248cdbaee489e348583d6ccc970e07fc7",
+    "layout_limit": "Complete eight-file byte-identical closure flattened for the unmodified retained loader",
+    "disposition": "The unchanged retained harness checked all eight byte-identical native files in a flat temporary directory. Its core pass does not clear or waive the 96 SkyView supplemental library errors."
+  },
+  "saved_diagram_checks": {
+    "system_overall_render_and_check_exit": 0,
+    "control_loop_render_and_check_exit": 0,
+    "system_overall_svg_sha256": "cdb5b32671f889c1500c6f8221d7f88b52c904c34b972622d73d5ec9e56175fc",
+    "control_loop_svg_sha256": "966f9b9260b099a1fa5a80de9c90b01d67774020e9872099c77e0f3a6d13b6fb",
+    "scope": "Fresh rendering and -check consistency only; independent graphical/semantic fidelity and browser navigation were not tested",
+    "initial_negative": {
+      "exit": 1,
+      "actual_result": "Unknown JSON field ref refused",
+      "limit": "This schema-only refusal did not test a missing native element; original probe retained"
+    },
+    "corrected_negative": {
+      "exit": 1,
+      "status": "expected_missing_native_selection_refused",
+      "field": "views[0].nodes[0].element",
+      "output_created": false
+    }
+  },
+  "behavior": {
+    "status": "passed",
+    "exit": 0,
+    "python": "3.12.11 (main, Aug 14 2025, 00:00:00) [GCC 14.3.1 20250617 (Red Hat 14.3.1-2)]",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    },
+    "scenarios": {
+      "nominal": {
+        "completed": true,
+        "checks": {
+          "PendulumRequirements::acquireAndHold": true,
+          "PendulumRequirements::respectLimits": true
+        }
+      },
+      "disturbance": {
+        "completed": true,
+        "checks": {
+          "PendulumRequirements::recoverFromPush": true,
+          "PendulumRequirements::respectLimits": true
+        }
+      },
+      "sensorLoss": {
+        "completed": true,
+        "checks": {
+          "PendulumRequirements::sensorLossDisables": true
+        }
+      }
+    },
+    "numerical_checks": {
+      "upright_linearization": true,
+      "sampled_lqr_stability": true,
+      "sampled_lqr_pole_radius": 0.9932676597831799,
+      "coupled_equations_residual": true,
+      "max_coupled_equations_residual": 6.661338147750939e-16,
+      "capture_release_gates": true,
+      "mode_transitions": true,
+      "free_energy_conservation": true,
+      "halved_step_same_acceptance": true,
+      "halved_step_trajectory": true,
+      "energy_drift_J": 2.2533877541697223e-10,
+      "max_refinement_position_m": 0.0003056535970157087,
+      "max_refinement_angle_rad": 0.0001338087723943282
+    },
+    "component_verification": {
+      "PendulumControl::plantNumerics": {
+        "PendulumControl::plantLinearization": true
+      },
+      "PendulumControl::balanceNumerics": {
+        "PendulumControl::sampledBalanceStability": true
+      }
+    },
+    "scope": "Fresh execution of the unchanged published numerical implementation with its source-hash-checked native-derived projection; not a new contract change or deployed/hardware result",
+    "projection_regenerated_in_this_attempt": false
+  },
+  "portable_replay": [
+    "\"$SKYVIEW_BIN\" version -json",
+    "SKYVIEW_SYSML_HOME=\"$TOOLCHAIN_DIR\" \"$SKYVIEW_BIN\" standards-info",
+    "SKYVIEW_OFFLINE=1 \"$SKYVIEW_BIN\" lint -project-dir \"$PROJECT\" -timeout 5m -report \"$RUN/native.json\" -toolchain \"$TOOLCHAIN_DIR\"",
+    "SKYVIEW_OFFLINE=1 \"$SKYVIEW_BIN\" lint -project-dir \"$PROJECT\" -timeout 5m -report \"$RUN/native-strict.json\" -toolchain \"$TOOLCHAIN_DIR\" -strict-library",
+    "\"$SKYVIEW_BIN\" render -project-dir \"$PROJECT\" -in models/InvertedPendulum.sysml -view system-overall -out \"$RUN/system-overall.svg\"",
+    "\"$SKYVIEW_BIN\" render -project-dir \"$PROJECT\" -in models/InvertedPendulum.sysml -view system-overall -out \"$RUN/system-overall.svg\" -check",
+    "\"$SKYVIEW_BIN\" render -project-dir \"$PROJECT\" -in models/control/PendulumControl.sysml -view control-loop -out \"$RUN/control-loop.svg\"",
+    "\"$PYTHON\" -B \"$PROJECT/simulation/run.py\" --output \"$RUN/behavior\""
+  ],
+  "raw_reports": {
+    "retention": "Original raw reports remain separately retained outside public source. Hashes identify those bytes; public availability of the raw reports is not claimed.",
+    "sha256": {
+      "verification/provenance-results.json": "88f167feb70677e00348d3df7c66f7caa880dc85d1516924641aad6baa64f377",
+      "verification/SHA256SUMS.log": "d8ed08a4f6eda7c3ee5dac422b7d5fc83ac08c0a446808c92751a60e4083a7b3",
+      "verification/publisher-standard-evidence.log": "90f016a66f13bd56eed57948523b220909eb0da7241de0a988eabd7d941461a7",
+      "verification/publisher-performance-evidence.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "outputs/version/stdout.log": "0627f6675789f807518289f01a03ae889eb3c053a4c2f13e47845ff928af23c6",
+      "outputs/standards-info/stdout.log": "e1668b1db94b9448e384079eda55b9f67314e60a9902ec332866d0435050ed04",
+      "outputs/java-version/stderr.log": "6a0acdd1bd8b7af0fda77fdb0e3ee5c4d61897d4955fd90756893e29ee829dd2",
+      "outputs/native-baseline.json": "377eef3a77bd8cdc6013e172f6c7eb922011990c4e1f7008cc95df7cd232acb7",
+      "outputs/native-negative.json": "d145c7b86ccdc130b57cec5642ef281121a9bb882ce407142c32584c9292c6dc",
+      "outputs/render-system-overall/stdout.log": "2b82961058cf0833ac8dd1de5a925bf6eb905deb596d258d1ca1d0bb933a2690",
+      "outputs/render-system-overall/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "outputs/render-check-system-overall/stdout.log": "3c0cec37ca6bab588a899ce5c2976577de7e9908fe3a5c432ebb01d528146899",
+      "outputs/render-check-system-overall/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "outputs/render-control-loop/stdout.log": "d7fe2fdd1cc16e51f0161024b7a040e8fdc16e7eae1d2823e83560536d8515ff",
+      "outputs/render-control-loop/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "outputs/render-check-control-loop/stdout.log": "3c0cec37ca6bab588a899ce5c2976577de7e9908fe3a5c432ebb01d528146899",
+      "outputs/render-check-control-loop/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "outputs/render-negative/stderr.log": "0143739343a62d64c7f05b0232fe14dec8e4d13d1eca6fc546c67f9720365f0b",
+      "outputs/render-negative-corrected/result.json": "2bb161ef35a4a933b1905237960e2280b630161019d6ef279f8c60504d39d948",
+      "outputs/render-negative-corrected/stderr.log": "e52368fd5d7f036032e2d2e194866e1972fc672fbc04ffa78edc160452de12b3",
+      "outputs/direct-pilot/report.json": "3fed7c6cb41bdcc2d21e1782c1c7fa2d86828dd8a155827368a4b69d458052df",
+      "outputs/direct-pilot/summary.json": "5785354cbcb1301248cfbfee217c0659f303da7bd842c6cfd5e1a6cf2ef2ef88",
+      "outputs/native-strict-library/report.json": "da7e302ccc9016dbcb29abb2c9ee00661cfd18dd6cb79646ee60ec77e0f274e1",
+      "outputs/native-strict-library/summary.json": "4eca148c297e4b670a38b9683792ceb1ae4c32926ed3aeafa4f79762eaebf0af",
+      "outputs/qualification-summary.json": "9ee126a4cf259736464cc68729707ff582443c02e182f3f533ca78333020f4b7",
+      "outputs/pendulum-behavior/report.json": "2590cbabb96f03eb6b68f36f0403060539a10b076e297ea72d2a83d06438d618",
+      "outputs/pendulum-behavior/nominal.csv": "52690831cb8becd85564a7782dff19f30c3400e0e8e4f8caa22113ce95a32499",
+      "outputs/pendulum-behavior/disturbance.csv": "406a56cc6b0d68d4124c26a894da90b89d7114bf3a7e8fa780ff9d8865ce3d53",
+      "outputs/pendulum-behavior/sensorLoss.csv": "826c458a674fb74a490d7ba8cb334f018cf9e2f1dc0ccbff3256f458252628ff",
+      "outputs/system-overall.svg": "cdb5b32671f889c1500c6f8221d7f88b52c904c34b972622d73d5ec9e56175fc",
+      "outputs/control-loop.svg": "966f9b9260b099a1fa5a80de9c90b01d67774020e9872099c77e0f3a6d13b6fb",
+      "outputs/pendulum-behavior/response.svg": "5a8067192dc10e1c77a5480a840205da621b1e3b6f4cc477695b39cfab6a9a5e",
+      "outputs/pendulum-behavior/control-loop.svg": "1b2a7aa19b5b7a82f6af11b0cbf252d53abc397a1b17449e529a81e83eb09baa"
+    },
+    "attestation_verification_sha256": {
+      "build-info.json": "8f1faf42eb2a3b28bc0953632cd9529a99fb1f5d01bb4b169bd6e9e6a6e66adb",
+      "performance-baseline.json": "8f1faf42eb2a3b28bc0953632cd9529a99fb1f5d01bb4b169bd6e9e6a6e66adb",
+      "SHA256SUMS": "8f1faf42eb2a3b28bc0953632cd9529a99fb1f5d01bb4b169bd6e9e6a6e66adb",
+      "skyview-v0.13.0-linux-amd64.tar.gz": "8f1faf42eb2a3b28bc0953632cd9529a99fb1f5d01bb4b169bd6e9e6a6e66adb",
+      "skyview-v0.13.0-windows-amd64.zip": "8f1faf42eb2a3b28bc0953632cd9529a99fb1f5d01bb4b169bd6e9e6a6e66adb",
+      "standards-badge.json": "8f1faf42eb2a3b28bc0953632cd9529a99fb1f5d01bb4b169bd6e9e6a6e66adb",
+      "sysml-validation.json": "8f1faf42eb2a3b28bc0953632cd9529a99fb1f5d01bb4b169bd6e9e6a6e66adb"
+    }
+  },
+  "remaining_claims": {
+    "clean_library_closure": "Not established; 96 errors retained, unknown impact, no waiver",
+    "native_view_expose_filters_and_viewpoint_conditions": "Not executed or qualified; SkyView #51 remains open",
+    "native_actor_context_classification_and_notation": "Not qualified; SkyView #137 remains open",
+    "broader_native_lifecycle_and_behavior": "Not qualified; SkyView #95 remains open",
+    "browser_routes_layout_parity_ZIP_exchange_repeat_publication_stale_save": "Not tested in this attempt",
+    "changed_contract_through_implementation_and_consumers": "Not tested; original published behavior replay only",
+    "real_consumer_adoption_and_project_acceptance": "Not performed or authorized by this fixture",
+    "runtime_invariant_enforcement_or_physical_hardware": "Not established by the numerical simulation",
+    "optional_SYSMOD_candidate_and_17_cast_warnings": "Not retested or cleared; prior evidence preserved",
+    "framework_issue_7_and_v030_release": "Not complete from these bounded results"
+  },
+  "preservation": {
+    "all_21_public_input_files_preserved": true,
+    "binary_and_runtime_jar_preserved": true,
+    "old_qualification_evidence_preserved": true,
+    "consumer_or_application_source_changed": false,
+    "shared_services_changed": false,
+    "new_credentials_or_dependencies_installed": false
+  }
+}

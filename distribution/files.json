@@ -23,6 +23,7 @@
     "templates/adoption.md",
     "templates/decision.md",
     "templates/verification.md",
-    "libraries/sysmod/lock.json"
+    "libraries/sysmod/lock.json",
+    "docs/pilots.md"
   ]
 }

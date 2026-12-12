@@ -58,3 +58,6 @@ Distinguish isolated tests from deployed operation and expose untested acceptanc
 Complete the affected path across code, consumers, configuration, migration, documentation and rollback.
 Review release compatibility, dependency inventory and evidence before an immutable baseline is accepted.
 AI agents implement authorized work; the human owner accepts substantive unresolved trade-offs and releases.
+
+For an adoption pilot, use the [project-owned trial](../docs/pilots.md) and record compatibility,
+conflicts, remaining limits and actual maintenance effort with the accepted evidence.

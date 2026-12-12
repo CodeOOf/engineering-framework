@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "record_id": "FRAMEWORK-Q-ACCEPTED-REFERENCE-2026-12-12",
+  "observed_on": "2026-12-12",
+  "status": "owner_accepted_bounded_reference_tool_qualification",
+  "owner_accepted_on": "2026-12-12",
+  "issue": "https://github.com/CodeOOf/engineering-framework/issues/7",
+  "qualification_platform": "Linux only",
+  "scope": "Public inverted-pendulum reference project, selected structural views, Properties value authoring, ZIP publication, three selected native identities and the actual numerical consumer",
+  "official_app": {
+    "release": "SkyView v0.13.0",
+    "source": "8384bfcdf27756af7f285c1143a7efdf57e1aa6f",
+    "url": "https://github.com/Rexus/SkyView/releases/tag/v0.13.0",
+    "roles": [
+      "two selected populated structural views and source-navigation routes",
+      "single-editor Properties value edit and saved source navigation",
+      "project ZIP export, clone import and reopened publication"
+    ],
+    "original_formal_bundle_changed": false,
+    "original_strict_dependency_result": "failed; 96 standard-library errors retained without waiver"
+  },
+  "external_native_procedure": {
+    "identity": "Separately identified derived Pilot 0.59.0 with a separately corrected formal SysML 2.0 / KerML 1.0 library",
+    "checker_delta": "Bounded inherited feature-value lookup in the original evaluation context",
+    "library_delta": "Two explicit reference prefixes on the existing orderSum and boundMatch assertions; other library files unchanged",
+    "semantic_preservation": "Native assertion types, supertypes, specializations, owners, memberships, polarity, result bodies and operands preserved except intended composition/reference flags",
+    "official_bundle_or_stock_CLI_result": false,
+    "framework_default_or_required_checker": false,
+    "artifact_redistribution_or_public_download_claim": false,
+    "identity_material": "Exact candidate source, runtime, request and report identities are retained with the reviewed qualification evidence; this summary redistributes no checker or library",
+    "native_predicate_cases": {
+      "count": 8,
+      "result": "passed all original expected true and false outcomes",
+      "actual_native_operands_observed": "equality, addition, size and original mRef dot invocations in the same execution",
+      "automatic_invariant_enforcement_claimed": false
+    },
+    "invalid_direct_order_override": "refused by the native binding-override rule without unrelated findings",
+    "complete_project_import_closures": [
+      {"source_scope": "original 15 N reference", "files_checked": 8, "project_errors": 0, "library_errors": 0, "native_warnings": 0},
+      {"source_scope": "changed 12 N reference", "files_checked": 8, "project_errors": 0, "library_errors": 0, "native_warnings": 0}
+    ],
+    "library_files_supplied": 117,
+    "all_library_files_independently_validated": false,
+    "stock_comparison": "Unresolved order values and original supplemental library findings retained as results of the unchanged stock baseline"
+  },
+  "publication_and_consumer": {
+    "API_exchange": "Eight native and two saved-view payloads preserved through ZIP export and two intentional clone imports; stale save and unsafe import refused",
+    "UI_authoring": "Actual Properties 15 N to 12 N value edit, Save and Show in Code; actual UI export/import reopened the populated clone with the saved qualified attribute, type and value",
+    "payload_preservation": "Twenty non-manifest project payloads retained subject to the declared native value change; project-name metadata recorded separately",
+    "implemented_verification": "The exact UI-exported closure reached the real published exporter, projector and numerical caller; all declared scenario, numerical and component checks passed at 12 N",
+    "refusal_controls": "Stale projection and deliberately retained 15 N limiting implementation refused; corrected caller passed",
+    "control_reuse": "Earlier controls reused only with matching recorded source, code, tool, interpreter and selector identities; not reported as a new mutation run",
+    "concurrent_Properties_edit_claimed": false,
+    "in_place_catalog_identity_synchronization_claimed": false
+  },
+  "selected_native_comparison": {
+    "method": "Passive reference resolution within the retained source-equal 12 N candidate and UI-published clone native exports",
+    "elements": [
+      {"qualified_identity": "InvertedPendulum::Experiment::mechanics", "native_kind": "PartUsage", "owner": "InvertedPendulum::Experiment", "resolved_native_type": "PendulumMechanics::Assembly"},
+      {"qualified_identity": "InvertedPendulum::Experiment::control", "native_kind": "PartUsage", "owner": "InvertedPendulum::Experiment", "resolved_native_type": "PendulumControl::ControlLoop"},
+      {"qualified_identity": "PendulumParameters::forceLimit", "native_kind": "AttributeUsage", "owner": "PendulumParameters", "resolved_native_type": "ISQMechanics::ForceValue"}
+    ],
+    "result": "selected native kinds, owners and resolved types preserved",
+    "stable_UUID_or_complete_graph_isomorphism_claimed": false,
+    "API_projection_relabelled_native": false
+  },
+  "earlier_public_records": [
+    "../attempt-001/public-summary.json",
+    "../attempt-003/public-summary.json",
+    "../attempt-004/public-summary.json",
+    "../attempt-005/public-summary.json"
+  ],
+  "preserved": {
+    "original_official_failures_and_unsuccessful_attempts": true,
+    "source_and_selected_runtime_identities": true,
+    "consumer_and_shared_service_baselines": true,
+    "historical_release_identities": true
+  },
+  "unsupported_claims": [
+    "automatic invariant enforcement",
+    "executable native viewpoint, expose and condition semantics",
+    "generalized actor or branching projection",
+    "KPAR and generalized native interchange",
+    "comprehensive layout or navigation coverage",
+    "hosted derivative, deployed or hardware behavior",
+    "whole-library or standards certification"
+  ],
+  "optional_library_viewpoint_warnings_cleared": false,
+  "accepted_issue_7_reference_scope_complete": true,
+  "hosted_issue_closure_claimed": false,
+  "consumer_adoption_performed": false,
+  "full_v030_release_acceptance_complete": false,
+  "release_created": false
+}
