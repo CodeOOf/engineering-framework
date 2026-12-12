@@ -10,7 +10,7 @@
     "publication_receipt": "../v0.2.0/publication.json"
   },
   "preparation_base": "1cf8b701d06d85f6b12fdf4bc257c8edb66c1276",
-  "preparation_source_state": "Reviewed preparation c13401e458a50c37e4976a64057dd8306317c0d1 is signed and pushed with passing exact-revision push CI. Later qualification/recording edits remain uncommitted; no v0.3.0 release is claimed.",
+  "preparation_source_state": "Reviewed preparation 697a8eab3a4016357d6025e4fbfa1b2b23243e89 is signed and pushed with passing exact-revision push and PR CI. The preceding c13401e458a50c37e4976a64057dd8306317c0d1 verification remains historical. Later factual recording edits are not covered by those CI runs; no v0.3.0 release is claimed.",
   "current_VERSION": "0.2.0",
   "intended_release": "v0.3.0",
   "hosted_tracking": {
@@ -91,7 +91,7 @@
     "tool_qualification": "Bounded public native/render/numerical, API payload/refusal, selected browser and native-parameter-to-numerical-consumer checks passed. Strict-library lint still failed on the retained 96 errors; broader layout/navigation, native exchange/viewpoint semantics, graphical changed-contract publication and real-project acceptance remain incomplete.",
     "implementation_and_cross_domain_pilots": "Bounded local software pilot #13 completed. #9 retains its required tool dependency and recorded scoped assessment; infrastructure #12 needs an authorized project-owned change and current checks.",
     "compatibility_and_maintenance": "Bounded software limits are recorded. The accepted cross-domain compatibility and maintenance assessment remains incomplete; no measurements are fabricated.",
-    "signed_source_integration_tag_CI_and_publication": "Signed preparation push and exact-revision push CI verified. Accepted integration, completed-candidate/tag CI, final assets and release publication remain pending."
+    "signed_source_integration_tag_CI_and_publication": "Signed preparation push and exact-revision push/PR CI verified. Accepted integration, completed-candidate/tag CI, final assets and release publication remain pending."
   },
   "preserved": {
     "v010_and_v020_release_identities": true,
@@ -143,13 +143,16 @@
   },
   "verified_preparation_source": {
     "record": "source-verification.json",
-    "record_sha256": "e8d5f12404f0ff0ec1c77e8f41a47a640858c5b630d7a20b39d175e8380d526b",
-    "source": "c13401e458a50c37e4976a64057dd8306317c0d1",
-    "tree": "e9fa1d273243ca2ed51b52b70b284dfe1bef7aff",
+    "record_sha256": "3dfdbb2490f7454d15b57c7d06e837364fba5df3a7dc60e072e278d61c804f5a",
+    "source": "697a8eab3a4016357d6025e4fbfa1b2b23243e89",
+    "tree": "9755af05c0b9c0385549014d08d626bc6982ef0b",
     "signed_push_verified": true,
     "exact_push_CI": "passed",
     "draft_PR": 21,
-    "merged": false
+    "merged": false,
+    "exact_PR_CI": "passed",
+    "push_CI_run": 48884398754,
+    "PR_CI_run": 48884407192
   },
   "qualification_platform": {
     "selected": "Linux / AlmaLinux",

@@ -5,15 +5,15 @@
   "status": "verified_signed_pushed_preparation_not_release",
   "repository": "CodeOOf/engineering-framework",
   "branch": "codex/v0.3.0",
-  "commit": "c13401e458a50c37e4976a64057dd8306317c0d1",
-  "tree": "e9fa1d273243ca2ed51b52b70b284dfe1bef7aff",
-  "parent": "1cf8b701d06d85f6b12fdf4bc257c8edb66c1276",
-  "reviewed_changed_files": 22,
+  "commit": "697a8eab3a4016357d6025e4fbfa1b2b23243e89",
+  "tree": "9755af05c0b9c0385549014d08d626bc6982ef0b",
+  "parent": "c13401e458a50c37e4976a64057dd8306317c0d1",
+  "reviewed_changed_files": 7,
   "reviewed_handoff_tree_matches": true,
   "GitHub_signature": {
     "verified": true,
     "reason": "valid",
-    "verified_at": "2026-12-11T20:17:32Z"
+    "verified_at": "2026-12-11T21:58:12Z"
   },
   "local_OpenPGP": {
     "exit": 0,
@@ -21,14 +21,13 @@
   },
   "CI": {
     "event": "push",
-    "run": 48867240193,
-    "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/48867240193",
-    "head_sha": "c13401e458a50c37e4976a64057dd8306317c0d1",
+    "run": 48884398754,
+    "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/48884398754",
+    "head_sha": "697a8eab3a4016357d6025e4fbfa1b2b23243e89",
     "status": "completed",
     "conclusion": "success",
     "attempt": 1,
     "job": "foundation",
-    "runner_image": "ubuntu-24.04",
     "steps": [
       {
         "name": "Verify foundation",
@@ -51,9 +50,10 @@
   "draft_PR": {
     "number": 21,
     "url": "https://github.com/CodeOOf/engineering-framework/pull/21",
-    "head": "c13401e458a50c37e4976a64057dd8306317c0d1",
+    "head": "697a8eab3a4016357d6025e4fbfa1b2b23243e89",
     "draft": true,
-    "merged": false
+    "merged": false,
+    "state": "open"
   },
   "VERSION": "0.2.0",
   "qualification_platform": {
@@ -64,5 +64,84 @@
   "release_created": false,
   "consumers_changed": false,
   "Windows_controls_changed": false,
-  "limits": "Verifies the reviewed preparation branch only; does not complete remaining tool, infrastructure, cross-domain, integration, tag or publication gates."
+  "limits": "Verifies the identified reviewed preparation commit only; later factual recording edits are not covered by these CI runs. Remaining tool, infrastructure, cross-domain, integration, tag and publication gates are incomplete.",
+  "reviewed_paths": [
+    "CHANGELOG.md",
+    "docs/releases/v0.3.0.md",
+    "docs/research/README.md",
+    "docs/research/skyview-v030-qualification.md",
+    "qualification/skyview-v0.3.0/attempt-005/public-summary.json",
+    "release/v0.3.0/evidence.json",
+    "release/v0.3.0/source-verification.json"
+  ],
+  "PR_CI": {
+    "event": "pull_request",
+    "run": 48884407192,
+    "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/48884407192",
+    "head_sha": "697a8eab3a4016357d6025e4fbfa1b2b23243e89",
+    "status": "completed",
+    "conclusion": "success",
+    "attempt": 1,
+    "job": "foundation",
+    "steps": [
+      {
+        "name": "Verify foundation",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify export tools",
+        "conclusion": "success"
+      },
+      {
+        "name": "Rehearse standalone adoption and rollback",
+        "conclusion": "success"
+      },
+      {
+        "name": "Review public preview links",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "previous_verified_preparation": {
+    "commit": "c13401e458a50c37e4976a64057dd8306317c0d1",
+    "tree": "e9fa1d273243ca2ed51b52b70b284dfe1bef7aff",
+    "parent": "1cf8b701d06d85f6b12fdf4bc257c8edb66c1276",
+    "reviewed_changed_files": 22,
+    "source_verification_sha256": "e8d5f12404f0ff0ec1c77e8f41a47a640858c5b630d7a20b39d175e8380d526b",
+    "record_in_source": "https://github.com/CodeOOf/engineering-framework/blob/697a8eab3a4016357d6025e4fbfa1b2b23243e89/release/v0.3.0/source-verification.json",
+    "GitHub_signature": {
+      "verified": true,
+      "reason": "valid",
+      "verified_at": "2026-12-11T20:17:32Z"
+    },
+    "CI": {
+      "event": "push",
+      "run": 48867240193,
+      "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/48867240193",
+      "head_sha": "c13401e458a50c37e4976a64057dd8306317c0d1",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1,
+      "job": "foundation",
+      "runner_image": "ubuntu-24.04",
+      "steps": [
+        {
+          "name": "Verify foundation",
+          "conclusion": "success"
+        },
+        {
+          "name": "Verify export tools",
+          "conclusion": "success"
+        },
+        {
+          "name": "Rehearse standalone adoption and rollback",
+          "conclusion": "success"
+        },
+        {
+          "name": "Review public preview links",
+          "conclusion": "success"
+        }
+      ]
+    }
+  }
 }
