@@ -1,6 +1,6 @@
 # Standards and method tailoring
 
-Reference status rechecked 2026-12-10 against the primary sources below. This is a practical, topic-level tailoring based on
+Reference status rechecked 2026-12-12 against the primary sources below. This is a practical, topic-level tailoring based on
 published abstracts, status pages and publicly available guidance. Licensed ISO/IEEE texts were not
 obtained or audited clause by clause. No formal compliance, certification or complete coverage is claimed.
 
@@ -27,7 +27,7 @@ full import validation and semantic checks. The present process uses original ta
 
 ## Optional native methodology intake
 
-For the v0.2.0 guidance scope, the [native MBSE conventions](native-mbse.md) distinguish native
+For the selected guidance scope, the [native MBSE conventions](native-mbse.md) distinguish native
 actor/stakeholder memberships, context-relative methodology labels and graphical presentation.
 The [optional SYSMOD lock](../libraries/sysmod/lock.json) identifies release 5.1.8 at full source
 `34866a076ec17e7afc4607854562b041160b7226`, its three-file native dependency closure and Apache-2.0

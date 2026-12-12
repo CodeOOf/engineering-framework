@@ -1,28 +1,36 @@
 # Changelog
 
-## Unreleased
+## 0.3.0
 
-### Documentation
+**Unreleased.** Cross-domain reuse is prepared; final source/signature/CI/integration, tag, assets
+and publication remain pending. The [acceptance record](docs/releases/v0.3.0.md) records accepted
+bounded outcomes, explicit scope tailoring and the remaining release gates.
 
-- Prepare the v0.3.0 acceptance record with explicit real-project gates and the owner-delegated #9 scope decision.
-- Add a portable pilot workflow linking accepted contracts, implementation, current checks and
-  compatibility/maintenance lessons; include it in both reviewed guidance selections.
-- Clarify the published v0.2.0 source pin and keep v0.3.0 preparation explicitly unreleased.
-- Retain fresh attested SkyView reference-project results, including the failed strict dependency gate,
-  96 library errors and untested exchange/project claims; broader qualification remains incomplete.
+### Added
 
-- Retain the bounded public ZIP/reimport/stale-save trial, its corrected fixture and original failed
-  attempt; keep native/changed-contract gaps explicit.
-- Record populated selected saved views and two source-navigation routes in the built-in browser;
-  broader layout/navigation coverage and native viewpoint execution remain unqualified.
-- Exercise native force-limit propagation through the published numerical consumer, including stale
-  projection and wrong-limit refusals; retain the formal strict-library failure and broader tool gaps.
-- Record #9's owner-delegated first-implementation acceptance without claiming a native contract revision.
-- Record the owner-approved anonymous local software pilot and its bounded evidence; retain
-  separate implementation-adoption, infrastructure, tool and release gates.
+- A portable project-owned pilot workflow that connects accepted intent, implementation, current
+  checks, retained practices, extensions and compatibility/maintenance evidence.
+- Owner-accepted bounded tool/reference qualification: official Properties/ZIP publication reaches
+  the numerical consumer, three selected native identities are preserved, and a separate derived
+  native procedure passes eight predicate cases, an invalid control and two eight-file closures.
 
-- Record the published v0.2.0 baseline, downloaded asset verification and release backlog closeout.
-  Released source, tags, assets and consuming projects stay unchanged.
+### Changed
+
+- Accept a bounded first implementation of existing intent for #9 and retain the approved anonymous
+  local software result; no native contract revision, full web or deployment outcome is claimed.
+- Accept the successful frozen real-source-copy infrastructure policy outcome, its compatibility
+  assessment and anonymous disclosure. Owning-checkout application is deferred, not reported complete.
+- Keep original strict-library failures and every unsuccessful mandatory attempt historical. Retain
+  manual adoption, MIT/notices, independent tools and Linux-only current qualification; no experimental
+  checker, personal agent or running service becomes a framework dependency.
+
+### Migration
+
+- Select a published, reviewed release and verify its full source commit and selected file hashes.
+  Candidate exports remain unreleased and must be labelled `-dev` until their release gates pass.
+- Review the selected guidance and project checks, preserve the prior snapshot and rollback record,
+  and authorize consumer updates separately. No persistent adoption or automatic update is introduced.
+- Existing v0.1.0 and v0.2.0 source, tags, assets, terms and recorded pins remain unchanged.
 
 ## 0.2.0
 

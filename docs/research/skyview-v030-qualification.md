@@ -1,8 +1,11 @@
 # SkyView reference-project qualification for v0.3.0
 
 Attempt `FRAMEWORK-Q-2026-12-11-001`, observed 2026-12-11. Fresh isolated checks used the unchanged
-public inverted-pendulum project from the official SkyView v0.13.0 release. Selected checks passed;
-the strict dependency-inclusive check failed, and broader qualification remains incomplete.
+public inverted-pendulum project from the official SkyView v0.13.0 release. Its selected checks
+passed and original strict dependency-inclusive check failed. On 2026-12-12 the owner accepted the
+[bounded reference scope](../../qualification/skyview-v0.3.0/accepted-scope/public-summary.json)
+using the later workbench/consumer evidence and a separately identified external native procedure.
+The original attempt and its failed official verdict remain unchanged.
 
 ## Contents
 
@@ -12,7 +15,8 @@ the strict dependency-inclusive check failed, and broader qualification remains 
 - [Exchange API continuation](#exchange-api-continuation)
 - [Selected saved-view browser review](#selected-saved-view-browser-review)
 - [Native contract to numerical implementation](#native-contract-to-numerical-implementation)
-- [Replay and remaining work](#replay-and-remaining-work)
+- [Accepted bounded reference workflow](#accepted-bounded-reference-workflow)
+- [Replay and accepted limits](#replay-and-accepted-limits)
 
 ## Inputs and provenance
 
@@ -74,9 +78,10 @@ deliberately separates project and library results: default lint retains library
 the inherited constraints to OMG SYSML21-19. This record makes no new normative conformance claim.
 
 The strict failure was actually executed in this attempt. A separate direct Pilot core pass does
-not cancel the supplemental diagnostics. Their downstream impact and runtime enforcement were not
-assessed; no source correction, diagnostic waiver or checker modification was made. A clean
-dependency-inclusive qualification remains unsatisfied.
+not cancel the supplemental diagnostics. This original attempt made no source correction,
+diagnostic waiver or checker modification. Its official dependency-inclusive result remains failed;
+the later external derivative result below is a different identified procedure, not a replacement
+verdict for the unchanged official bundle.
 
 ## Exchange API continuation
 
@@ -95,7 +100,8 @@ corrected pass. No model/view payload or product implementation was changed to o
 
 These are API source/view-file preservation checks. They do not prove browser navigation, rendered
 layout parity, native exchange semantics, in-place identity synchronization or a changed contract
-through implementation. The prior 96-error strict-library failure remains unsatisfied.
+through implementation. The prior 96-error strict-library failure on the official baseline remains
+unsatisfied by this API attempt.
 
 ## Selected saved-view browser review
 
@@ -131,22 +137,67 @@ All declared scenario, numerical and component checks were evaluated; fifteen ch
 no timeout. Baseline, original inputs and the complete installed toolchain remained unchanged.
 Both eight-file native project checks passed with zero project diagnostics, while both strict
 checks failed on the exact retained 96 library errors. This proves bounded native-parameter
-propagation and refusal sensitivity through the actual numerical consumer. It does not qualify
+propagation and refusal sensitivity through the actual numerical consumer. This attempt did not qualify
 changed-contract publication through the graphical tool, native exchange/viewpoint execution,
-a real consuming project, physical hardware or hosted checks for this derivative.
+a real consuming project, physical hardware or hosted checks for this derivative. Later graphical
+publication evidence is recorded separately below.
 
-## Replay and remaining work
+## Accepted bounded reference workflow
+
+The owner accepted the [combined reference scope](../../qualification/skyview-v0.3.0/accepted-scope/public-summary.json)
+on 2026-12-12. The official v0.13.0 workbench supplied actual Properties value editing from 15 N to
+12 N, Save, Show in Code and UI ZIP export/import. The reopened populated clone showed the same
+qualified attribute, type and saved value. Its twenty non-manifest project payloads were retained
+subject to the declared value change; project-name metadata was recorded separately. Properties
+concurrency is not qualified. The exact exported closure reached the real published exporter,
+projector and numerical caller, whose declared scenario, numerical and component checks passed.
+Earlier wrong-limit controls were reused only after matching recorded material identities.
+
+A passive comparison of retained source-equal 12 N candidate and UI-clone native exports preserves
+these selected native identities and resolutions:
+
+| Qualified identity | Native kind | Owner | Resolved native type |
+| --- | --- | --- | --- |
+| InvertedPendulum::Experiment::mechanics | PartUsage | InvertedPendulum::Experiment | PendulumMechanics::Assembly |
+| InvertedPendulum::Experiment::control | PartUsage | InvertedPendulum::Experiment | PendulumControl::ControlLoop |
+| PendulumParameters::forceLimit | AttributeUsage | PendulumParameters | ISQMechanics::ForceValue |
+
+This compares the three selected native identities, not stable session UUIDs or complete graph
+isomorphism. The workbench's ISQ::ForceValue alias remains distinguished from the native target.
+Earlier API projection responses are not relabeled native clone-comparison evidence.
+
+The external native procedure combines a derived Pilot 0.59.0 checker with a separately corrected
+formal SysML 2.0 / KerML 1.0 library. It preserves the two affected assertions' native types,
+supertypes, specializations, owners, memberships, polarity, bodies and operands except intended
+composition/reference flags. All eight original true/false predicate cases passed with actual
+native equality/addition/size/dot operands observed. An invalid direct-order override remained
+refused without unrelated findings. Both complete eight-file 15 N and 12 N project/import closures
+reported zero project/library errors and native warnings. Complete 117-file library inputs were
+supplied; no independent validation of every library file or standards certification is claimed.
+
+Exact external identities and replay material are retained with the reviewed evidence. This
+summary distributes no checker or library and claims no public artifact download. The external
+candidate is not an official bundle, stock CLI result, required Framework checker or consumer
+installation. The original official strict failures, stock unresolved values, optional-library
+warnings and earlier unsuccessful attempts remain retained.
+
+## Replay and accepted limits
 
 Use the pinned public sources, an independently verified official executable and the matching
 installed toolchain. Choose fresh isolated output paths. The public result provides the actual
-portable command forms; preserve successful and unsuccessful reports before another attempt.
+portable command forms for its official role; preserve successful and unsuccessful reports before
+another attempt. The external procedure retains its own identity and scope rather than rewriting
+the official bundle's metadata. Projects select their own supported tools; the Framework's manual
+path and standalone example require no experimental checker, personal agent or live service.
 
-[Framework #7](https://github.com/CodeOOf/engineering-framework/issues/7) remains open. Broader layout
-parity and navigation coverage, native exchange semantics, changed-contract publication through the
-graphical tool and real-project acceptance remain incomplete. The later API attempt is limited to the precise
-payload/reimport/refusal scope above. Native viewpoint/expose/
-condition execution and broader actor/context/behavior claims remain separate owning-tool work.
+[Framework #7](https://github.com/CodeOOf/engineering-framework/issues/7) owns hosted tracking of
+the accepted bounded reference outcome. Its scope is the selected views, three native identities,
+actual Properties/ZIP publication, external native procedure and numerical caller described above.
+Broader layout/navigation, generalized native interchange/KPAR, in-place identity synchronization,
+native viewpoint/expose/condition execution and actor/branching claims remain unsupported. No
+automatic invariant enforcement or another project's adoption follows from this acceptance.
 
 The earlier optional SYSMOD qualification and its 17 cast warnings were not retested or cleared.
 No consumer, application source, shared service, credential or dependency installation changed.
-These bounded results support [v0.3.0 preparation](../releases/v0.3.0.md), not release acceptance.
+The remaining infrastructure, cross-domain, source/integration/tag and publication gates still
+apply to [v0.3.0 preparation](../releases/v0.3.0.md); the tool outcome alone does not release it.

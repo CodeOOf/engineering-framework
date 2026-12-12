@@ -40,8 +40,9 @@ source, selection and hash information. A tag alone is insufficient. Never resol
 `main`, `latest` or version range during CI.
 
 Include the approved baseline's `LICENSE`, `RIGHTS.md` and `THIRD_PARTY_NOTICES.md` with copied
-guidance. Original v0.2.0 content uses MIT; the license does not relicense third-party methods,
-specifications or libraries. Research and operational records are not adoption guidance.
+guidance. Original framework content in the selected public tree uses MIT; the license does not
+relicense third-party methods, specifications or libraries. Research and operational records are
+not adoption guidance.
 
 ## Adopt, update and roll back
 
@@ -101,6 +102,7 @@ fetch this public framework.
 
 The original v0.1.0 release used a reserved-rights private CodeOOf distribution contract. Its signed
 source, tag and asset bytes remain historical records. Do not edit them or assume the new release's
-grant changes those immutable artifacts. Review v0.2.0 as a new baseline, including its scope and
-migration notes, before updating an existing pin. Releasing the framework never updates consumers
-automatically.
+grant changes those immutable artifacts. Public MIT distribution began with v0.2.0. Before updating
+an existing pin, review the selected release's own scope, source identity and migration notes;
+a later prepared version is not a publication receipt. Releasing the framework never updates
+consumers automatically.

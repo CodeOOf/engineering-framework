@@ -14,7 +14,7 @@ The method works without personal agents, private sources, credentials or a runn
 The optional [`$codeoof-project` adapter](.agents/skills/codeoof-project/SKILL.md) reads only your
 project's adopted guidance and check entry points. Your project owns its acceptance decisions.
 
-Use [templates](templates/README.md) when a record is needed. Original v0.2.0 content is available
+Use [templates](templates/README.md) when a record is needed. Original framework content is available
 under [MIT](LICENSE); retain [rights information](RIGHTS.md) and
 [third-party notices](THIRD_PARTY_NOTICES.md). See [maintenance instructions](AGENTS.md)
 when editing the framework itself.

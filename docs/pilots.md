@@ -18,6 +18,12 @@ Start in the consuming project's approved checkout. Obtain approval for the exac
 protected inputs and disclosure boundary before writing. Retain the project's own instructions,
 backlog, contract owners, implementation sequence and signing workflow.
 
+An authorized evaluation may use a frozen copy of real project sources before application. Record
+its selected source, guidance, tools, check route and protected inputs; label the result as an
+isolated evaluation. It does not establish owning-checkout adoption or site operation. Accepting
+that narrower outcome for a release requires an explicit scoped owner decision; retain any
+deferred application and operational obligations separately.
+
 Read the [adoption record](../templates/adoption.md). Select a released framework commit and only
 the profiles needed for the slice. An unreleased candidate trial must be labelled as such; it does
 not replace an accepted pin. Use the existing manual [update and rollback procedure](adoption.md#adopt-update-and-roll-back).

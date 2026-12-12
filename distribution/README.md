@@ -4,7 +4,7 @@ This bounded snapshot contains the common method, verification guidance, standar
 systems/software/infrastructure profiles and reusable records. Start at `docs/core.md`, select profiles
 for the adopted scope and use only the records needed for the current change.
 
-Original v0.2.0 framework content is supplied under `LICENSE` (MIT), with `RIGHTS.md` and
+Original framework content in this snapshot is supplied under `LICENSE` (MIT), with `RIGHTS.md` and
 `THIRD_PARTY_NOTICES.md`. Retain the applicable notices when copying or adapting it. Third-party
 methods, specifications and libraries retain their own terms.
 

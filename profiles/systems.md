@@ -60,7 +60,7 @@ its behavior; native validation and product verification retain their separate e
 
 ## Native modeling conventions
 
-For the v0.2.0 guidance scope, use [native MBSE conventions](../docs/native-mbse.md) to identify the
+For the selected guidance scope, use [native MBSE conventions](../docs/native-mbse.md) to identify the
 system of interest, distinguish its boundary from its context, and connect typed participants to
 native actor/stakeholder roles. Context composition is not automatically system composition; a
 methodology label is not automatically a native actor membership or semantic type.
@@ -71,8 +71,9 @@ and bounded recursive refinement, not a mandatory sequence or diagram inventory.
 white-box views preserve their subjects, shared identities and explicit refinement relationships.
 
 Prefer qualified upstream methodology constructs. The candidate [SYSMOD intake lock](../libraries/sysmod/lock.json)
-identifies an optional dependency; it does not install it or certify its tool support. Keep the
-released v0.1.0 guidance and existing consumer pins until a separately reviewed adoption/update.
+identifies an optional dependency; it does not install it or certify its tool support. Preserve each
+project's accepted guidance baseline and existing consumer pins until a separately reviewed adoption
+or update.
 
 ## Connect realization and verification
 

@@ -1,8 +1,8 @@
 # Native MBSE modeling conventions
 
-**v0.2.0 guidance; publication status is recorded in the release acceptance record.**
+**Native modeling guidance; publication status is recorded in the release acceptance record.**
 Use this guide to make a system's purpose, boundary, participants and engineering intent explicit in
-native SysML v2. A project adopts a released revision through its own reviewed change. This candidate
+native SysML v2. A project adopts a released revision through its own reviewed change. This guidance
 does not migrate consumers or establish that a methodology library or modeling tool is qualified.
 
 ## Contents

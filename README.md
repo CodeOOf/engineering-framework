@@ -37,5 +37,5 @@ python3 tools/check.py
 - [Agent instructions](AGENTS.md), [contributing](CONTRIBUTING.md) and [security](SECURITY.md)
   cover work on this repository.
 
-Original v0.2.0 framework content is available under [MIT](LICENSE); retain its notice and
+Original framework content in this tree is available under [MIT](LICENSE); retain its notice and
 [third-party notices](THIRD_PARTY_NOTICES.md). See [rights and historical release terms](RIGHTS.md).
