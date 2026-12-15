@@ -34,7 +34,8 @@ consistency and the affected public first-use routes. The standalone rehearsal a
 normal check before any guidance/agent/adoption installation; the existing persistent-adoption,
 refusal and rollback cases remain intact. This check does not verify the task-selection process.
 
-For this follow-up, Linux foundation checks passed, all 53 existing regression tests passed and the
+For the initial follow-up at `a77771f99987367957f5e34b2dc611b5bcee4144`, Linux foundation checks
+passed, all 53 existing regression tests passed and the
 standalone rehearsal passed 20 checks. The public preview retained its exact 26-file selection and
 passed documentation checks for 22 Markdown files and 122 local links. Two development bundles were
 byte-identical; independent checks matched all 24 selected payloads, manifest hashes and notices.
@@ -47,3 +48,18 @@ recorded inputs and outcomes; it is not relabeled as proof of the new review obl
 
 This follow-up changes no consuming repository, personal agent installation, shared service,
 signed source ref, tag or published release. Integration follows the repository's signed handoff.
+
+## PR 22 first-use review
+
+The quick start now copies the complete reviewed guidance payload as a reference snapshot, retaining
+linked supporting guides. The project record still selects active profiles; copied templates and
+adapter sources do not activate project integration. Archive metadata remains outside the managed
+snapshot. The adoption template identifies application-mode guidance without carrying a source-tree
+relative link into the consuming project's record.
+
+A focused regression reproduced the relocated-record link failure before correction. The corrected
+Linux run passed all 55 regression tests, including the real bundle-layout and relocated-template
+checks. Missing-support controls require findings on the actual core and software guide links.
+The 20 standalone checks, foundation and 26-file preview checks also passed. Two development bundles
+were byte-identical and independently matched their 24 selected payloads, hashes and notices; these
+exports are labelled `v0.4.0-pr22-review-dev`. No native fixture or qualification scope changed.
