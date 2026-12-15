@@ -27,11 +27,14 @@ checks require Python 3.11 or later. A consuming project uses its own implementa
    `00e8e87bdd2d265d9790e28f9b98ab7fd9d8bdfb`. Proposed guidance on a development branch is not
    part of either immutable release. Bind candidate rehearsals to their actual reviewed source and
    file hashes and label exports `-dev`. Review [rights](../RIGHTS.md) for historical terms.
-3. **Copy the guidance.** In your project, create `.engineering/framework/`. From the reviewed
-   baseline, copy `docs/core.md`, `docs/native-mbse.md`, `docs/standards.md`,
-   `docs/verification.md`, `libraries/sysmod/lock.json` and the selected profile files,
-   preserving their relative paths. Include `LICENSE`, `RIGHTS.md` and
-   `THIRD_PARTY_NOTICES.md`. The library lock is intake information, not an installed dependency.
+3. **Copy a browsable reference snapshot.** From the reviewed baseline, copy the complete
+   [guidance bundle selection](../distribution/README.md) under `.engineering/framework/`,
+   preserving relative paths and all license/notices files. If using an archive, copy its selected
+   payload files; keep the archive and `manifest.json` outside the managed snapshot as provenance.
+   Retain linked supporting guides so core, profile and adoption navigation works after copying.
+   Copied profiles, templates and adapter sources are references: the record selects the active
+   profiles, and step 5 handles optional project integration. The library lock is intake
+   information, not an installed dependency.
 4. **Record the scope.** Create `docs/framework-adoption.md` from the
    [adoption template](../templates/adoption.md). Fill in owner, scope, source tag/full commit,
    selected paths, license/notices and the project's local and CI checks. Keep project extensions
