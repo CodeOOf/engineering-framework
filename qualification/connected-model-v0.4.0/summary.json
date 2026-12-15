@@ -1,0 +1,486 @@
+{
+  "baselineBindings": [
+    {
+      "composite": false,
+      "expressionKind": "FeatureReferenceExpression",
+      "feature": "Fixture::context::station::b::input",
+      "fixedOwnedValue": true,
+      "reference": true,
+      "target": "Fixture::context::station::primary"
+    },
+    {
+      "composite": false,
+      "expressionKind": "FeatureReferenceExpression",
+      "feature": "Fixture::context::station::primary::provider",
+      "fixedOwnedValue": true,
+      "reference": true,
+      "target": "Fixture::context::station::adapter"
+    },
+    {
+      "composite": false,
+      "expressionKind": "FeatureReferenceExpression",
+      "feature": "Fixture::context::station::a::peer",
+      "fixedOwnedValue": true,
+      "reference": true,
+      "target": "Fixture::context::station::b"
+    },
+    {
+      "composite": false,
+      "expressionKind": "FeatureReferenceExpression",
+      "feature": "Fixture::context::station::a::input",
+      "fixedOwnedValue": true,
+      "reference": true,
+      "target": "Fixture::context::station::primary"
+    },
+    {
+      "composite": false,
+      "expressionKind": "FeatureReferenceExpression",
+      "feature": "Fixture::context::station::adapter::upstream",
+      "fixedOwnedValue": true,
+      "reference": true,
+      "target": "Fixture::context::external"
+    },
+    {
+      "composite": false,
+      "expressionKind": "FeatureReferenceExpression",
+      "feature": "Fixture::context::station::b::peer",
+      "fixedOwnedValue": true,
+      "reference": true,
+      "target": "Fixture::context::station::a"
+    }
+  ],
+  "baselineLoadedResources": [
+    "library/Domain Libraries/Analysis/AnalysisTooling.sysml",
+    "library/Domain Libraries/Analysis/SampledFunctions.sysml",
+    "library/Domain Libraries/Analysis/StateSpaceRepresentation.sysml",
+    "library/Domain Libraries/Analysis/TradeStudies.sysml",
+    "library/Domain Libraries/Cause and Effect/CausationConnections.sysml",
+    "library/Domain Libraries/Cause and Effect/CauseAndEffect.sysml",
+    "library/Domain Libraries/Geometry/ShapeItems.sysml",
+    "library/Domain Libraries/Geometry/SpatialItems.sysml",
+    "library/Domain Libraries/Metadata/ImageMetadata.sysml",
+    "library/Domain Libraries/Metadata/ModelingMetadata.sysml",
+    "library/Domain Libraries/Metadata/ParametersOfInterestMetadata.sysml",
+    "library/Domain Libraries/Metadata/RiskMetadata.sysml",
+    "library/Domain Libraries/Quantities and Units/ISQ.sysml",
+    "library/Domain Libraries/Quantities and Units/ISQAcoustics.sysml",
+    "library/Domain Libraries/Quantities and Units/ISQAtomicNuclear.sysml",
+    "library/Domain Libraries/Quantities and Units/ISQBase.sysml",
+    "library/Domain Libraries/Quantities and Units/ISQCharacteristicNumbers.sysml",
+    "library/Domain Libraries/Quantities and Units/ISQChemistryMolecular.sysml",
+    "library/Domain Libraries/Quantities and Units/ISQCondensedMatter.sysml",
+    "library/Domain Libraries/Quantities and Units/ISQElectromagnetism.sysml",
+    "library/Domain Libraries/Quantities and Units/ISQInformation.sysml",
+    "library/Domain Libraries/Quantities and Units/ISQLight.sysml",
+    "library/Domain Libraries/Quantities and Units/ISQMechanics.sysml",
+    "library/Domain Libraries/Quantities and Units/ISQSpaceTime.sysml",
+    "library/Domain Libraries/Quantities and Units/ISQThermodynamics.sysml",
+    "library/Domain Libraries/Quantities and Units/MeasurementRefCalculations.sysml",
+    "library/Domain Libraries/Quantities and Units/MeasurementReferences.sysml",
+    "library/Domain Libraries/Quantities and Units/Quantities.sysml",
+    "library/Domain Libraries/Quantities and Units/QuantityCalculations.sysml",
+    "library/Domain Libraries/Quantities and Units/SI.sysml",
+    "library/Domain Libraries/Quantities and Units/SIPrefixes.sysml",
+    "library/Domain Libraries/Quantities and Units/TensorCalculations.sysml",
+    "library/Domain Libraries/Quantities and Units/Time.sysml",
+    "library/Domain Libraries/Quantities and Units/USCustomaryUnits.sysml",
+    "library/Domain Libraries/Quantities and Units/VectorCalculations.sysml",
+    "library/Domain Libraries/Requirement Derivation/DerivationConnections.sysml",
+    "library/Domain Libraries/Requirement Derivation/RequirementDerivation.sysml",
+    "library/Kernel Libraries/Kernel Data Type Library/Collections.kerml",
+    "library/Kernel Libraries/Kernel Data Type Library/ScalarValues.kerml",
+    "library/Kernel Libraries/Kernel Data Type Library/VectorValues.kerml",
+    "library/Kernel Libraries/Kernel Function Library/BaseFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/BooleanFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/CollectionFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/ComplexFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/ControlFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/DataFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/IntegerFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/NaturalFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/NumericalFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/OccurrenceFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/RationalFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/RealFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/ScalarFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/SequenceFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/StringFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/TrigFunctions.kerml",
+    "library/Kernel Libraries/Kernel Function Library/VectorFunctions.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/Base.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/Clocks.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/ControlPerformances.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/FeatureReferencingPerformances.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/KerML.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/Links.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/Metaobjects.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/Objects.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/Observation.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/Occurrences.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/Performances.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/SpatialFrames.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/StatePerformances.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/Transfers.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/TransitionPerformances.kerml",
+    "library/Kernel Libraries/Kernel Semantic Library/Triggers.kerml",
+    "library/Systems Library/Actions.sysml",
+    "library/Systems Library/Allocations.sysml",
+    "library/Systems Library/AnalysisCases.sysml",
+    "library/Systems Library/Attributes.sysml",
+    "library/Systems Library/Calculations.sysml",
+    "library/Systems Library/Cases.sysml",
+    "library/Systems Library/Connections.sysml",
+    "library/Systems Library/Constraints.sysml",
+    "library/Systems Library/Flows.sysml",
+    "library/Systems Library/Interfaces.sysml",
+    "library/Systems Library/Items.sysml",
+    "library/Systems Library/Metadata.sysml",
+    "library/Systems Library/Parts.sysml",
+    "library/Systems Library/Ports.sysml",
+    "library/Systems Library/Requirements.sysml",
+    "library/Systems Library/StandardViewDefinitions.sysml",
+    "library/Systems Library/States.sysml",
+    "library/Systems Library/SysML.sysml",
+    "library/Systems Library/UseCases.sysml",
+    "library/Systems Library/VerificationCases.sysml",
+    "library/Systems Library/Views.sysml",
+    "model/Concepts.sysml",
+    "model/System.sysml"
+  ],
+  "baselineSemanticChecks": 36,
+  "cases": [
+    {
+      "actualExit": 0,
+      "diagnostics": [],
+      "expectedExit": 0,
+      "name": "baseline",
+      "nativeStatus": "passed",
+      "processGroupCleared": true,
+      "rawReportSHA256": "92be1ece85cfd117c52939b1e3d871be993fd9036b46fd16b32a2b26bc858bf5",
+      "semanticCheckCount": 36,
+      "semanticFindings": [],
+      "semanticStatus": "passed",
+      "sourceSHA256": {
+        "Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+        "System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8"
+      }
+    },
+    {
+      "actualExit": 2,
+      "diagnostics": [],
+      "expectedExit": 2,
+      "name": "orphan",
+      "nativeStatus": "passed",
+      "processGroupCleared": true,
+      "rawReportSHA256": "0c11d1dd5225be1eb710fd831a1cbc6dab6c71bca6d3cbcb86f1f5d4965fd112",
+      "semanticCheckCount": 37,
+      "semanticFindings": [
+        {
+          "actual": "null",
+          "code": "disconnected-selection",
+          "criterion": "selected-root-path:Fixture::orphan",
+          "expected": "justified outward native path from Fixture::context::station"
+        }
+      ],
+      "semanticStatus": "refused",
+      "sourceSHA256": {
+        "Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+        "System.sysml": "4960c0441df65ef4f347db07ba3da9d6c8edb29ea681c4f7b338def29c95d432"
+      }
+    },
+    {
+      "actualExit": 0,
+      "diagnostics": [],
+      "expectedExit": 0,
+      "name": "orphan-corrected",
+      "nativeStatus": "passed",
+      "processGroupCleared": true,
+      "rawReportSHA256": "007dfab69f341596a98a03ff85dcf8060094d69d3fc9a7ebfdf829477be2096e",
+      "semanticCheckCount": 36,
+      "semanticFindings": [],
+      "semanticStatus": "passed",
+      "sourceSHA256": {
+        "Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+        "System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8"
+      }
+    },
+    {
+      "actualExit": 2,
+      "diagnostics": [],
+      "expectedExit": 2,
+      "name": "wrong-binding",
+      "nativeStatus": "passed",
+      "processGroupCleared": true,
+      "rawReportSHA256": "bdd3c641d20b2eaaa26850be3be3282e9b1b329f1ef675893337baa504368319",
+      "semanticCheckCount": 36,
+      "semanticFindings": [
+        {
+          "actual": "Fixture::context::station::spare",
+          "code": "wrong-binding",
+          "criterion": "b-input-identity",
+          "expected": "Fixture::context::station::primary"
+        },
+        {
+          "actual": "[Fixture::context::station::primary, Fixture::context::station, Fixture::context::station::a::input, Fixture::context, Fixture::context::station::a, Fixture::context::station::b::peer, Fixture::context::station::b, Fixture::context::station::a::peer]",
+          "code": "semantic-oracle-mismatch",
+          "criterion": "reverse-impact-both-consumers",
+          "expected": "both a.input and b.input are found by incoming traversal of unchanged directed relationships"
+        }
+      ],
+      "semanticStatus": "refused",
+      "sourceSHA256": {
+        "Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+        "System.sysml": "533d969b194d9d1c2301d0e7811ee7606af5150f08292baaf5c68bf41b8d46b8"
+      }
+    },
+    {
+      "actualExit": 0,
+      "diagnostics": [],
+      "expectedExit": 0,
+      "name": "wrong-binding-corrected",
+      "nativeStatus": "passed",
+      "processGroupCleared": true,
+      "rawReportSHA256": "9040397777c2831bf32889fd6bbe215989e3e6bb344eb7e013499074e44fa4a8",
+      "semanticCheckCount": 36,
+      "semanticFindings": [],
+      "semanticStatus": "passed",
+      "sourceSHA256": {
+        "Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+        "System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8"
+      }
+    },
+    {
+      "actualExit": 2,
+      "diagnostics": [],
+      "expectedExit": 2,
+      "name": "duplicate-definition",
+      "nativeStatus": "passed",
+      "processGroupCleared": true,
+      "rawReportSHA256": "64b022ab0c972d5c0b91b52e8882b1e1e281fa4e5bc8722b27a0f845cc6c9467",
+      "semanticCheckCount": 36,
+      "semanticFindings": [
+        {
+          "actual": "[Concepts::CopiedResource]",
+          "code": "authoritative-type-mismatch",
+          "criterion": "authoritative-resource-definition",
+          "expected": "Concepts::Resource"
+        }
+      ],
+      "semanticStatus": "refused",
+      "sourceSHA256": {
+        "Concepts.sysml": "7d1a12e6b1f9dccfeb43f31c183a86bb5f71f6b67076ad92e51aa57cb3cbbde5",
+        "System.sysml": "e956fda3e6f5486f6559619e94215cafdcaffff496e0857b8cac0e7ae5506cdb"
+      }
+    },
+    {
+      "actualExit": 0,
+      "diagnostics": [],
+      "expectedExit": 0,
+      "name": "duplicate-corrected",
+      "nativeStatus": "passed",
+      "processGroupCleared": true,
+      "rawReportSHA256": "1c606d2417bd1314f7ea9ee090a1eb356fad0f0735894eb068030f3029d338db",
+      "semanticCheckCount": 36,
+      "semanticFindings": [],
+      "semanticStatus": "passed",
+      "sourceSHA256": {
+        "Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+        "System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8"
+      }
+    },
+    {
+      "actualExit": 1,
+      "diagnostics": [
+        {
+          "code": "org.eclipse.xtext.diagnostics.Diagnostic.Linking",
+          "column": 26,
+          "file": "model/System.sysml",
+          "line": 12,
+          "message": "Couldn't resolve reference to Type 'MissingResource'.",
+          "origin": "fixture",
+          "severity": "error"
+        },
+        {
+          "code": "validateOccurrenceUsageType_",
+          "column": 13,
+          "file": "model/System.sysml",
+          "line": 12,
+          "message": "An occurrence, item or part must be typed by occurrence definitions.",
+          "origin": "fixture",
+          "severity": "error"
+        }
+      ],
+      "expectedExit": 1,
+      "name": "unresolved-reference",
+      "nativeStatus": "rejected",
+      "processGroupCleared": true,
+      "rawReportSHA256": "1960d9ecbe7e80de4ede7b564b40f8d33d4825f346576e3e5fa49305c9d562ba",
+      "semanticCheckCount": 0,
+      "semanticFindings": [],
+      "semanticStatus": "not_run_after_native_failure",
+      "sourceSHA256": {
+        "Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+        "System.sysml": "8d256eb151f169dc71889a91cdb89ed83e1a73c363f766fa07df47d34f6eba01"
+      }
+    },
+    {
+      "actualExit": 0,
+      "diagnostics": [],
+      "expectedExit": 0,
+      "name": "unresolved-corrected",
+      "nativeStatus": "passed",
+      "processGroupCleared": true,
+      "rawReportSHA256": "90a0db0abce3d075cf7e0cb4f8d07dfa9a166017aadf27aa638f5f0a0ab6c264",
+      "semanticCheckCount": 36,
+      "semanticFindings": [],
+      "semanticStatus": "passed",
+      "sourceSHA256": {
+        "Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+        "System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8"
+      }
+    },
+    {
+      "actualExit": 0,
+      "diagnostics": [],
+      "expectedExit": 0,
+      "name": "plural-layout",
+      "nativeStatus": "passed",
+      "processGroupCleared": true,
+      "rawReportSHA256": "47b674b108dd0d24d6b4cd8f8dc771a48ab6b62b8da672fac25861ad554a793c",
+      "semanticCheckCount": 36,
+      "semanticFindings": [],
+      "semanticStatus": "passed",
+      "sourceSHA256": {
+        "Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+        "System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8"
+      }
+    },
+    {
+      "actualExit": 0,
+      "diagnostics": [],
+      "expectedExit": 0,
+      "name": "extra-consumer",
+      "nativeStatus": "passed",
+      "processGroupCleared": true,
+      "rawReportSHA256": "2b69ca75e91fc7ee35c65f4fb94169c5d421917d368fb23b052f1b0ced181e36",
+      "semanticCheckCount": 46,
+      "semanticFindings": [],
+      "semanticStatus": "passed",
+      "sourceSHA256": {
+        "Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+        "System.sysml": "f78d3dcb1c856e09efabdc56a8e4309e5f90d00f53891bbe0314cb90dda08f59"
+      }
+    },
+    {
+      "actualExit": 0,
+      "diagnostics": [],
+      "expectedExit": 0,
+      "name": "final",
+      "nativeStatus": "passed",
+      "processGroupCleared": true,
+      "rawReportSHA256": "589ff5e646109acff863415dab555534c41aa8d33e1244fc49194faa5d9270fb",
+      "semanticCheckCount": 36,
+      "semanticFindings": [],
+      "semanticStatus": "passed",
+      "sourceSHA256": {
+        "Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+        "System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8"
+      }
+    }
+  ],
+  "commandTemplate": "python3 -B examples/connected-model/qualify.py --toolchain \"$TOOLCHAIN\" --jdk \"$JDK\" --output artifacts/native-connectivity-run",
+  "compiledClassSHA256": {
+    "ConnectivityProbe$Binding.class": "1bcd6495f6065eaf23a083efca955a6f8e6a64ab4ff1526e45a0a237f2e63184",
+    "ConnectivityProbe$Check.class": "3765acd41ee9065c73dc829908d151eb6173779cb0dd13573b160f3f221e8c54",
+    "ConnectivityProbe$Edge.class": "668c0ba4c8a7363c73932f06e2b02637ddffb9d51dee8e79dda09297ce5c0c3a",
+    "ConnectivityProbe$Finding.class": "2f6e3016b67f5d9daaef0fa12dd0752526c80949070d9e9cc3ea14081a82e1e6",
+    "ConnectivityProbe$Node.class": "ba1cfbfa103f9a4d8eca93bb7d97d3bf4e7ba78ac3e7befc18a53e0abfab6250",
+    "ConnectivityProbe$Refusal.class": "9efab8044637635301151f97d2200aa68ee20dcd77c20035d80398640dc8ccab",
+    "ConnectivityProbe$Walk.class": "4fbd00324d4566324cf04f4cf665ab750b4eb194cd5e56778edffb837aa1087e",
+    "ConnectivityProbe.class": "315b31eb62c3644814b727e39fdb00b4aef19ef553f2043e1917285ee7fd89f9"
+  },
+  "inputSHA256": {
+    "ConnectivityProbe.java": "e16641869fc752a42dbd5d682620e991e360fd9c121288c34a329c8627752016",
+    "architecture/model/Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+    "architecture/model/System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8",
+    "qualify.py": "b6511596585f7d03d9ff94e2aca5048493710ad85c8a297f990cadd519181db9",
+    "runtime-pins.json": "713efd327bcad9b8c3ec3e5402ee3adb2e67be72a4ebb9c22d047aac97c9ec77"
+  },
+  "isolation": {
+    "jvmMaxHeapMiB": 768,
+    "network": "private network namespace",
+    "platform": "AlmaLinux 10",
+    "sequentialProcesses": true,
+    "unitMemoryMaxMiB": 1400
+  },
+  "javaRuntimeVersion": [
+    "openjdk version \"21.0.13.1\" 2026-11-17 LTS",
+    "OpenJDK Runtime Environment (Red_Hat-21.0.13.1.2-1) (build 21.0.13.1+2-LTS)",
+    "OpenJDK 64-Bit Server VM (Red_Hat-21.0.13.1.2-1) (build 21.0.13.1+2-LTS, mixed mode, sharing)"
+  ],
+  "limits": [
+    "Fixture-specific identity expectations, not generic duplicate detection",
+    "No automatic invariants, simulation, rendered-view fidelity or deployed operating behavior claim",
+    "No consumer changes, toolchain mutation, shared-service changes or hosted CI claim",
+    "No v0.4 source signature, tag or release acceptance established by these local checks"
+  ],
+  "loadedRuntimeClasses": [
+    {
+      "archive": "kernel.jar",
+      "class": "org.omg.sysml.interactive.SysMLInteractive",
+      "classSHA256": "20277b0838a86cf1e76486b803125567847b66636d6d3eb93570ce6ad72a2457"
+    },
+    {
+      "archive": "kernel.jar",
+      "class": "org.omg.sysml.xtext.parser.antlr.SysMLParser",
+      "classSHA256": "003c7563366445aba8fa53f1a8a3bf27fc7690d6d8ac66b7c4b7254767e379b1"
+    },
+    {
+      "archive": "kernel.jar",
+      "class": "org.omg.kerml.xtext.linking.KerMLLazyLinkingResource",
+      "classSHA256": "034bfb53c33c4c9d00c588f180f9cdda8e8c89ca197d1ff094e4d5eaf4d8a383"
+    }
+  ],
+  "observedOn": "2026-12-15",
+  "priorAttempts": [
+    {
+      "attempt": "001",
+      "outcome": "probe compilation failed before native model validation; corrected API compatibility"
+    },
+    {
+      "attempt": "002",
+      "outcome": "stopped after baseline, orphan and corrected passes to harden runner; owned unit cleanup verified"
+    },
+    {
+      "attempt": "003",
+      "outcome": "verifier stopped at deliberate unresolved control because exact signature omitted the native type-loss cascade; native control remained rejected"
+    }
+  ],
+  "releaseStatus": "unreleased",
+  "runtime": {
+    "artifactKind": "Stock Pilot classes with the existing SkyView dependency repack; no evaluator or library correction",
+    "environment": "AlmaLinux 10, OpenJDK 21; Linux-only qualification",
+    "formalLanguage": "SysML 2.0 / KerML 1.0",
+    "jarSHA256": "2e09b13aec0a5c0d5e32f241bf7633edbe40a526f54add7ee369964ced4e8abb",
+    "javaSHA256": "c9bd8cd2145e48e5ac49f02938711e2f2f50d864ba6d0e951ca048269b09264b",
+    "javacSHA256": "cc4be48165572c6cd4a43820b4555ed56372d5fd36331b2e6fe8468d802c7a6f",
+    "libraryCommit": "9baca5908ca28b53da085de69336fde48420ea8f",
+    "libraryFileCount": 117,
+    "libraryRelease": "2026-04",
+    "libraryTreeSHA256": "4c98487bb2a30e19b052fa04fa9eecf8ac7295d6e8ec0aeef5ca979f7f3cfe81",
+    "pilotCommit": "20897e3122f2c2f8b29389745f0caaaeb7c6e21a",
+    "pilotVersion": "0.59.0",
+    "policy": "Verify existing inputs; no download, global installation or toolchain mutation. A different pin needs separate qualification.",
+    "releaseMetadataSHA256": "f3024c4911d40a3dd06b257062dbf58fd3e4a32d7a5c037079937421d47f520c",
+    "schema": 1
+  },
+  "runtimeUnchanged": true,
+  "schema": 1,
+  "scope": "bounded synthetic native static connectivity",
+  "sourceUnchanged": true,
+  "status": "passed",
+  "suiteReportSHA256": "3af88fc85a640bea9f754641e18f2588ce607e10752fc3020f6f0097865b9bf2",
+  "target": "v0.4.0",
+  "validationBoundary": "Libraries provide resolution and inherited semantics; not an independent all-library validation",
+  "validationMode": "CheckMode.ALL on both native fixture resources in every case"
+}

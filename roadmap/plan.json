@@ -69,6 +69,18 @@
         "Record supported scope, compatibility, remaining gaps and maintenance cost",
         "Explicitly accept any release tailoring; a source-copy gate is not owning-checkout application or deployment"
       ]
+    },
+    {
+      "id": "v0.4.0",
+      "status": "proposed",
+      "title": "v0.4.0 — One system, one connected model",
+      "goal": "Make coherent model ownership, meaningful transitive root paths and recursive impact review explicit without forcing tool or consumer migration.",
+      "exitCriteria": [
+        "Accept the connected-model method and bounded native evidence in docs/releases/v0.4.0.md",
+        "Exercise a synthetic connected scope and meaningful disconnected, unresolved, duplicate and wrong-binding controls with corrected outcomes",
+        "Preserve existing layouts, consumer pins, tool independence and historical releases",
+        "Complete Linux verification, public first-use/export review and separately accepted signed release gates"
+      ]
     }
   ],
   "work": [
@@ -337,6 +349,24 @@
         "Resolve optional maintainer guidance independently of product behavior and record compatibility, limitations and maintenance effort",
         "Pass Linux checks, reviewed public first-use paths and deterministic selected exports while preserving rights and confidential inputs",
         "Verify signed source, accepted integration, exact-revision CI, signed immutable tag and explicitly accepted public release with downloaded asset receipts"
+      ]
+    },
+    {
+      "id": "EF-017",
+      "title": "Establish coherent system-model connectivity and reuse",
+      "capability": "C02",
+      "milestone": "v0.4.0",
+      "dependsOn": [
+        "EF-014",
+        "EF-016"
+      ],
+      "issueUrl": null,
+      "acceptance": [
+        "Review common core, systems, native conventions and verification as one connected-model method with authoritative definitions and contextual occurrence identity",
+        "Establish meaningful transitive paths from selected elements to a declared root without arbitrary direct links or changes to relationship direction",
+        "Trace recursive providers and incoming affected consumers through explicit boundaries; retain connectivity-control and corrected results on a bounded synthetic native scope",
+        "Prefer architecture/model/ for new single-system layouts while preserving existing layouts until separately authorized migration",
+        "Keep tool implementation, personal guidance, consumer adoption and final release acceptance independently owned"
       ]
     }
   ],

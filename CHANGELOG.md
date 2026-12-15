@@ -1,10 +1,24 @@
 # Changelog
 
+## Unreleased — v0.4.0 proposal
+
+- Propose one coherent semantic model per system of interest, authoritative reuse, meaningful
+  transitive root paths, recursive provider/consumer review and explicit connectivity acceptance.
+- Prefer `architecture/model/` for new single-system layouts while preserving existing layouts and
+  consumer pins. No consumer migration, general-purpose connectivity checker or tool upgrade is included.
+- Add a source-only synthetic native fixture with a 12-case Linux qualification, exact semantic/native
+  refusal controls, corrected reruns, layout compatibility and a third-consumer configuration. Six
+  runner regressions cover interruption, timeout, traversal and unrelated-finding refusal.
+- See the [proposal and pending acceptance](docs/releases/v0.4.0.md). `VERSION` remains `0.3.0`;
+  this development guidance is not part of the published v0.3.0 assets.
+
 ## 0.3.0
 
-**Unreleased.** Cross-domain reuse is prepared; final source/signature/CI/integration, tag, assets
-and publication remain pending. The [acceptance record](docs/releases/v0.3.0.md) records accepted
-bounded outcomes, explicit scope tailoring and the remaining release gates.
+Published 2026-12-12 as the stable
+[v0.3.0 release](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.3.0), from
+`00e8e87bdd2d265d9790e28f9b98ab7fd9d8bdfb`. The
+[preparation record](docs/releases/v0.3.0.md) retains the accepted bounded outcomes, scope tailoring
+and prepublication gate plan; the published release carries its final evidence and four assets.
 
 ### Added
 
