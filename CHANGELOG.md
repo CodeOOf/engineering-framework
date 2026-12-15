@@ -1,16 +1,32 @@
 # Changelog
 
-## Unreleased — v0.4.0 proposal
+## 0.4.0
 
-- Propose one coherent semantic model per system of interest, authoritative reuse, meaningful
+**Unreleased: connected system model.** Version metadata is prepared; final signed source,
+integration/CI, owner release acceptance, signed tag and published assets remain pending.
+
+### Added
+
+- Define one coherent semantic model per system of interest, authoritative reuse, meaningful
   transitive root paths, recursive provider/consumer review and explicit connectivity acceptance.
 - Prefer `architecture/model/` for new single-system layouts while preserving existing layouts and
   consumer pins. No consumer migration, general-purpose connectivity checker or tool upgrade is included.
 - Add a source-only synthetic native fixture with a 12-case Linux qualification, exact semantic/native
   refusal controls, corrected reruns, layout compatibility and a third-consumer configuration. Six
   runner regressions cover interruption, timeout, traversal and unrelated-finding refusal.
-- See the [proposal and pending acceptance](docs/releases/v0.4.0.md). `VERSION` remains `0.3.0`;
-  this development guidance is not part of the published v0.3.0 assets.
+- A bounded limited-projection check compares identical structural pictures with different native
+  binding verdicts, retaining unsupported relationships and source/evidence integrity.
+- [Acceptance and evidence](docs/releases/v0.4.0.md) distinguish completed qualification from the
+  remaining release gates. This guidance is not part of the immutable v0.3.0 assets.
+
+### Migration
+
+- Adopt a separately reviewed published pin and selected profile files; existing snapshots retain
+  precedence. A release does not update consuming projects or personal agent defaults.
+- Prefer `architecture/model/` for new single-system layouts. Existing plural layouts remain valid;
+  directory migration requires explicit scope and updates to every affected consumer and check.
+- Native connectivity and semantic review are distinct from parsing and rendering. The source-only
+  fixture is optional evidence, not a mandatory product dependency or a general connectivity engine.
 
 ## 0.3.0
 

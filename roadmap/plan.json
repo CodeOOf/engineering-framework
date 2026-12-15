@@ -72,7 +72,7 @@
     },
     {
       "id": "v0.4.0",
-      "status": "proposed",
+      "status": "preparing_unreleased",
       "title": "v0.4.0 — One system, one connected model",
       "goal": "Make coherent model ownership, meaningful transitive root paths and recursive impact review explicit without forcing tool or consumer migration.",
       "exitCriteria": [

@@ -31,11 +31,11 @@ python3 tools/check.py
 - [Publication review](distribution/publication.md) covers the whole public source and selected exports.
 - [Research summaries](docs/research/README.md), [roadmap](docs/roadmap.md) and
   [establishment record](docs/establishment.md) retain provenance and outstanding work.
-- [Proposed v0.4.0 connected-model increment](docs/releases/v0.4.0.md) describes the next method change.
+- [v0.4.0 preparation and acceptance](docs/releases/v0.4.0.md) records the connected-model increment and remaining release gates.
 - Published [v0.3.0](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.3.0), its
   [preparation record](docs/releases/v0.3.0.md), [v0.2.0 acceptance](docs/releases/v0.2.0.md),
   [v0.1.0 history](docs/releases/v0.1.0.md) and [changelog](CHANGELOG.md) distinguish release baselines
-  from later proposals.
+  from unreleased preparation.
 - [Agent instructions](AGENTS.md), [contributing](CONTRIBUTING.md) and [security](SECURITY.md)
   cover work on this repository.
 

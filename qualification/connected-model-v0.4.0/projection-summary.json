@@ -1,0 +1,159 @@
+{
+  "artifactValidation": "SVG XML, supported native relationships and byte equality; no browser/pixel-fidelity claim",
+  "bindingDifference": {
+    "baseline": "Fixture::context::station::primary",
+    "feature": "Fixture::context::station::b::input",
+    "wrong-binding": "Fixture::context::station::spare"
+  },
+  "identicalLimitedPictures": true,
+  "integrityTests": 15,
+  "limits": [
+    "Fixture-only limited projection, not a general renderer or complete model",
+    "No particular product graphical capability or SysML graphical conformance claim",
+    "Native validation and semantic refusal remain authoritative; picture equality is insufficient"
+  ],
+  "nativeEvidenceKind": "recorded-native-suite",
+  "nativeOutcomes": {
+    "baseline": "passed",
+    "wrong-binding": "semantic_refused"
+  },
+  "observedOn": "2026-12-15",
+  "otherUnprojectedRelationshipKinds": [
+    "FeatureTyping",
+    "Redefinition",
+    "Subclassification",
+    "reference-role"
+  ],
+  "priorProjectionAttempt": "Initial full-suite integration stopped because the deliberately native-refused report has no semantic graph; fixed to aggregate presentation relations only from the two native-valid projected cases. Incomplete outputs retained separately.",
+  "priorRawReportHashesMatch": {
+    "baseline": true,
+    "wrong-binding": true
+  },
+  "projectorSHA256": "d181646672e2a381a103f36fbc3649c30ae3e506d0777ba10953629a0af0da99",
+  "protectedInputSHA256": {
+    "evidence/baseline/model/Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+    "evidence/baseline/model/System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8",
+    "evidence/baseline/native/stdout.log": "92be1ece85cfd117c52939b1e3d871be993fd9036b46fd16b32a2b26bc858bf5",
+    "evidence/duplicate-corrected/model/Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+    "evidence/duplicate-corrected/model/System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8",
+    "evidence/duplicate-corrected/native/stdout.log": "1c606d2417bd1314f7ea9ee090a1eb356fad0f0735894eb068030f3029d338db",
+    "evidence/duplicate-definition/model/Concepts.sysml": "7d1a12e6b1f9dccfeb43f31c183a86bb5f71f6b67076ad92e51aa57cb3cbbde5",
+    "evidence/duplicate-definition/model/System.sysml": "e956fda3e6f5486f6559619e94215cafdcaffff496e0857b8cac0e7ae5506cdb",
+    "evidence/duplicate-definition/native/stdout.log": "64b022ab0c972d5c0b91b52e8882b1e1e281fa4e5bc8722b27a0f845cc6c9467",
+    "evidence/extra-consumer/model/Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+    "evidence/extra-consumer/model/System.sysml": "f78d3dcb1c856e09efabdc56a8e4309e5f90d00f53891bbe0314cb90dda08f59",
+    "evidence/extra-consumer/native/stdout.log": "2b69ca75e91fc7ee35c65f4fb94169c5d421917d368fb23b052f1b0ced181e36",
+    "evidence/final/model/Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+    "evidence/final/model/System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8",
+    "evidence/final/native/stdout.log": "589ff5e646109acff863415dab555534c41aa8d33e1244fc49194faa5d9270fb",
+    "evidence/orphan-corrected/model/Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+    "evidence/orphan-corrected/model/System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8",
+    "evidence/orphan-corrected/native/stdout.log": "007dfab69f341596a98a03ff85dcf8060094d69d3fc9a7ebfdf829477be2096e",
+    "evidence/orphan/model/Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+    "evidence/orphan/model/System.sysml": "4960c0441df65ef4f347db07ba3da9d6c8edb29ea681c4f7b338def29c95d432",
+    "evidence/orphan/native/stdout.log": "0c11d1dd5225be1eb710fd831a1cbc6dab6c71bca6d3cbcb86f1f5d4965fd112",
+    "evidence/plural-layout/models/Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+    "evidence/plural-layout/models/System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8",
+    "evidence/plural-layout/native/stdout.log": "47b674b108dd0d24d6b4cd8f8dc771a48ab6b62b8da672fac25861ad554a793c",
+    "evidence/result.json": "3af88fc85a640bea9f754641e18f2588ce607e10752fc3020f6f0097865b9bf2",
+    "evidence/unresolved-corrected/model/Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+    "evidence/unresolved-corrected/model/System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8",
+    "evidence/unresolved-corrected/native/stdout.log": "90a0db0abce3d075cf7e0cb4f8d07dfa9a166017aadf27aa638f5f0a0ab6c264",
+    "evidence/unresolved-reference/model/Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+    "evidence/unresolved-reference/model/System.sysml": "8d256eb151f169dc71889a91cdb89ed83e1a73c363f766fa07df47d34f6eba01",
+    "evidence/unresolved-reference/native/stdout.log": "1960d9ecbe7e80de4ede7b564b40f8d33d4825f346576e3e5fa49305c9d562ba",
+    "evidence/wrong-binding-corrected/model/Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+    "evidence/wrong-binding-corrected/model/System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8",
+    "evidence/wrong-binding-corrected/native/stdout.log": "9040397777c2831bf32889fd6bbe215989e3e6bb344eb7e013499074e44fa4a8",
+    "evidence/wrong-binding/model/Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+    "evidence/wrong-binding/model/System.sysml": "533d969b194d9d1c2301d0e7811ee7606af5150f08292baaf5c68bf41b8d46b8",
+    "evidence/wrong-binding/native/stdout.log": "bdd3c641d20b2eaaa26850be3be3282e9b1b329f1ef675893337baa504368319",
+    "fixture/ConnectivityProbe.java": "e16641869fc752a42dbd5d682620e991e360fd9c121288c34a329c8627752016",
+    "fixture/architecture/model/Concepts.sysml": "c5e063664b89ff62da69a022b9530695a58e05967140a8dbfa72c0d2849a6e8f",
+    "fixture/architecture/model/System.sysml": "4b515e7d75617fc9d069ba319436db4124e727330b0a37c56e091a50bcbf07a8",
+    "fixture/qualify.py": "b6511596585f7d03d9ff94e2aca5048493710ad85c8a297f990cadd519181db9",
+    "fixture/runtime-pins.json": "713efd327bcad9b8c3ec3e5402ee3adb2e67be72a4ebb9c22d047aac97c9ec77",
+    "qualification/summary.json": "a2ebb89884460451ec84c29dcfd03bcef5f8a3072cc4aa7a2142e759279ce77b"
+  },
+  "qualificationPlatform": "Linux-only",
+  "recordedSuiteReportSHA256": "3af88fc85a640bea9f754641e18f2588ce607e10752fc3020f6f0097865b9bf2",
+  "schema": 1,
+  "scope": "bounded synthetic presentation omission",
+  "selection": "Root and directly owned composite parts; other concerns stay in native evidence",
+  "sourceAndEvidenceUnchanged": true,
+  "status": "passed",
+  "suppliedSuiteReportSHA256": "3af88fc85a640bea9f754641e18f2588ce607e10752fc3020f6f0097865b9bf2",
+  "supportedRelationshipKinds": [
+    "composite-part"
+  ],
+  "svgSHA256": "459d5c85d8e5be79a45ba22345bc29251719a8f8408c25c6ce70e7ba284cca4c",
+  "unsupportedRelationshipKinds": [
+    "FeatureValue:fixed-reference"
+  ],
+  "unsupportedRelationships": {
+    "baseline": [
+      {
+        "relationship": "FeatureValue:fixed-reference",
+        "source": "Fixture::context::station::a::input",
+        "target": "Fixture::context::station::primary"
+      },
+      {
+        "relationship": "FeatureValue:fixed-reference",
+        "source": "Fixture::context::station::a::peer",
+        "target": "Fixture::context::station::b"
+      },
+      {
+        "relationship": "FeatureValue:fixed-reference",
+        "source": "Fixture::context::station::adapter::upstream",
+        "target": "Fixture::context::external"
+      },
+      {
+        "relationship": "FeatureValue:fixed-reference",
+        "source": "Fixture::context::station::b::input",
+        "target": "Fixture::context::station::primary"
+      },
+      {
+        "relationship": "FeatureValue:fixed-reference",
+        "source": "Fixture::context::station::b::peer",
+        "target": "Fixture::context::station::a"
+      },
+      {
+        "relationship": "FeatureValue:fixed-reference",
+        "source": "Fixture::context::station::primary::provider",
+        "target": "Fixture::context::station::adapter"
+      }
+    ],
+    "wrong-binding": [
+      {
+        "relationship": "FeatureValue:fixed-reference",
+        "source": "Fixture::context::station::a::input",
+        "target": "Fixture::context::station::primary"
+      },
+      {
+        "relationship": "FeatureValue:fixed-reference",
+        "source": "Fixture::context::station::a::peer",
+        "target": "Fixture::context::station::b"
+      },
+      {
+        "relationship": "FeatureValue:fixed-reference",
+        "source": "Fixture::context::station::adapter::upstream",
+        "target": "Fixture::context::external"
+      },
+      {
+        "relationship": "FeatureValue:fixed-reference",
+        "source": "Fixture::context::station::b::input",
+        "target": "Fixture::context::station::spare"
+      },
+      {
+        "relationship": "FeatureValue:fixed-reference",
+        "source": "Fixture::context::station::b::peer",
+        "target": "Fixture::context::station::a"
+      },
+      {
+        "relationship": "FeatureValue:fixed-reference",
+        "source": "Fixture::context::station::primary::provider",
+        "target": "Fixture::context::station::adapter"
+      }
+    ]
+  }
+}

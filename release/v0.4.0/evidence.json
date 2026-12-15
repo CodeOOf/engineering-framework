@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "record_id": "FRAMEWORK-v0.4.0-PREPARATION-2026-12-15",
+  "observed_on": "2026-12-15",
+  "repository": "CodeOOf/engineering-framework",
+  "status": "locally_qualified_preparation_unreleased_final_signed_source_pending",
+  "intended_release": "v0.4.0",
+  "current_VERSION": "0.4.0",
+  "released_baseline": {
+    "version": "v0.3.0",
+    "source": "00e8e87bdd2d265d9790e28f9b98ab7fd9d8bdfb",
+    "url": "https://github.com/CodeOOf/engineering-framework/releases/tag/v0.3.0"
+  },
+  "verified_preparation_source": {
+    "record": "source-verification.json",
+    "commit": "9f90df7b4c51b06f682e92e87b12f4093c540ded",
+    "tree": "9b1abe5a1ae72e6be6b9beb973083b4ba19e6393",
+    "signed_push_verified": true,
+    "exact_push_CI": "https://github.com/CodeOOf/engineering-framework/actions/runs/49598433592",
+    "scope": "Original method/native fixture commit only; later release edits are not covered"
+  },
+  "native_qualification": {
+    "record": "../../qualification/connected-model-v0.4.0/summary.json",
+    "sha256": "a2ebb89884460451ec84c29dcfd03bcef5f8a3072cc4aa7a2142e759279ce77b",
+    "result": "passed_12_expected_outcomes",
+    "native_valid_cases": 11,
+    "unexpected_native_findings": 0,
+    "deliberate_native_errors": 2,
+    "source_and_runtime_inputs_unchanged": true,
+    "limits": "Fixture-specific static checking, not whole-library certification or product behavior"
+  },
+  "presentation_independence": {
+    "status": "passed_bounded_synthetic_projection",
+    "record": "../../qualification/connected-model-v0.4.0/projection-summary.json",
+    "sha256": "6718db08f0ee2ecd4fc3c518816b0d1494c90f138cf7df528bead9b324977228",
+    "identical_limited_SVGs": true,
+    "unsupported_bindings_retained": 6,
+    "native_baseline": "passed",
+    "native_wrong_binding": "semantic_refused",
+    "source_and_evidence_unchanged": true,
+    "integrity_tests": 15,
+    "scope": "Synthetic limited projection; no SkyView or general graphical-conformance claim"
+  },
+  "local_preparation_checks": {
+    "status": "passed_working_tree_preparation",
+    "platform": "Linux / AlmaLinux",
+    "scope": "Current code and guidance were checked; this factual evidence update follows those runs. Final signed-source CI remains required.",
+    "foundation": {
+      "result": "passed",
+      "command": "python3 -B tools/check.py --tag v0.4.0",
+      "scope": "Version/tag-name consistency, documentation and metadata only; no tag existence or signature claim"
+    },
+    "regression": {
+      "result": "passed",
+      "tests": 53,
+      "command": "python3 -B -m unittest discover -s tests -p 'test_*.py'"
+    },
+    "standalone": {
+      "result": "passed",
+      "checks": 19,
+      "scope": "Synthetic adoption, behavior, refusal and rollback"
+    },
+    "public_preview": {
+      "result": "passed",
+      "files": 26,
+      "markdown_files": 22,
+      "local_links": 104,
+      "independent_selection_and_bytes_checked": true
+    },
+    "development_exports": {
+      "result": "passed",
+      "label": "v0.4.0-dev",
+      "selected_files": 24,
+      "repeat_archives_identical": true,
+      "exact_manifest_members_and_notices_verified": true,
+      "sha256": "83a8d5817fdbe555a1a813024219294244aa4bd4c4c0923f4c6794a80edb11d4",
+      "GNU_sha256sum_check": "passed",
+      "final_release_assets": false
+    },
+    "retained_report_sha256": "0db3928bafab8244df6840bc5c28389025ad0d5ddf71b57cb471470f367d1c74"
+  },
+  "release_gates": {
+    "final_signed_source_and_exact_CI": "pending",
+    "reviewed_PR_integration_and_CI": "pending",
+    "owner_release_acceptance": "pending",
+    "signed_tag_and_tag_CI": "pending",
+    "final_reproducible_four_assets": "pending",
+    "publication_and_download_hash_verification": "pending"
+  },
+  "distribution": {
+    "guidance_selection": "../../distribution/files.json",
+    "selected_files": 24,
+    "fixture_and_research_in_guidance_bundle": false,
+    "development_label": "v0.4.0-dev",
+    "final_assets": [
+      "engineering-framework-v0.4.0.tar",
+      "manifest.json",
+      "release-evidence.json",
+      "SHA256SUMS"
+    ]
+  },
+  "scope": {
+    "consuming_projects_changed": false,
+    "personal_guidance_changed": false,
+    "shared_services_changed": false,
+    "qualification_platform": "Linux-only",
+    "published_releases_and_prior_evidence_preserved": true
+  },
+  "release_publication_performed": false,
+  "development_assets": {
+    "status": "verified_development_assets_not_release",
+    "source_base": "9f90df7b4c51b06f682e92e87b12f4093c540ded",
+    "source_state": "Uncommitted release preparation; the manifest source is the verified ancestor, not a future commit or final release",
+    "files": [
+      {
+        "name": "SHA256SUMS",
+        "bytes": 271,
+        "sha256": "aa5b58ed09b06c8ed2aea6c9adf588a7da1cced57815076529af9f4514f07d0c"
+      },
+      {
+        "name": "engineering-framework-v0.4.0-dev.tar",
+        "bytes": 122880,
+        "sha256": "83a8d5817fdbe555a1a813024219294244aa4bd4c4c0923f4c6794a80edb11d4"
+      },
+      {
+        "name": "manifest.json",
+        "bytes": 4100,
+        "sha256": "d703c97300c5e4e4723ead50d9974010b208601937c7eff8342badb0dd9e8792"
+      },
+      {
+        "name": "release-evidence.json",
+        "bytes": 1372,
+        "sha256": "67f1514882c57ffbb0c8ea201f630644a875c7499809d76be0079c30d2175cf1"
+      }
+    ]
+  }
+}

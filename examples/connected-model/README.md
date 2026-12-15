@@ -60,6 +60,35 @@ The [v0.4 record](../../docs/releases/v0.4.0.md) owns the current qualification 
 Raw local evidence stays under the chosen ignored `artifacts/` directory; publish only reviewed,
 portable synthetic summaries. The example is source-only and excluded from guidance bundles.
 
+## Check presentation independence
+
+After the native qualification above completes, use that complete retained output directory:
+
+```sh
+python3 -B examples/connected-model/check_projection.py \
+  --native-evidence artifacts/connected-model-run-001 \
+  --output artifacts/connected-model-projection-001
+```
+
+The checker verifies the complete native suite, exact source/runtime pins, reports and case-copy
+hashes. Fresh qualified suites use their own report hashes and are identified separately from the
+recorded historical suite; no owner-held evidence path is required. Native inputs remain unchanged.
+
+The deliberately limited structural picture supports directly owned composite parts and explicitly
+omits six reference-value bindings. The baseline and wrong-binding pictures are identical while
+the native verdicts differ. Unsupported relationships remain in the native sources and evidence;
+picture equality cannot make the wrong binding acceptable. This is a synthetic omission test,
+not qualification of a particular modeling tool or SysML graphical conformance.
+
+The [reviewed result](../../qualification/connected-model-v0.4.0/projection-summary.json) and
+[representative limited SVG](../../qualification/connected-model-v0.4.0/limited-projection.svg)
+retain that boundary. Fifteen integrity regressions reject drift, incomplete suites, unexpected
+findings and unsafe output. Run them with the existing Linux test discovery:
+
+```sh
+python3 -B -m unittest discover -s tests -p 'test_*.py'
+```
+
 ## References
 
 - [Pinned official Pilot API](https://github.com/Systems-Modeling/SysML-v2-Pilot-Implementation/blob/20897e3122f2c2f8b29389745f0caaaeb7c6e21a/org.omg.sysml.interactive/src/org/omg/sysml/interactive/SysMLInteractive.java).
