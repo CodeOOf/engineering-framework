@@ -30,6 +30,8 @@ decisions. Do not invent numeric targets to complete a template.
   selection does not authorize migration of a consumer's architecture or production environment.
 - Prefer established declarative tools and native modules; keep necessary procedural helpers narrow,
   repeatable and explicit about effects. Prepare required tooling and inputs before mutation.
+- Change the authoritative desired state, template or generator and verify its generated consumer
+  path. A patch to one generated copy does not establish a repeatable source change.
 - Keep credentials and sensitive site data outside tracked source. Use scoped authority, controlled
   secrets and representative synthetic inputs for isolated work.
 - Record material platform/tool/component versions, licenses and intended commercial/distribution use.
@@ -38,6 +40,10 @@ decisions. Do not invent numeric targets to complete a template.
 ## Verify through the lifecycle
 
 Use one project-owned entry point locally and in CI. A hosting workflow should invoke that path.
+Follow the [actual caller and update path](../docs/pilots.md#complete-the-implementation-path).
+Distinguish a required dependency from an operational readiness condition or startup order; a
+semantic dependency alone does not define orchestration. Specify the relevant mode, readiness,
+shutdown and recovery contracts before claiming the operating path works.
 Check syntax/static policy, planned changes, isolated convergence and meaningful broken-contract cases
 as applicable; then verify the affected operational path on its declared target.
 

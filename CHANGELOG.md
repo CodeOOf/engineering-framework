@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased follow-up
+
+These additions are developed separately from the signed v0.4.0 candidate and are not part of that
+candidate's release acceptance or assets. See the [follow-up scope](docs/scoped-engineering-guidance.md).
+
+- Distinguish consultation, task-only application and persistent adoption, preserving accepted pins.
+- Report coverage from applicable obligations and inspect untraced changes and accepted retirements.
+- Complete authoritative source/generator, actual caller and affected update/recovery paths.
+- Separate reusable designs from shared runtime/state/failure boundaries and qualify replaceability.
+- Clarify obligation/subject projection, conditional view identity/navigation and modeled configuration checks.
+- Exercise the normal project check before guidance installation in the standalone rehearsal.
+
 ## 0.4.0
 
 **Unreleased: connected system model.** Version metadata is prepared; final signed source,

@@ -8,6 +8,7 @@ or when connected architecture is needed to control implementation. Adopt one us
 - [Plan one increment](#plan-one-increment)
 - [Own the engineering meaning](#own-the-engineering-meaning)
 - [Trace connectivity and change impact](#trace-connectivity-and-change-impact)
+- [Qualify selected configurations](#qualify-selected-configurations)
 - [Native modeling conventions](#native-modeling-conventions)
 - [Connect realization and verification](#connect-realization-and-verification)
 - [Finish the increment](#finish-the-increment)
@@ -84,6 +85,31 @@ Use the [connectivity acceptance checks](../docs/verification.md#verify-model-co
 disconnected selections, unresolved references, unintended duplication and incorrect bindings.
 Package membership, imports or an undirected graph path alone do not prove engineering coherence.
 
+Before moving, retyping, replacing or deleting an element, compare the accepted baseline with the
+actual change and inspect affected uses, scenarios and obligations. Removing a subject and its links
+does not silently retire the accepted behavior. Retain or rebind it, or record an accepted change or
+retirement with impact. Use the [coverage and change review](../docs/verification.md#coverage-and-change-review)
+for lost obligations and new untraced behavior as well as existing trace paths.
+
+## Qualify selected configurations
+
+Apply this section when an accepted claim depends on modeled variability. Identify the reusable
+definition, the selected configuration and each contextual usage/occurrence. Record the owner and
+origin of selected quantities, alternatives and resource assumptions; unknown choices remain open.
+Commissioning and observed operating state are separate from the selected design.
+
+Several counted resources may share a host, power source, storage or other failure domain. Model
+the relevant sharing and qualify any independence claim; multiplicity alone does not establish it.
+Keep the [native configuration bindings](../docs/native-mbse.md#organize-and-reuse-the-native-model)
+with their authoritative owner rather than maintaining a parallel configuration inventory.
+
+For a material reusable-configuration claim, check the accepted baseline, a materially different
+eligible configuration and an invalid boundary. Use pinned native validation and relevant project
+checks, with a supported evaluator where the claim requires execution. Inspect resulting collections,
+bindings and obligations as well as parameter values. Missing required support leaves that claim
+open. These checks do not require every project to be a product line or extend existing fixture/tool
+evidence beyond its recorded scope.
+
 ## Native modeling conventions
 
 For the selected guidance scope, use [native MBSE conventions](../docs/native-mbse.md) to identify the
@@ -105,7 +131,10 @@ or update.
 
 Bind affected contracts to owning implementation repositories, revisions, paths and checks. Follow
 important scenarios directly when no requirement is needed. A shared-contract change reviews every
-known consumer, compatibility boundary and relevant failure/recovery case.
+known consumer, compatibility boundary and relevant failure/recovery case. Use the
+[complete implementation path](../docs/pilots.md#complete-the-implementation-path) to connect the
+owning source/template, actual caller and affected configuration to a representative consumer.
+A semantic dependency alone establishes neither operational readiness nor startup order.
 
 Validate the complete affected native model/imports with the pinned supported native parser and
 review semantics. Missing tooling or unsupported constructs leave that check blocked. Source-byte

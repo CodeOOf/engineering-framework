@@ -1,6 +1,6 @@
 # Common engineering core
 
-Use this core for every adopted project. Add profiles only where their engineering questions apply.
+Use this core for the explicitly selected task or adopted project scope. Add profiles where their questions apply.
 Scale the work to uncertainty, impact and risk; one engineer can hold several named responsibilities.
 
 ## Contents
@@ -37,7 +37,7 @@ tailoring, not a claim of SYSMOD library or standards conformance. See [standard
 | Information | Authoritative owner |
 | --- | --- |
 | Shared method, rules and reusable templates | A released framework revision |
-| Project scope, variation and exceptions | Project adoption record and local governance |
+| Project scope, variation and exceptions | Accepted task/adoption record and local governance |
 | Accepted modeled intent | Native SysML v2 sources for the adopted modeled scope |
 | Existing unmodeled contract | Its current owning specification/schema until a reviewed migration |
 | Selected implementation and operational inputs | Owning code, IaC and versioned configuration; secrets external |
@@ -96,7 +96,13 @@ Git remains the accepted project baseline. A live server, diagram or trace is no
 
 ## Tailoring
 
-Record selected profiles, baseline version/full commit, scope, owners, check entry points and exceptions
-in one project adoption record. An exception states rationale, affected obligations, compensating check,
-owner and review trigger. Keep unadopted scope visible without demanding a repository-wide migration.
-Changes in safety, external obligations, shared contracts or operating context trigger renewed review.
+Choose the [application mode](adoption.md#choose-how-to-use-the-framework) explicitly. Record the
+selected revision, profiles, scope, owners, checks and exceptions in the existing task record or,
+for persistent adoption, the project adoption record. An exception states rationale, affected
+obligations, compensating check, owner and review trigger. Keep unadopted scope visible without
+demanding a repository-wide migration.
+
+Personal preferences and organization/project defaults may guide a selected realization or style.
+Label their scope and exceptions; they do not become universal method requirements or prerequisites
+for other users. Project authority and accepted pins retain precedence. Changes in safety, external
+obligations, shared contracts or operating context trigger renewed review.

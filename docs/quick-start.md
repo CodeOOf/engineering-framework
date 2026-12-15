@@ -1,13 +1,25 @@
 # Start with one project change
 
 Use the CodeOOf method in a repository you own or maintain. Select one observable outcome, preserve
-existing practices and record only the guidance you adopt. This path works by hand without an agent,
-private repository, credentials or running modeling service.
+existing practices and record the guidance applied to the selected scope. This path works by hand
+without an agent, private repository, credentials or running modeling service.
 
 For an isolated rehearsal, use the public source checkout's
 [standalone example](https://github.com/CodeOOf/engineering-framework/tree/main/examples/standalone).
 It uses synthetic file recovery and checks the recovered bytes against the original checksum. Run
 its documented command before adapting that example to a real project.
+
+## Choose the application mode
+
+Use the [application-mode selection](adoption.md#choose-how-to-use-the-framework) to distinguish
+consultation from applying the method to an authorized task. Consultation supports reading/review
+without declaring project adoption. For task-only application, record the exact revision and scope,
+then continue at [design, implement and check](#design-implement-and-check).
+No managed snapshot or personal agent installation is required for those modes.
+
+The setup below is the persistent-adoption path. Choose it when the project authorizes a durable
+snapshot, hash lock and update/rollback record. An existing accepted project pin retains precedence;
+a new task does not upgrade it automatically.
 
 ## Set up the project
 
@@ -70,7 +82,7 @@ installation is required.
    example, state which test file is restored and require a matching checksum. Model the affected scope
    when a native model is its accepted owner; a profile selection does not authorize an unrelated
    architecture migration.
-2. **Validate the adopted design.** For native SysML v2, pin a supported native parser and its libraries,
+2. **Validate the accepted design.** For native SysML v2, pin a supported native parser and its libraries,
    validate the complete affected sources/imports and review meaning. Choose a suitable tool, such as
    [SkyView](https://github.com/Rexus/SkyView), for the project's actual constructs. Parser acceptance,
    view fidelity and executed behavior are separate checks. No optional methodology library becomes

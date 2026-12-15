@@ -1,5 +1,9 @@
 # Framework adoption record
 
+Use this record for persistent adoption. For consultation or task-only application, keep the smaller
+selection in the existing task/decision record using the
+[application-mode guidance](../docs/adoption.md#choose-how-to-use-the-framework).
+
 - Project, authorized slice and intended outcome:
 - Human owner and acceptance date:
 - Framework public repository / release / full source commit:

@@ -9,6 +9,7 @@ and [verification](verification.md); it does not install guidance or authorize a
 
 - [Select an authorized baseline](#select-an-authorized-baseline)
 - [Connect the contract to the check](#connect-the-contract-to-the-check)
+- [Complete the implementation path](#complete-the-implementation-path)
 - [Exercise the change and recovery](#exercise-the-change-and-recovery)
 - [Assess reuse](#assess-reuse)
 
@@ -24,9 +25,12 @@ isolated evaluation. It does not establish owning-checkout adoption or site oper
 that narrower outcome for a release requires an explicit scoped owner decision; retain any
 deferred application and operational obligations separately.
 
-Read the [adoption record](../templates/adoption.md). Select a released framework commit and only
-the profiles needed for the slice. An unreleased candidate trial must be labelled as such; it does
-not replace an accepted pin. Use the existing manual [update and rollback procedure](adoption.md#adopt-update-and-roll-back).
+Choose the [application mode](adoption.md#choose-how-to-use-the-framework). For task-only use,
+record the pin, scope, profiles and check route in the existing task/decision record. For persistent
+adoption, use the [adoption record](../templates/adoption.md) and manual
+[update and rollback procedure](adoption.md#adopt-update-and-roll-back). Select a released commit and
+only the profiles needed for the slice. An explicitly authorized candidate trial is labelled
+unreleased and does not replace an accepted pin.
 
 In that checkout, capture its current source and work state:
 
@@ -35,7 +39,7 @@ git rev-parse HEAD
 git status --short --branch
 ```
 
-Keep the full revision, selected framework files and checks in the project-owned adoption record.
+Keep the full revision, selected guidance and checks in the task record or persistent adoption record.
 Identify uncommitted inputs that the proposal must preserve. If the branch or protected material
 changes after review, refresh the proposal against the new baseline before application.
 
@@ -60,6 +64,28 @@ independently of the implementation, then show that the old or deliberately inco
 is rejected. Correct the implementation and affected consumers, and rerun the same gate. Retain each
 attempt. A green check that never observes the changed contract cannot demonstrate the change.
 
+## Complete the implementation path
+
+Use the actual project workflow. For example, a generated configuration change follows this path:
+
+1. Identify the accepted criterion and its input owner, then the template/generator, generated
+   configuration, normal caller and representative consumer. Keep expected intent independent of output.
+2. Change the owning source and regenerate only its declared output. Exercise the normal caller's
+   validation and configuration binding; an unused helper or test-only substitute is not integration.
+3. Check both first setup and existing-install update when the change affects them, including relevant
+   readiness, refusal and recovery. Dependency existence alone does not establish runtime readiness.
+4. In isolation, patch only a generated copy and confirm the owning regeneration/check route exposes
+   that incomplete source change. Correct the owner and rerun. Hold accepted intent fixed while
+   changing an implementation property, even when generated implementation files still agree; the
+   gate must reject the defect rather than regenerate matching expectations.
+5. Review the final diff for new/untraced implementation and lost obligations. Rebind or explicitly
+   retire affected contracts, repair imports/links/generator inputs and remove confirmed obsolete
+   owned outputs. Preserve authored inputs, unrelated work, state and retained evidence.
+
+This walkthrough defines a project-owned check route, not a supplied generator or installer. An
+explicitly design-only task can finish with its declared design evidence and future checks. Report
+an unavailable integration check as a gap rather than claim that this guide executed it.
+
 ## Exercise the change and recovery
 
 Run the project-owned check from the declared environment. Bind results to the tested sources,
@@ -77,7 +103,7 @@ acceptance against the newest evidence. A rehearsal in this framework is not tha
 
 ## Assess reuse
 
-After the trial, append a short assessment to the project-owned adoption or verification record:
+After the trial, append a short assessment to the task, adoption or verification record:
 
 - Which framework revision, profiles and guidance paths were useful for the accepted slice?
 - Which existing practices were retained, and which extensions or conflicts needed resolution?

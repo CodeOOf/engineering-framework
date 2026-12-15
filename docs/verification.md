@@ -46,6 +46,28 @@ foundation checker does not implement these checks, and no modeling tool gains t
 this guide. Native validation, semantic connectivity, view fidelity and implemented behavior remain
 separate claims.
 
+## Coverage and change review
+
+Establish the applicable obligation set from accepted scenarios, contracts and guardrails before
+collecting execution results. Include the selected subject/configuration and relevant modes. Use
+native identities or the existing contract owner; do not create a second authored requirements model.
+Coverage and execution are separate: an obligation with no bound check is uncovered, even when every
+executed check passes. Retain exclusions, not-applicable scope and accepted retirements with rationale.
+
+Inspect the actual diff and supported entry points alongside known traces. Existing links cannot
+discover new unindexed behavior. Classify new behavior as an intended contract change, missing
+design/trace, implementation defect or explicitly excluded scope; resolve the applicable gaps.
+Before moving, retyping, replacing or deleting an element, inspect affected consumers, scenarios
+and obligations against the accepted baseline. Removing both a subject and its links does not
+silently retire the obligation. Rebind it or obtain an accepted change/retirement with impact and
+the corresponding checks. Authorized retirement remains a valid engineering decision.
+
+When a generated matrix or diagram displays an obligation, retain its owning criterion and actual
+subject/usage. General documentation, rationale, satisfaction assertions and observed results have
+separate roles; see [native projection conventions](native-mbse.md). Qualification should expose
+wrong-subject or wrong-criterion extraction, including a commentary-only change that cannot replace
+the obligation. These are project-owned checks, not capabilities supplied by the foundation checker.
+
 ## Bind evidence
 
 Every mandatory result identifies its criterion, subject, method, attempt, input revision/material
@@ -73,6 +95,7 @@ unsuccessful. Retain failure logs and artifacts as well as successful results. P
 failed, corrected, missing, stale and skipped cases before relying on aggregate pass/fail.
 
 Keep parsing, static consistency, simulation, isolated integration and deployed/site/hardware acceptance
-separate. Linux is the default project execution environment. Test fixtures use synthetic data and no
-production credentials. A local rehearsal does not prove a hosted pipeline; isolated tests do not prove
-recovery, availability, safety or live operation. State those gaps in the acceptance record.
+separate. This repository's checks and qualification run in Linux. Adopting projects declare their
+supported environments within the selected scope. Test fixtures use synthetic data and no production
+credentials. A local rehearsal does not prove a hosted pipeline; isolated tests do not prove recovery,
+availability, safety or live operation. State those gaps in the acceptance record.
