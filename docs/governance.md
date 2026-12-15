@@ -58,6 +58,7 @@ hosted checks, source/tag signature verification and reproducible distribution e
 Historical disclosure clearance is separate from current-tree publication checks.
 Keep any unresolved required decision visible before release approval.
 
-See [v0.3.0 preparation and acceptance](releases/v0.3.0.md),
+See current [v0.4.0 preparation and acceptance](releases/v0.4.0.md), the historical
+[v0.3.0 preparation record](releases/v0.3.0.md),
 [v0.2.0 acceptance and migration](releases/v0.2.0.md) and the historical
 [v0.1.0 record](releases/v0.1.0.md). A framework release does not update consumers.

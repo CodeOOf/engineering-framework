@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "pilotVersion": "0.59.0",
+  "pilotCommit": "20897e3122f2c2f8b29389745f0caaaeb7c6e21a",
+  "formalLanguage": "SysML 2.0 / KerML 1.0",
+  "libraryRelease": "2026-04",
+  "libraryCommit": "9baca5908ca28b53da085de69336fde48420ea8f",
+  "libraryTreeSHA256": "4c98487bb2a30e19b052fa04fa9eecf8ac7295d6e8ec0aeef5ca979f7f3cfe81",
+  "libraryFileCount": 117,
+  "jarSHA256": "2e09b13aec0a5c0d5e32f241bf7633edbe40a526f54add7ee369964ced4e8abb",
+  "artifactKind": "Stock Pilot classes with the existing SkyView dependency repack; no evaluator or library correction",
+  "releaseMetadataSHA256": "f3024c4911d40a3dd06b257062dbf58fd3e4a32d7a5c037079937421d47f520c",
+  "javaSHA256": "c9bd8cd2145e48e5ac49f02938711e2f2f50d864ba6d0e951ca048269b09264b",
+  "javacSHA256": "cc4be48165572c6cd4a43820b4555ed56372d5fd36331b2e6fe8468d802c7a6f",
+  "environment": "AlmaLinux 10, OpenJDK 21; Linux-only qualification",
+  "policy": "Verify existing inputs; no download, global installation or toolchain mutation. A different pin needs separate qualification."
+}
