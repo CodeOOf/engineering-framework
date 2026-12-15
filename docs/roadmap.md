@@ -10,7 +10,8 @@ completion remain GitHub-owned. This plan has no invented due dates.
 - [Release increments](#release-increments)
 - [Public v0.2.0 scope decision](#public-v020-scope-decision)
 - [v0.3.0 scope decisions](#v030-scope-decisions)
-- [Independent follow-up work](#independent-follow-up-work)
+- [v0.4.0 connected-model preparation](#v040-connected-model-preparation)
+- [Bounded outcomes and deferred scope](#bounded-outcomes-and-deferred-scope)
 - [Maintenance](#maintenance)
 
 ## Release increments
@@ -19,7 +20,8 @@ completion remain GitHub-owned. This plan has no invented due dates.
 | --- | --- | --- |
 | Historical | v0.1.0 | Original private foundation; immutable source/tag and release evidence |
 | Released | v0.2.0 | Standalone public MIT framework, native modeling guidance, portable adoption and synthetic update/rollback evidence |
-| Prepared, unreleased | v0.3.0 | Bounded tool and software reuse; accepted infrastructure source-copy tailoring; final source/CI/tag/assets/publication pending |
+| Released | v0.3.0 | Bounded tool and software reuse; accepted infrastructure source-copy tailoring with explicit limits |
+| Preparing, unreleased | v0.4.0 | One coherent semantic model per system, authoritative reuse and meaningful connectivity/impact checks |
 
 ## Public v0.2.0 scope decision
 
@@ -61,19 +63,31 @@ Owning-checkout application is deferred, not equated with the copy's success. Ap
 deployment obligations remain project-owned and uncovered here. The accepted bounded
 [compatibility and maintenance record](releases/v0.3.0-compatibility.md) retains those limits.
 
-The roadmap records these decisions explicitly; it does not close hosted work or publish v0.3.0.
-Final combined-source Linux checks, signed source/integration and exact CI, signed tag, reproducible
-assets, publication approval and downloaded-byte verification remain required.
+The release was [published on 2026-12-12](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.3.0).
+Its immutable preparation record and release assets retain the accepted scope and final evidence;
+later method proposals do not change that baseline.
 
-## Independent follow-up work
+## v0.4.0 connected-model preparation
 
-The [v0.3.0 acceptance record](releases/v0.3.0.md) owns the current preparation gates;
-[release preparation #20](https://github.com/CodeOOf/engineering-framework/issues/20) tracks completion.
-Use the [pilot workflow](pilots.md) for each separately authorized project change. Existing
-v0.2.0 synthetic evidence does not complete these real-project outcomes.
+[EF-017 in the versioned plan](../roadmap/plan.json) owns the connected-model increment under
+Architecture and model contracts. The [v0.4.0 acceptance record](releases/v0.4.0.md) records bounded
+native and presentation-independence qualification, migration limits and remaining release gates.
+`VERSION` is prepared at `0.4.0`; this is not a published release. The verified signed preparation
+commit and its CI cover their exact source only. Final preparation edits require their own signed
+push and exact hosted verification before integration.
+
+The plan remains local release intent; no hosted issue or milestone is claimed for this increment.
+Existing consumer and task pins retain precedence and are unchanged.
+
+## Bounded outcomes and deferred scope
+
+The [v0.3.0 preparation record](releases/v0.3.0.md) and
+[release work #20](https://github.com/CodeOOf/engineering-framework/issues/20) retain that increment's
+history. Use the [pilot workflow](pilots.md) for each separately authorized project change.
+Existing synthetic evidence does not establish a broader real-project outcome.
 
 - [Tool qualification / #7](https://github.com/CodeOOf/engineering-framework/issues/7):
-  owner-accepted bounded reference scope; integrate its source record and verify hosted closeout.
+  owner-accepted bounded reference scope; original strict failures and unsupported execution remain distinct.
 - [Implementation pilot / #9](https://github.com/CodeOOf/engineering-framework/issues/9):
   accepted first implementation of existing intent, task-local guidance and unchanged dependencies; no native contract revision claimed.
 - [Infrastructure pilot / #12](https://github.com/CodeOOf/engineering-framework/issues/12):

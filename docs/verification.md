@@ -15,6 +15,37 @@ For a native model change, validate the full affected model and imports with a s
 parser, then review semantics. Do not substitute text matching, rendered SVGs or partial imports for
 native validation. Record the supported language/libraries/tool versions and unsupported constructs.
 
+## Verify model connectivity
+
+For a selected modeled scope, declare the system root, configuration/usages, complete affected import
+closure and allowed relationship meanings before inspecting results. Record the pinned native tool
+and library identities. Check these obligations against resolved model identities:
+
+| Obligation | Acceptance evidence |
+| --- | --- |
+| Root connectivity | Every selected element has a justified path to the root, retaining each relationship's meaning, direction and contextual usage |
+| Reference resolution | Imports, qualified references, typing, specialization and bindings resolve to the intended owners and targets across the affected closure |
+| Reuse and identity | Reusable definitions have one authoritative owner; independent occurrences and shared-instance references retain their intended distinctions |
+| Dependency and impact coverage | Recursive provider dependencies and incoming affected consumers/checks are covered, with cycles and declared external boundaries explicit |
+| Binding correctness | Selected types, endpoints, subjects and occurrences agree with accepted intent, including bindings that would otherwise resolve and type-check |
+
+Filesystem/package containment, a diagram line, an undirected reachability result or a successful
+import alone is insufficient. Native system composition may contribute to a justified path; unrelated
+package containment cannot replace an engineering relationship. Expected ownership and bindings
+come from accepted intent, not from the generated graph being checked.
+
+Before relying on an automated connectivity gate, exercise a connected positive fixture and
+meaningful disconnected-selection, unresolved-reference, unintended-duplicate and wrong-binding
+controls, followed by corrected results. Keep the orphan and wrong-binding cases natively valid so
+their refusal demonstrates a check beyond parsing. Distinguish intentional separate definitions and
+occurrences from accidental copies. Retain the expected finding and actual outcome for each case.
+
+A bounded manual semantic review may supply evidence where automation is unavailable; declare its
+scope and retained paths explicitly. An unavailable mandatory check remains blocked. The framework
+foundation checker does not implement these checks, and no modeling tool gains them by reference to
+this guide. Native validation, semantic connectivity, view fidelity and implemented behavior remain
+separate claims.
+
 ## Bind evidence
 
 Every mandatory result identifies its criterion, subject, method, attempt, input revision/material

@@ -22,15 +22,19 @@ checks require Python 3.11 or later. A consuming project uses its own implementa
    commit against that release's record and signed tag. Select it explicitly; do not adopt floating
    `main` or `latest`. The published
    [v0.2.0 release](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.2.0) is one
-   historical baseline, at `c0bf20167ed53a7404ebe766f9b7385291d583e9`; that pin does not identify
-   v0.3.0. The current v0.3.0 source remains unreleased until its own acceptance, signed-source,
-   tag and publication checks pass. Bind any candidate rehearsal to its actual reviewed source and
-   file hashes and label its exports `-dev`. Review [rights](../RIGHTS.md) for historical terms.
-3. **Copy the guidance.** In your project, create `.engineering/framework/`. From the reviewed
-   baseline, copy `docs/core.md`, `docs/native-mbse.md`, `docs/standards.md`,
-   `docs/verification.md`, `libraries/sysmod/lock.json` and the selected profile files,
-   preserving their relative paths. Include `LICENSE`, `RIGHTS.md` and
-   `THIRD_PARTY_NOTICES.md`. The library lock is intake information, not an installed dependency.
+   historical baseline, at `c0bf20167ed53a7404ebe766f9b7385291d583e9`. The published
+   [v0.3.0 release](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.3.0) is at
+   `00e8e87bdd2d265d9790e28f9b98ab7fd9d8bdfb`. Proposed guidance on a development branch is not
+   part of either immutable release. Bind candidate rehearsals to their actual reviewed source and
+   file hashes and label exports `-dev`. Review [rights](../RIGHTS.md) for historical terms.
+3. **Copy a browsable reference snapshot.** From the reviewed baseline, copy the complete
+   [guidance bundle selection](../distribution/README.md) under `.engineering/framework/`,
+   preserving relative paths and all license/notices files. If using an archive, copy its selected
+   payload files; keep the archive and `manifest.json` outside the managed snapshot as provenance.
+   Retain linked supporting guides so core, profile and adoption navigation works after copying.
+   Copied profiles, templates and adapter sources are references: the record selects the active
+   profiles, and step 5 handles optional project integration. The library lock is intake
+   information, not an installed dependency.
 4. **Record the scope.** Create `docs/framework-adoption.md` from the
    [adoption template](../templates/adoption.md). Fill in owner, scope, source tag/full commit,
    selected paths, license/notices and the project's local and CI checks. Keep project extensions
@@ -81,10 +85,12 @@ installation is required.
 For a real adoption pilot, follow [the project-owned trial](pilots.md) and record compatibility,
 remaining limits and actual maintenance effort with its accepted evidence.
 
-For a modeled project, keep native sources under `architecture/models/` and derived views under
-`architecture/generated/`, organized by the owning system/subsystem. Preserve existing source
-organization until a bounded migration is authorized. The framework supplies method and review
-criteria; the project's validators and checks supply evidence.
+For a new single-system model, prefer native sources under `architecture/model/` and derived views
+under `architecture/generated/`, organized by owning system/subsystem. Follow the
+[native reuse conventions](native-mbse.md#organize-and-reuse-the-native-model) and
+[connectivity checks](verification.md#verify-model-connectivity). Preserve existing source organization
+until a bounded migration is authorized. The framework supplies method and review criteria;
+the project's validators and checks supply evidence.
 
 ## Update or roll back
 

@@ -7,6 +7,7 @@ Scale the work to uncertainty, impact and risk; one engineer can hold several na
 
 - [Engineering loop](#engineering-loop)
 - [Ownership](#ownership)
+- [One system, one connected model](#one-system-one-connected-model)
 - [Architecture and transformations](#architecture-and-transformations)
 - [Tailoring](#tailoring)
 
@@ -50,16 +51,35 @@ one home. Do not duplicate model semantics in hand-authored JSON, tables or draw
 bindings and observations have separate supporting roles. Preserve established consumer organization
 until a bounded migration is authorized.
 
+## One system, one connected model
+
+For an adopted modeled scope, describe each system of interest through one coherent semantic model,
+organized into packages, source files and purpose-specific views. These subdivisions do not create independent copies of
+the system. Before introducing an element, discover existing definitions, occurrences, dependencies,
+providers and consumers across the affected scope. Define reusable concepts once under their
+authoritative owner and reuse them through native relationships.
+
+Connect selected elements to the declared system root through meaningful engineering relationships.
+Transitive paths are sufficient; add a direct relationship only when it expresses an independently
+justified fact. Preserve relationship meaning, direction and contextual identity. Follow dependencies
+through their providers and assess change impact through all affected consumers. The
+[systems profile](../profiles/systems.md#trace-connectivity-and-change-impact) defines the scoped review.
+
+This is a framework method rule, not a claim that the modeling language mandates one root. It does
+not merge independent systems or require every optional library element to belong to the selected
+design. Tool presentation capabilities cannot determine which semantic relationships must exist.
+
 ## Architecture and transformations
 
 Start with the overall system and descend by subsystem ownership. Separate logical responsibilities
 and interfaces from the selected solution and its deployment/assembly. Use concept-first names and
 stable identities; products appear where an actual realization choice matters.
 
-For a modeled scope, author native `.sysml` under `architecture/models/` and derive portable SVGs and
-Markdown matrices under `architecture/generated/`, mirroring ownership. Put only native sources in
-model folders; keep tooling and evidence outside the browsing tree. The architecture root supplies
-the entry point. Choose each view for one engineering question and connect views through shared IDs.
+For a new single-system source tree, prefer `architecture/model/`; preserve an established layout
+until a migration and its consumers are explicitly reviewed. Keep native `.sysml` sources organized
+by ownership and derive portable SVGs and Markdown matrices under `architecture/generated/`.
+The [native conventions](native-mbse.md#organize-and-reuse-the-native-model) own layout and reuse
+details. The architecture root supplies the entry point; views share resolved model identities.
 
 Before a model-to-code/IaC or graphical-to-Git transformation, declare source and output ownership,
 supported constructs, pinned tools, conflict detection and protected project inputs. Reconcile proposals

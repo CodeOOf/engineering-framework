@@ -7,6 +7,7 @@ or when connected architecture is needed to control implementation. Adopt one us
 
 - [Plan one increment](#plan-one-increment)
 - [Own the engineering meaning](#own-the-engineering-meaning)
+- [Trace connectivity and change impact](#trace-connectivity-and-change-impact)
 - [Native modeling conventions](#native-modeling-conventions)
 - [Connect realization and verification](#connect-realization-and-verification)
 - [Finish the increment](#finish-the-increment)
@@ -26,8 +27,9 @@ Scale reviews and evidence to consequence. No fixed diagram inventory or whole-s
 
 - For an adopted modeled scope, native SysML v2/KerML owns definitions, usages, behavior, obligations,
   interfaces, allocations and verification intent. Stable identities connect these across views.
-- Organize `architecture/models/` by system/subsystem ownership, normally 1–5 native `.sysml` files
-  per owner. Keep its explanations native. The architecture root provides the reader entry point.
+- Organize native sources by system/subsystem ownership using the
+  [native layout conventions](../docs/native-mbse.md#organize-and-reuse-the-native-model).
+  Keep explanations native; the architecture root provides the reader entry point.
 - Generate portable SVG views and Markdown matrices under `architecture/generated/`, mirroring ownership.
   Select exports for a reader need, including the System Overall; do not export every available activity
   or scope automatically. Keep tooling, layout and observed evidence outside the semantic source tree.
@@ -57,6 +59,30 @@ Qualification limited to the bounded sequential presentation in [SkyView #113](h
 does not establish advanced control-flow support. Qualify additional constructs separately, following
 [behavioural modelling #95](https://github.com/Rexus/SkyView/issues/95). Rendering a flow does not verify
 its behavior; native validation and product verification retain their separate evidence gates.
+
+## Trace connectivity and change impact
+
+Declare the native system root, selected configuration/usages and engineering question. For every
+selected element, establish a transitive path to that root through relationships whose engineering
+meaning justifies the connection. Preserve the direction of each relationship when inspecting
+incoming uses; traversal does not create an inverse relationship. Direct root links are required
+only for separate engineering facts, not to flatten an already connected design.
+
+Follow required inputs through their providers and those providers' dependencies, recursively.
+Review incoming uses through all affected consumers, verification cases and relevant lifecycle modes.
+A shared provider retains one owner even when it serves several branches. Review each contextual
+usage and binding; inspecting a reusable type once does not establish every occurrence's correctness.
+Handle cycles explicitly so repeated traversal neither loops nor hides a dependency.
+
+External participants and reusable library definitions connect through their actual usages, types
+and boundary contracts. Do not make them internal system parts merely to obtain reachability.
+Stop recursive inspection at a declared, qualified external boundary with its assumptions and
+remaining obligations recorded. Keep unselected alternatives separate from the selected design.
+Do not invent a dependency solely to connect an element.
+
+Use the [connectivity acceptance checks](../docs/verification.md#verify-model-connectivity) to expose
+disconnected selections, unresolved references, unintended duplication and incorrect bindings.
+Package membership, imports or an undirected graph path alone do not prove engineering coherence.
 
 ## Native modeling conventions
 

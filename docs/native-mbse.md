@@ -8,6 +8,7 @@ does not migrate consumers or establish that a methodology library or modeling t
 ## Contents
 
 - [Start with the system and its boundary](#start-with-the-system-and-its-boundary)
+- [Organize and reuse the native model](#organize-and-reuse-the-native-model)
 - [Classify participants and bind their roles](#classify-participants-and-bind-their-roles)
 - [Connect stakeholders, needs and use cases](#connect-stakeholders-needs-and-use-cases)
 - [Select views for engineering questions](#select-views-for-engineering-questions)
@@ -41,6 +42,38 @@ Choose composition or reference according to ownership and occurrence meaning. D
 `ref part` for every external participant: an external participant can be a part of a context while
 remaining external to its system of interest. Conversely, referencing a part does not explain its
 engineering role without its type, subject and relationships.
+
+## Organize and reuse the native model
+
+Use one coherent semantic model for the system of interest. Packages, files and focused views divide
+responsibilities and questions; their count and names do not establish separate system boundaries.
+Prefer `architecture/model/` for the native source tree of a new single-system layout. Existing
+roots such as `architecture/models/` remain valid until an explicitly authorized migration repairs
+their imports, tool inputs, views, checks and documentation. No directory rename is implied by adoption.
+
+Keep only native `.sysml` sources in the model tree, normally 1–5 coherent files per owning scope.
+Use native documentation for intent. The architecture root supplies the README entry point;
+portable SVGs and generated matrices live under `architecture/generated/`, mirroring ownership.
+Tool configuration, presentation layout and observed evidence have separate owners outside the
+native source tree. These are framework repository conventions, not SysML language requirements.
+
+Before adding an element, search existing owners, inherited members and relationships across files.
+Reuse resolved model elements according to their meaning:
+
+| Need | Native mechanism and review |
+| --- | --- |
+| Refer to an existing declaration | Import its owning names or use a qualified reference; verify the resolved identity |
+| Describe independent occurrences of one concept | Type usages with the authoritative reusable definition; keep occurrence identities distinct |
+| Refer to the same actual occurrence | Bind the appropriately typed reference to that occurrence; type equality alone does not establish identity |
+| Refine a concept or inherited feature | Use applicable specialization or redefinition and review inherited obligations and local differences |
+| Connect responsibilities or boundary interactions | Reuse the appropriate typed relationships, subjects and endpoints; preserve their direction and context |
+
+An import establishes name visibility, not an engineering trace. Similar names do not prove duplicate
+definitions, and multiple usages of one definition are expected. Do not redeclare inherited members
+for display, copy a shared definition into each package, or merge distinct occurrences just because
+they share a type. Apply the [systems connectivity review](../profiles/systems.md#trace-connectivity-and-change-impact)
+to the resolved identities; select those same identities in views even when a tool cannot display
+every relevant relationship.
 
 ## Classify participants and bind their roles
 
@@ -174,6 +207,8 @@ For humans and agents, use these questions at the selected scope:
 - Is the system of interest explicit, with internal ownership separated from external interaction?
 - Are participant types, actor/stakeholder roles, methodology tags and presentation distinguishable?
 - Do use cases and views reuse the correct subject and participant identities and typed relationships?
+- Do selected elements have meaningful paths to the system root, with provider and consumer impacts reviewed?
+- Are reused definitions, independent occurrences and shared-instance bindings distinguished without duplication?
 - Does the selected view set explain the whole-system context and the affected detailed question?
 - Are library/tool pins, complete native validation, semantic review and presentation results current?
 - Are unsupported constructs, missing checks, failed attempts and unadopted scope visible?
