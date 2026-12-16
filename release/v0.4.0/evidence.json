@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "record_id": "FRAMEWORK-v0.4.0-PREPARATION-2026-12-15",
-  "observed_on": "2026-12-15",
+  "observed_on": "2026-12-16",
   "repository": "CodeOOf/engineering-framework",
-  "status": "locally_qualified_preparation_unreleased_final_signed_source_pending",
+  "status": "verified_integrated_guidance_unreleased_current_record_handoff_pending",
   "intended_release": "v0.4.0",
   "current_VERSION": "0.4.0",
   "released_baseline": {
@@ -13,11 +13,11 @@
   },
   "verified_preparation_source": {
     "record": "source-verification.json",
-    "commit": "9f90df7b4c51b06f682e92e87b12f4093c540ded",
-    "tree": "9b1abe5a1ae72e6be6b9beb973083b4ba19e6393",
-    "signed_push_verified": true,
-    "exact_push_CI": "https://github.com/CodeOOf/engineering-framework/actions/runs/49598433592",
-    "scope": "Original method/native fixture commit only; later release edits are not covered"
+    "commit": "11ce00a1d8e495ec3b066d011b22bb13a1e81086",
+    "tree": "d3eb94ab3a3ce5415c0824bd1a823c2a8c2fd0da",
+    "signed_integration_verified": true,
+    "exact_post_merge_CI": "https://github.com/CodeOOf/engineering-framework/actions/runs/49739674051",
+    "scope": "Clean integrated guidance through PRs #24 and #25 only; the current release-record overlay still needs its own signed source, exact CI and reviewed integration."
   },
   "native_qualification": {
     "record": "../../qualification/connected-model-v0.4.0/summary.json",
@@ -42,6 +42,153 @@
     "scope": "Synthetic limited projection; no SkyView or general graphical-conformance claim"
   },
   "local_preparation_checks": {
+    "status": "passed_working_tree_record_overlay",
+    "platform": "Linux / AlmaLinux",
+    "base_commit": "11ce00a1d8e495ec3b066d011b22bb13a1e81086",
+    "scope": "The suite checked this release-record overlay and unchanged guidance payloads. This factual result summary follows the retained runs; final foundation consistency is checked again before handoff. No future signed source or hosted CI is claimed.",
+    "foundation": {
+      "result": "passed",
+      "command": "python3 -B tools/check.py --tag v0.4.0",
+      "markdown_files": 50,
+      "local_links": 327,
+      "json_files": 32,
+      "work_items": 17,
+      "export_files": 24,
+      "scope": "Version/tag-name consistency, documentation and metadata only; no tag existence or signature claim."
+    },
+    "regression": {
+      "result": "passed",
+      "tests": 55,
+      "command": "python3 -B -m unittest discover -s tests -p 'test_*.py'"
+    },
+    "standalone": {
+      "result": "passed",
+      "checks": 19,
+      "scope": "Synthetic adoption, behavior, refusal and rollback."
+    },
+    "public_preview": {
+      "result": "passed",
+      "files": 26,
+      "selection_and_bytes_verified": true,
+      "markdown_files": 22,
+      "local_links": 109
+    },
+    "development_exports": {
+      "result": "passed",
+      "label": "v0.4.0-record-refresh-dev",
+      "selected_files": 24,
+      "repeat_archives_identical": true,
+      "manifest_members_hashes_bytes_and_notices_verified": true,
+      "archive_sha256": "baa86ec7d193aeefc77a350425fc5e7635d29e905f447941a31fc84e31787a62",
+      "manifest_sha256": "cf681e20eb3ee6dbff55458305b5e5fef760855b2e4ff14d05c4400f1bfb6412",
+      "final_release_assets": false,
+      "scope": "Guidance payloads on integrated base; record-only overlay is outside the distribution allowlist.",
+      "source_commit": "11ce00a1d8e495ec3b066d011b22bb13a1e81086"
+    },
+    "retained_report_sha256": "5c52e9ab36c6c5c560db2e5b65834a8176f39ad8c2f0e231c993f4ee50543fba",
+    "final_foundation_after_result_summary": {
+      "result": "passed",
+      "command": "python3 -B tools/check.py --tag v0.4.0",
+      "markdown_files": 50,
+      "local_links": 328,
+      "json_files": 32,
+      "work_items": 17,
+      "export_files": 24,
+      "scope": "Foundation-only rerun after adding the factual result summary; the full suite's earlier counts remain separate."
+    }
+  },
+  "release_gates": {
+    "verified_integrated_guidance_source_and_exact_CI": "passed_PR24_and_PR25",
+    "reviewed_PR_integration_and_CI": "passed_for_identified_guidance_integrations",
+    "final_signed_source_and_exact_CI": "pending_current_release_record_signed_commit_push_and_integration",
+    "owner_release_acceptance": "pending",
+    "signed_tag_and_tag_CI": "pending",
+    "final_reproducible_four_assets": "pending",
+    "publication_and_download_hash_verification": "pending"
+  },
+  "distribution": {
+    "guidance_selection": "../../distribution/files.json",
+    "selected_files": 24,
+    "fixture_and_research_in_guidance_bundle": false,
+    "development_label": "v0.4.0-dev",
+    "final_assets": [
+      "engineering-framework-v0.4.0.tar",
+      "manifest.json",
+      "release-evidence.json",
+      "SHA256SUMS"
+    ],
+    "final_assets_status": "Not rebuilt by this record refresh; rebuild all four from the accepted clean final source after record integration."
+  },
+  "scope": {
+    "consuming_projects_changed": false,
+    "personal_guidance_changed": false,
+    "shared_services_changed": false,
+    "qualification_platform": "Linux-only",
+    "published_releases_and_prior_evidence_preserved": true
+  },
+  "release_publication_performed": false,
+  "development_assets": {
+    "status": "verified_development_assets_not_release",
+    "source_base": "9f90df7b4c51b06f682e92e87b12f4093c540ded",
+    "source_state": "Uncommitted release preparation; the manifest source is the verified ancestor, not a future commit or final release",
+    "files": [
+      {
+        "name": "SHA256SUMS",
+        "bytes": 271,
+        "sha256": "aa5b58ed09b06c8ed2aea6c9adf588a7da1cced57815076529af9f4514f07d0c"
+      },
+      {
+        "name": "engineering-framework-v0.4.0-dev.tar",
+        "bytes": 122880,
+        "sha256": "83a8d5817fdbe555a1a813024219294244aa4bd4c4c0923f4c6794a80edb11d4"
+      },
+      {
+        "name": "manifest.json",
+        "bytes": 4100,
+        "sha256": "d703c97300c5e4e4723ead50d9974010b208601937c7eff8342badb0dd9e8792"
+      },
+      {
+        "name": "release-evidence.json",
+        "bytes": 1372,
+        "sha256": "67f1514882c57ffbb0c8ea201f630644a875c7499809d76be0079c30d2175cf1"
+      }
+    ],
+    "current_guidance_coverage": false,
+    "scope": "Historical v0.4.0-dev rehearsal on the original preparation overlay. Its exact bytes/hashes are preserved; they do not cover the integrated first-use or ownership/V&V updates and are not final release assets."
+  },
+  "historical_verified_preparation_source": {
+    "record": "source-verification.json",
+    "commit": "9f90df7b4c51b06f682e92e87b12f4093c540ded",
+    "tree": "9b1abe5a1ae72e6be6b9beb973083b4ba19e6393",
+    "signed_push_verified": true,
+    "exact_push_CI": "https://github.com/CodeOOf/engineering-framework/actions/runs/49598433592",
+    "scope": "Original method/native fixture commit only; later release edits are not covered"
+  },
+  "guidance_integrations": [
+    {
+      "pull_request": 24,
+      "url": "https://github.com/CodeOOf/engineering-framework/pull/24",
+      "head_commit": "7cb1e5295ef98a0f0732833eb264f70446cde57c",
+      "merge_commit": "d797c59211e65e783902edbb4a6edec9f4f58854",
+      "tree": "ea76f28b8fcb23d14585a12603c7e49b1f212663",
+      "signature_verified": true,
+      "exact_post_merge_CI": "https://github.com/CodeOOf/engineering-framework/actions/runs/49649069740",
+      "result": "passed",
+      "scope": "Connected-model method/native fixture and corrected complete-reference first-use path"
+    },
+    {
+      "pull_request": 25,
+      "url": "https://github.com/CodeOOf/engineering-framework/pull/25",
+      "head_commit": "e7d6f5ee41dbeeb04284c36f8d9a9661070cba56",
+      "merge_commit": "11ce00a1d8e495ec3b066d011b22bb13a1e81086",
+      "tree": "d3eb94ab3a3ce5415c0824bd1a823c2a8c2fd0da",
+      "signature_verified": true,
+      "exact_post_merge_CI": "https://github.com/CodeOOf/engineering-framework/actions/runs/49739674051",
+      "result": "passed",
+      "scope": "Native source ownership and joint lifecycle verification/validation guidance and reusable record"
+    }
+  ],
+  "historical_local_preparation_checks": {
     "status": "passed_working_tree_preparation",
     "platform": "Linux / AlmaLinux",
     "scope": "Current code and guidance were checked; this factual evidence update follows those runs. Final signed-source CI remains required.",
@@ -79,59 +226,41 @@
     },
     "retained_report_sha256": "0db3928bafab8244df6840bc5c28389025ad0d5ddf71b57cb471470f367d1c74"
   },
-  "release_gates": {
-    "final_signed_source_and_exact_CI": "pending",
-    "reviewed_PR_integration_and_CI": "pending",
-    "owner_release_acceptance": "pending",
-    "signed_tag_and_tag_CI": "pending",
-    "final_reproducible_four_assets": "pending",
-    "publication_and_download_hash_verification": "pending"
-  },
-  "distribution": {
-    "guidance_selection": "../../distribution/files.json",
-    "selected_files": 24,
-    "fixture_and_research_in_guidance_bundle": false,
-    "development_label": "v0.4.0-dev",
-    "final_assets": [
-      "engineering-framework-v0.4.0.tar",
-      "manifest.json",
-      "release-evidence.json",
-      "SHA256SUMS"
-    ]
-  },
-  "scope": {
-    "consuming_projects_changed": false,
-    "personal_guidance_changed": false,
-    "shared_services_changed": false,
-    "qualification_platform": "Linux-only",
-    "published_releases_and_prior_evidence_preserved": true
-  },
-  "release_publication_performed": false,
-  "development_assets": {
-    "status": "verified_development_assets_not_release",
-    "source_base": "9f90df7b4c51b06f682e92e87b12f4093c540ded",
-    "source_state": "Uncommitted release preparation; the manifest source is the verified ancestor, not a future commit or final release",
+  "current_record_overlay": {
+    "branch": "codex/v0.4-release-evidence",
+    "base_commit": "11ce00a1d8e495ec3b066d011b22bb13a1e81086",
     "files": [
-      {
-        "name": "SHA256SUMS",
-        "bytes": 271,
-        "sha256": "aa5b58ed09b06c8ed2aea6c9adf588a7da1cced57815076529af9f4514f07d0c"
-      },
-      {
-        "name": "engineering-framework-v0.4.0-dev.tar",
-        "bytes": 122880,
-        "sha256": "83a8d5817fdbe555a1a813024219294244aa4bd4c4c0923f4c6794a80edb11d4"
-      },
-      {
-        "name": "manifest.json",
-        "bytes": 4100,
-        "sha256": "d703c97300c5e4e4723ead50d9974010b208601937c7eff8342badb0dd9e8792"
-      },
-      {
-        "name": "release-evidence.json",
-        "bytes": 1372,
-        "sha256": "67f1514882c57ffbb0c8ea201f630644a875c7499809d76be0079c30d2175cf1"
-      }
-    ]
+      "CHANGELOG.md",
+      "docs/releases/v0.4.0.md",
+      "release/v0.4.0/source-verification.json",
+      "release/v0.4.0/evidence.json",
+      "release/v0.4.0/notes.md"
+    ],
+    "signed_commit_and_exact_CI": "pending",
+    "reviewed_integration": "pending",
+    "final_asset_rebuild_required": true
+  },
+  "preserved_scope": {
+    "original_signed_candidate": {
+      "branch": "codex/v0.4-connected-model",
+      "commit": "09f82c490f8ec62e4ab1d2ed473bfe8ab837e612",
+      "unchanged": true
+    },
+    "separate_PR22": {
+      "head_commit": "23a0145eb05c3947db23d4ad05eee82b1d1815e9",
+      "base_branch": "codex/v0.4-connected-model",
+      "included": false,
+      "unchanged": true
+    },
+    "native_qualification_reuse": {
+      "comparison_source": "09f82c490f8ec62e4ab1d2ed473bfe8ab837e612",
+      "comparison_target": "11ce00a1d8e495ec3b066d011b22bb13a1e81086",
+      "paths": [
+        "examples/connected-model/",
+        "qualification/connected-model-v0.4.0/"
+      ],
+      "git_diff_exit": 0,
+      "scope": "All native fixtures, runtime pins and retained qualification/projection files are byte-unchanged; no native gate was rerun for these documentation-only integrations."
+    }
   }
 }

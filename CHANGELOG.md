@@ -2,8 +2,11 @@
 
 ## 0.4.0
 
-**Unreleased: connected system model.** Version metadata is prepared; final signed source,
-integration/CI, owner release acceptance, signed tag and published assets remain pending.
+**Unreleased: connected system model.** Signed guidance integration and Linux CI are verified through
+[PR #24](https://github.com/CodeOOf/engineering-framework/pull/24) and
+[PR #25](https://github.com/CodeOOf/engineering-framework/pull/25). The current release-record update
+still needs its signed source/CI and integration; final assets, owner release acceptance, signed tag
+and publication remain pending.
 
 ### Added
 
@@ -11,6 +14,13 @@ integration/CI, owner release acceptance, signed tag and published assets remain
   transitive root paths, recursive provider/consumer review and explicit connectivity acceptance.
 - Prefer `architecture/model/` for new single-system layouts while preserving existing layouts and
   consumer pins. No consumer migration, general-purpose connectivity checker or tool upgrade is included.
+- Organize native sources by system/subsystem ownership, preferring six applicable peer concerns;
+  combine small concerns, narrow child folders by responsibility and avoid empty placeholders or hard counts.
+- Plan verification and validation together throughout the lifecycle, verifying specified requirements
+  and validating stakeholder needs in the intended environment. Shared scenarios/evidence retain distinct
+  objectives, acceptance criteria, traceability and conclusions; the default cases file holds both purposes.
+- Retain the complete browsable guidance payload in manual snapshots, with regression checks for actual
+  linked guides and explicit separation of reference copies from activated profiles/agent integration.
 - Add a source-only synthetic native fixture with a 12-case Linux qualification, exact semantic/native
   refusal controls, corrected reruns, layout compatibility and a third-consumer configuration. Six
   runner regressions cover interruption, timeout, traversal and unrelated-finding refusal.
