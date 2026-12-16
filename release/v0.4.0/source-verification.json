@@ -1,84 +1,250 @@
 {
   "schema": 1,
-  "observed_on": "2026-12-15",
+  "observed_on": "2026-12-16",
   "repository": "CodeOOf/engineering-framework",
   "visibility": "public",
-  "status": "verified_signed_pushed_native_preparation_not_release",
-  "branch": "codex/v0.4-connected-model",
-  "commit": "9f90df7b4c51b06f682e92e87b12f4093c540ded",
-  "tree": "9b1abe5a1ae72e6be6b9beb973083b4ba19e6393",
-  "commit_url": "https://github.com/CodeOOf/engineering-framework/commit/9f90df7b4c51b06f682e92e87b12f4093c540ded",
-  "reviewed_handoff_tree_matches": true,
+  "status": "verified_signed_integrated_guidance_unreleased_record_overlay_pending",
+  "branch": "main",
+  "commit": "11ce00a1d8e495ec3b066d011b22bb13a1e81086",
+  "tree": "d3eb94ab3a3ce5415c0824bd1a823c2a8c2fd0da",
+  "commit_url": "https://github.com/CodeOOf/engineering-framework/commit/11ce00a1d8e495ec3b066d011b22bb13a1e81086",
+  "matches_reviewed_PR_head_tree": true,
   "GitHub_signature": {
     "verified": true,
     "reason": "valid",
-    "verified_at": "2026-12-15T17:08:18Z"
-  },
-  "local_OpenPGP": {
-    "exit": 0,
-    "result": "Good signature with the existing configured verifier",
-    "fingerprint": "06F3E2572518F16E23481927AFC7CBB63E06B5AA"
+    "verified_at": "2026-12-16T06:59:43Z",
+    "committer": "GitHub"
   },
   "CI": {
     "event": "push",
-    "run": 49598433592,
-    "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/49598433592",
-    "head_sha": "9f90df7b4c51b06f682e92e87b12f4093c540ded",
+    "run": 49739674051,
+    "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/49739674051",
+    "head_sha": "11ce00a1d8e495ec3b066d011b22bb13a1e81086",
     "status": "completed",
     "conclusion": "success",
-    "attempt": 1,
+    "platform": "ubuntu-24.04",
+    "regression_tests": 55,
+    "standalone_checks": 19,
+    "foundation_local_links": 322,
+    "public_preview": {
+      "files": 26,
+      "markdown_files": 22,
+      "local_links": 109
+    },
     "jobs": [
       {
-        "id": 152734730510,
+        "id": 153225131367,
         "name": "foundation",
         "status": "completed",
         "conclusion": "success",
-        "steps": [
-          {
-            "name": "Set up job",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "name": "Check out source",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "name": "Verify foundation",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "name": "Verify export tools",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "name": "Rehearse standalone adoption and rollback",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "name": "Review public preview links",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "name": "Post Check out source",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "name": "Complete job",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ]
+        "all_steps_successful": true
       }
     ]
   },
-  "scope": "Verifies the identified native-method/fixture preparation commit only. Subsequent release version, projection and evidence edits are not covered by this signature or CI.",
+  "integrations": [
+    {
+      "pull_request": 24,
+      "url": "https://github.com/CodeOOf/engineering-framework/pull/24",
+      "merged_at": "2026-12-15T21:14:41Z",
+      "merge_method": "GitHub signed squash",
+      "head_commit": "7cb1e5295ef98a0f0732833eb264f70446cde57c",
+      "merge_commit": "d797c59211e65e783902edbb4a6edec9f4f58854",
+      "tree": "ea76f28b8fcb23d14585a12603c7e49b1f212663",
+      "parents": [
+        "00e8e87bdd2d265d9790e28f9b98ab7fd9d8bdfb"
+      ],
+      "signature": {
+        "verified": true,
+        "reason": "valid",
+        "verified_at": "2026-12-15T21:14:40Z",
+        "committer": "GitHub"
+      },
+      "CI": {
+        "event": "push",
+        "run": 49649069740,
+        "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/49649069740",
+        "head_sha": "d797c59211e65e783902edbb4a6edec9f4f58854",
+        "status": "completed",
+        "conclusion": "success",
+        "platform": "ubuntu-24.04",
+        "regression_tests": 55,
+        "standalone_checks": 19,
+        "foundation_local_links": 318,
+        "public_preview": {
+          "files": 26,
+          "markdown_files": 22,
+          "local_links": 105
+        },
+        "jobs": [
+          {
+            "id": 152916529398,
+            "name": "foundation",
+            "status": "completed",
+            "conclusion": "success",
+            "all_steps_successful": true
+          }
+        ]
+      },
+      "scope": "Connected-model method/native fixture and corrected complete-reference first-use path"
+    },
+    {
+      "pull_request": 25,
+      "url": "https://github.com/CodeOOf/engineering-framework/pull/25",
+      "merged_at": "2026-12-16T06:59:43Z",
+      "merge_method": "GitHub signed squash",
+      "head_commit": "e7d6f5ee41dbeeb04284c36f8d9a9661070cba56",
+      "merge_commit": "11ce00a1d8e495ec3b066d011b22bb13a1e81086",
+      "tree": "d3eb94ab3a3ce5415c0824bd1a823c2a8c2fd0da",
+      "parents": [
+        "d797c59211e65e783902edbb4a6edec9f4f58854"
+      ],
+      "signature": {
+        "verified": true,
+        "reason": "valid",
+        "verified_at": "2026-12-16T06:59:43Z",
+        "committer": "GitHub"
+      },
+      "CI": {
+        "event": "push",
+        "run": 49739674051,
+        "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/49739674051",
+        "head_sha": "11ce00a1d8e495ec3b066d011b22bb13a1e81086",
+        "status": "completed",
+        "conclusion": "success",
+        "platform": "ubuntu-24.04",
+        "regression_tests": 55,
+        "standalone_checks": 19,
+        "foundation_local_links": 322,
+        "public_preview": {
+          "files": 26,
+          "markdown_files": 22,
+          "local_links": 109
+        },
+        "jobs": [
+          {
+            "id": 153225131367,
+            "name": "foundation",
+            "status": "completed",
+            "conclusion": "success",
+            "all_steps_successful": true
+          }
+        ]
+      },
+      "scope": "Native source ownership and joint lifecycle verification/validation guidance and reusable record"
+    }
+  ],
+  "historical_native_preparation": {
+    "schema": 1,
+    "observed_on": "2026-12-15",
+    "repository": "CodeOOf/engineering-framework",
+    "visibility": "public",
+    "status": "verified_signed_pushed_native_preparation_not_release",
+    "branch": "codex/v0.4-connected-model",
+    "commit": "9f90df7b4c51b06f682e92e87b12f4093c540ded",
+    "tree": "9b1abe5a1ae72e6be6b9beb973083b4ba19e6393",
+    "commit_url": "https://github.com/CodeOOf/engineering-framework/commit/9f90df7b4c51b06f682e92e87b12f4093c540ded",
+    "reviewed_handoff_tree_matches": true,
+    "GitHub_signature": {
+      "verified": true,
+      "reason": "valid",
+      "verified_at": "2026-12-15T17:08:18Z"
+    },
+    "local_OpenPGP": {
+      "exit": 0,
+      "result": "Good signature with the existing configured verifier",
+      "fingerprint": "06F3E2572518F16E23481927AFC7CBB63E06B5AA"
+    },
+    "CI": {
+      "event": "push",
+      "run": 49598433592,
+      "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/49598433592",
+      "head_sha": "9f90df7b4c51b06f682e92e87b12f4093c540ded",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1,
+      "jobs": [
+        {
+          "id": 152734730510,
+          "name": "foundation",
+          "status": "completed",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Check out source",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify foundation",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify export tools",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Rehearse standalone adoption and rollback",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Review public preview links",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Check out source",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    "scope": "Verifies the identified native-method/fixture preparation commit only. Subsequent release version, projection and evidence edits are not covered by this signature or CI.",
+    "qualification_platform": "Linux-only",
+    "consumers_changed": false,
+    "release_created": false
+  },
+  "preserved_original_candidate": {
+    "branch": "codex/v0.4-connected-model",
+    "commit": "09f82c490f8ec62e4ab1d2ed473bfe8ab837e612",
+    "unchanged": true
+  },
+  "separate_follow_up": {
+    "pull_request": 22,
+    "url": "https://github.com/CodeOOf/engineering-framework/pull/22",
+    "head_commit": "23a0145eb05c3947db23d4ad05eee82b1d1815e9",
+    "base_branch": "codex/v0.4-connected-model",
+    "included_in_integrations": false,
+    "unchanged": true
+  },
+  "current_record_overlay": {
+    "branch": "codex/v0.4-release-evidence",
+    "base_commit": "11ce00a1d8e495ec3b066d011b22bb13a1e81086",
+    "files": [
+      "CHANGELOG.md",
+      "docs/releases/v0.4.0.md",
+      "release/v0.4.0/source-verification.json",
+      "release/v0.4.0/evidence.json",
+      "release/v0.4.0/notes.md"
+    ],
+    "status": "pending_human_signed_commit_push_and_reviewed_integration",
+    "scope": "This factual record overlay is not covered by the signatures or CI of the integrated guidance commits."
+  },
+  "scope": "Verifies the two identified squash integrations and their exact post-merge CI. It does not verify a future record-overlay commit, final release source, tag, asset set or publication.",
   "qualification_platform": "Linux-only",
   "consumers_changed": false,
   "release_created": false
