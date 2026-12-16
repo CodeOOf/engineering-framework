@@ -51,11 +51,38 @@ Prefer `architecture/model/` for the native source tree of a new single-system l
 roots such as `architecture/models/` remain valid until an explicitly authorized migration repairs
 their imports, tool inputs, views, checks and documentation. No directory rename is implied by adoption.
 
-Keep only native `.sysml` sources in the model tree, normally 1–5 coherent files per owning scope.
-Use native documentation for intent. The architecture root supplies the README entry point;
-portable SVGs and generated matrices live under `architecture/generated/`, mirroring ownership.
-Tool configuration, presentation layout and observed evidence have separate owners outside the
-native source tree. These are framework repository conventions, not SysML language requirements.
+Organize native packages and source files by system and subsystem ownership. Keep the applicable
+engineering concerns together under their owner. Where a scope covers all six concerns, prefer six
+peer files, named for their subject and concern:
+
+| Concern | Example source filename |
+| --- | --- |
+| Use Cases | `SubsystemUseCases.sysml` |
+| Requirements | `SubsystemRequirements.sysml` |
+| Functional Architecture | `SubsystemFunctionalArchitecture.sysml` |
+| Logical Architecture | `SubsystemLogicalArchitecture.sysml` |
+| Product Architecture | `SubsystemProductArchitecture.sysml` |
+| Verification and Validation Cases | `SubsystemVerificationCases.sysml` |
+
+By default, keep both verification cases and validation cases inside `SubsystemVerificationCases.sysml`.
+Distinguish their objectives, acceptance criteria, requirement/need traces and conclusions, following
+the [V&V guidance](verification.md). The shared file can reuse scenarios and evidence while retaining
+both purposes. Native case intent remains separate from observed results and their evidence records.
+
+Introduce child folders when responsibility narrows to a subsystem or component. Keep that child's
+concerns together rather than separating the same owner across global concern trees. Shared concepts
+retain one authoritative owner and are referenced across the hierarchy. Folder placement alone does
+not establish native ownership, composition or traceability; preserve those relationships in the model.
+
+Combine smaller, closely related concerns where appropriate and omit empty placeholders. File counts
+are a readability consideration, not a limit or a requirement to create every file. Preserve established
+consumer layouts and filenames until their migration is explicitly authorized.
+
+Keep only native `.sysml` sources in the model tree and use native documentation for intent. The
+architecture root supplies the README entry point; portable SVGs and generated matrices live under
+`architecture/generated/`, mirroring ownership. Tool configuration, presentation layout and observed
+evidence have separate owners outside the native source tree. These are framework repository
+conventions, not SysML language requirements.
 
 Before adding an element, search existing owners, inherited members and relationships across files.
 Reuse resolved model elements according to their meaning:
@@ -142,7 +169,7 @@ the detail needed for a decision. This is a recommended reading path, not a requ
 | Functional architecture | Required functions, exchanges and behavior | `FunctionalArchitectureView` |
 | Logical architecture | Technology-independent responsibilities and contracts | `LogicalArchitectureView` |
 | Product architecture | Selected concrete elements and their allocations | `ProductArchitectureView`, `ArchitectureAllocationView` |
-| Verification | Subjects, criteria, methods, coverage and separately bound results | `VerificationAndValidationView`, `VerificationMatrixView` |
+| Verification and validation | Distinct requirement/need objectives, subjects, criteria, coverage and separately bound conclusions | `VerificationAndValidationView`, `VerificationMatrixView` |
 
 These names come from the pinned upstream candidate, not an installed framework dependency [3].
 Choose only the views needed for actual questions. A view can answer more than one closely related

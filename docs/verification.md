@@ -8,12 +8,21 @@ check; a portable model/product evidence engine remains future work.
 Before implementation, identify the accepted subject, scenario/requirement/contract identity, operating
 mode and observable acceptance criteria. Define setup, action, method and pass criteria for each check.
 Include failure, refusal, recovery and alternative scenarios where the accepted contract requires them.
-Validation asks whether the result serves the stakeholder in its intended context; verification checks
-specified obligations. Record both where applicable.
+Plan verification and validation together from framing through design, realization, operation, change
+and retirement. Refine both as stakeholder needs, requirements, risks and the intended environment evolve.
+
+| Purpose | Objective and traceability | Acceptance basis |
+| --- | --- | --- |
+| Verification | Check conformance to specified requirements and applicable accepted contracts | Criteria traced to those requirements/contracts and their specified conditions |
+| Validation | Check that the system serves stakeholder needs in its intended environment | Criteria traced to accepted needs, goals and scenarios, with relevant users and operating context |
+
+Validation may trace directly to accepted needs and scenarios; a new formal requirement is not needed
+merely to record that trace. Keep each purpose's objectives, criteria and conclusions explicit.
 
 For a native model change, validate the full affected model and imports with a supported pinned SysML v2
 parser, then review semantics. Do not substitute text matching, rendered SVGs or partial imports for
 native validation. Record the supported language/libraries/tool versions and unsupported constructs.
+This model consistency check does not by itself establish product verification or stakeholder validation.
 
 ## Verify model connectivity
 
@@ -51,6 +60,12 @@ separate claims.
 Every mandatory result identifies its criterion, subject, method, attempt, input revision/material
 fingerprints, environment/mode, result and retained evidence location. Reuse existing test reports rather
 than inventing a second authored requirements model. Keep expected intent independent of observed code.
+
+Reuse scenarios, check activities and evidence where they support both purposes. Retain distinct
+objectives, acceptance criteria, trace targets and conclusions for verification and validation, even
+when they share one report. Assess the evidence's revision, environment and coverage for each objective;
+a verification pass does not imply a validation pass. Use the [V&V record](../templates/verification.md)
+to record each objective distinctly, within a shared record or linked records, and reference shared evidence.
 
 | Result | Completion effect |
 | --- | --- |
