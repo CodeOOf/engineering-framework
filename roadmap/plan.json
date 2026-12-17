@@ -72,7 +72,7 @@
     },
     {
       "id": "v0.4.0",
-      "status": "preparing_unreleased",
+      "status": "published_closed",
       "title": "v0.4.0 — One system, one connected model",
       "goal": "Make coherent model ownership, meaningful transitive root paths and recursive impact review explicit without forcing tool or consumer migration.",
       "exitCriteria": [
@@ -80,7 +80,8 @@
         "Exercise a synthetic connected scope and meaningful disconnected, unresolved, duplicate and wrong-binding controls with corrected outcomes",
         "Preserve existing layouts, consumer pins, tool independence and historical releases",
         "Complete Linux verification, public first-use/export review and separately accepted signed release gates"
-      ]
+      ],
+      "githubUrl": "https://github.com/CodeOOf/engineering-framework/milestone/4"
     }
   ],
   "work": [
@@ -360,7 +361,7 @@
         "EF-014",
         "EF-016"
       ],
-      "issueUrl": null,
+      "issueUrl": "https://github.com/CodeOOf/engineering-framework/issues/27",
       "acceptance": [
         "Review common core, systems, native conventions and verification as one connected-model method with authoritative definitions and contextual occurrence identity",
         "Establish meaningful transitive paths from selected elements to a declared root without arbitrary direct links or changes to relationship direction",

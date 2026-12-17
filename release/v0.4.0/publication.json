@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "record_id": "FRAMEWORK-RELEASE-2026-12-16-v0.4.0",
+  "status": "published_public_release_downloads_and_hosted_backlog_verified",
+  "observed_on": "2026-12-16",
+  "repository": "CodeOOf/engineering-framework",
+  "visibility": "public",
+  "release": {
+    "id": 485504478,
+    "url": "https://github.com/CodeOOf/engineering-framework/releases/tag/v0.4.0",
+    "name": "v0.4.0 — One system, one connected model",
+    "tag": "v0.4.0",
+    "published_at": "2026-12-16T21:46:52Z",
+    "draft": false,
+    "prerelease": false,
+    "immutable": true,
+    "latest_stable": true
+  },
+  "source": {
+    "commit": "f48f374b01701aeac73f536c7abb2656ac60f569",
+    "tree": "79886f9660a27cf97e6bba96b576382a6e855ef8",
+    "pull_request": "https://github.com/CodeOOf/engineering-framework/pull/26",
+    "merge_method": "squash",
+    "github_signature_verified": true,
+    "local_OpenPGP_verified": true
+  },
+  "tag": {
+    "name": "v0.4.0",
+    "object": "f62a68725a04fad392bb08e12f9132f5a652093b",
+    "target": "f48f374b01701aeac73f536c7abb2656ac60f569",
+    "type": "annotated",
+    "local_OpenPGP": {
+      "exit": 0,
+      "result": "Good signature",
+      "fingerprint": "06F3E2572518F16E23481927AFC7CBB63E06B5AA"
+    },
+    "GitHub_verification": {
+      "verified": true,
+      "reason": "valid",
+      "verified_at": "2026-12-16T21:41:59Z"
+    },
+    "bound_SHA256SUMS_sha256": "180f4c189b015d72af9cce621676ce4071e87c5017a5c8c224fd070781aa01c5"
+  },
+  "ci": [
+    {
+      "id": 49897817347,
+      "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/49897817347",
+      "event": "push",
+      "ref": "main",
+      "head_sha": "f48f374b01701aeac73f536c7abb2656ac60f569",
+      "conclusion": "success",
+      "platform": "ubuntu-24.04",
+      "regressions_passed": 55,
+      "standalone_checks_passed": 19
+    },
+    {
+      "id": 49911580080,
+      "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/49911580080",
+      "event": "push",
+      "ref": "v0.4.0",
+      "head_sha": "f48f374b01701aeac73f536c7abb2656ac60f569",
+      "conclusion": "success",
+      "platform": "ubuntu-24.04",
+      "regressions_passed": 55,
+      "standalone_checks_passed": 19
+    }
+  ],
+  "assets": [
+    {
+      "id": 892611384,
+      "name": "engineering-framework-v0.4.0.tar",
+      "bytes": 122880,
+      "sha256": "0a5c5c9ee077adf2ca4ba8f4fa81a3e4b091bca960d776b244c3c1ef6b8dfffb",
+      "GitHub_digest": "sha256:0a5c5c9ee077adf2ca4ba8f4fa81a3e4b091bca960d776b244c3c1ef6b8dfffb",
+      "url": "https://github.com/CodeOOf/engineering-framework/releases/download/v0.4.0/engineering-framework-v0.4.0.tar",
+      "anonymous_download": {
+        "status": 200,
+        "bytes": 122880,
+        "sha256": "0a5c5c9ee077adf2ca4ba8f4fa81a3e4b091bca960d776b244c3c1ef6b8dfffb",
+        "final_host": "release-assets.githubusercontent.com"
+      }
+    },
+    {
+      "id": 892611512,
+      "name": "manifest.json",
+      "bytes": 4097,
+      "sha256": "87777987f80a399974b638b57aa551c9df6c33d36eea5f9449d1f84d5b1bfcff",
+      "GitHub_digest": "sha256:87777987f80a399974b638b57aa551c9df6c33d36eea5f9449d1f84d5b1bfcff",
+      "url": "https://github.com/CodeOOf/engineering-framework/releases/download/v0.4.0/manifest.json",
+      "anonymous_download": {
+        "status": 200,
+        "bytes": 4097,
+        "sha256": "87777987f80a399974b638b57aa551c9df6c33d36eea5f9449d1f84d5b1bfcff",
+        "final_host": "release-assets.githubusercontent.com"
+      }
+    },
+    {
+      "id": 892611630,
+      "name": "release-evidence.json",
+      "bytes": 4204,
+      "sha256": "86b89c0ce49e0efb67b3e121c96ca2cea47c3544e0f9200dec183d432c1b8fba",
+      "GitHub_digest": "sha256:86b89c0ce49e0efb67b3e121c96ca2cea47c3544e0f9200dec183d432c1b8fba",
+      "url": "https://github.com/CodeOOf/engineering-framework/releases/download/v0.4.0/release-evidence.json",
+      "anonymous_download": {
+        "status": 200,
+        "bytes": 4204,
+        "sha256": "86b89c0ce49e0efb67b3e121c96ca2cea47c3544e0f9200dec183d432c1b8fba",
+        "final_host": "release-assets.githubusercontent.com"
+      }
+    },
+    {
+      "id": 892611741,
+      "name": "SHA256SUMS",
+      "bytes": 267,
+      "sha256": "180f4c189b015d72af9cce621676ce4071e87c5017a5c8c224fd070781aa01c5",
+      "GitHub_digest": "sha256:180f4c189b015d72af9cce621676ce4071e87c5017a5c8c224fd070781aa01c5",
+      "url": "https://github.com/CodeOOf/engineering-framework/releases/download/v0.4.0/SHA256SUMS",
+      "anonymous_download": {
+        "status": 200,
+        "bytes": 267,
+        "sha256": "180f4c189b015d72af9cce621676ce4071e87c5017a5c8c224fd070781aa01c5",
+        "final_host": "release-assets.githubusercontent.com"
+      }
+    }
+  ],
+  "download_verification": {
+    "status": "passed_anonymous_published_asset_verification",
+    "platform": "Linux-only",
+    "authentication": "Anonymous; no credentials or environment authentication.",
+    "GNU_sha256sum": {
+      "argv": [
+        "/usr/bin/sha256sum",
+        "--strict",
+        "-c",
+        "SHA256SUMS"
+      ],
+      "cwd": "downloads",
+      "exit": 0
+    },
+    "bundle": {
+      "bundle_members": 25,
+      "exact_source_payloads_and_manifest": true,
+      "notices_present": true,
+      "outer_evidence_scope": "Preserved pre-tag snapshot; current publication/tag observations are separate.",
+      "selected_guidance_files": 24,
+      "source_files": 119
+    },
+    "source_archive_and_119_Git_blobs_verified": true,
+    "immutable_inputs_preserved": true,
+    "result_sha256": "861e1cc23d94547fd89cf0e4b751339013fcfabc33b37bc73946f36048fe334d",
+    "hashes_receipt_sha256": "5f0a34582cd0f3fcb952d12fd05cbbc010ede016f29344a7c798868869062544"
+  },
+  "backlog": {
+    "post_release_reconciliation": true,
+    "explanation": "Hosted tracking was created after publication to reconcile existing versioned EF-017 intent; no pre-release issue or milestone is claimed.",
+    "milestone": {
+      "number": 4,
+      "url": "https://github.com/CodeOOf/engineering-framework/milestone/4",
+      "title": "v0.4.0 — One system, one connected model",
+      "state": "closed",
+      "created_at": "2026-12-16T22:29:41Z",
+      "closed_at": "2026-12-16T22:30:47Z"
+    },
+    "issues": [
+      {
+        "number": 27,
+        "url": "https://github.com/CodeOOf/engineering-framework/issues/27",
+        "work_id": "EF-017",
+        "state": "closed",
+        "state_reason": "completed",
+        "native_status": "Done",
+        "created_at": "2026-12-16T22:30:21Z",
+        "closed_at": "2026-12-16T22:30:36Z"
+      }
+    ],
+    "direct_inventory_count": 1,
+    "direct_open_query_count": 0,
+    "observed_at": "2026-12-16T22:30:47.8379106Z"
+  },
+  "evidence_scope": "The checksum-bound release-evidence.json remains its pre-tag build snapshot. This post-publication receipt supplements pending preparation fields without modifying the released source, tag or assets. Native qualification is reused at its exact static scope; no new native run or broader tool/product/compliance claim.",
+  "preservation": {
+    "original_candidate": "09f82c490f8ec62e4ab1d2ed473bfe8ab837e612",
+    "PR22_head": "23a0145eb05c3947db23d4ad05eee82b1d1815e9",
+    "PR22_base": "codex/v0.4-connected-model",
+    "PR22_unchanged": true,
+    "consuming_projects_changed": false,
+    "shared_services_changed": false,
+    "project_testing": "Linux-only",
+    "published_assets_changed": false
+  }
+}
