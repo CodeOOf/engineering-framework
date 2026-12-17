@@ -54,6 +54,7 @@ class ManualAdoptionTests(unittest.TestCase):
 
     def test_omitting_linked_support_guides_is_detected(self):
         for missing, consumer in (("docs/adoption.md", "docs/core.md"),
+                                  ("profiles/systems.md", "docs/core.md"),
                                   ("docs/pilots.md", "profiles/software.md")):
             with self.subTest(missing=missing):
                 target = self.snapshot / missing

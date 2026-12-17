@@ -1,10 +1,12 @@
 # Unreleased scoped-engineering guidance follow-up
 
-This development increment is separate from signed v0.4.0 preparation commit
-`09f82c490f8ec62e4ab1d2ed473bfe8ab837e612`. Its branch, release records, qualification records and
-accepted assets retain their original scope. `VERSION` remains inherited at `0.4.0`; these additions
-are not a new release, a consumer update or an extension of the signed candidate's qualification.
-Select a release version and acceptance separately when integrating this follow-up.
+This development increment is not part of published v0.4.0, its release source
+`f48f374b01701aeac73f536c7abb2656ac60f569` or its immutable assets. The original signed candidate
+`09f82c490f8ec62e4ab1d2ed473bfe8ab837e612` and historical qualification records retain their scope.
+
+The current integration review uses main commit `f201b7b0b726dc1b747520dfeb17a5523f59c540`.
+`VERSION` remains inherited at `0.4.0`; this follow-up is not a new release, a consumer update or
+an extension of the released native qualification. Select a release version and acceptance separately.
 
 ## Owning guidance
 
@@ -46,8 +48,9 @@ extractor, navigation verifier or configuration evaluator. The new rules require
 checks where their claims apply. Existing v0.4 native/projection evidence remains limited to its
 recorded inputs and outcomes; it is not relabeled as proof of the new review obligations.
 
-This follow-up changes no consuming repository, personal agent installation, shared service,
-signed source ref, tag or published release. Integration follows the repository's signed handoff.
+This follow-up changes no consuming repository, personal agent installation or shared service,
+and does not move the original signed candidate, released refs or published assets. Integration
+follows the repository's signed handoff.
 
 ## PR 22 first-use review
 
@@ -63,3 +66,15 @@ checks. Missing-support controls require findings on the actual core and softwar
 The 20 standalone checks, foundation and 26-file preview checks also passed. Two development bundles
 were byte-identical and independently matched their 24 selected payloads, hashes and notices; these
 exports are labelled `v0.4.0-pr22-review-dev`. No native fixture or qualification scope changed.
+
+## Current-main integration review — 2026-12-17
+
+The integration retains the published v0.4.0 acceptance/publication records and the shipped
+owner-based native source layout. Coverage/configuration/change-review fields augment the shared
+V&V record while preserving each objective's requirement/need/scenario traces, intended environment
+and conclusion. Native connectivity has one owning section; reuse the complete linked reference
+payload and retain refusal checks for every affected support guide.
+
+The named historical check runs above do not establish this integration's verification. Fresh
+Linux checks must bind the merged input tree before its signed handoff; hosted CI must then cover
+the actual pushed source and accepted PR target. No new native qualification is implied.

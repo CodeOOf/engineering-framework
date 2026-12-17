@@ -27,6 +27,11 @@ These activities iterate and recurse; they are not sequential approval boards. W
 directly when no additional requirement is needed. A requirement exists for an essential obligation,
 not to restate every function, ticket, implementation step or chosen product.
 
+Plan verification and validation together throughout the system lifecycle. Verify specified requirements
+and validate stakeholder needs in the intended environment. Reuse scenarios and evidence where
+appropriate, while maintaining distinct objectives, acceptance criteria, traceability and conclusions.
+The [verification and acceptance guide](verification.md) defines how to plan and record both purposes.
+
 SYSMOD v5 supplies the methodological backbone: context and stakeholders; problem, needs and objectives;
 specification; functional/logical/product architecture as useful; and verification/validation. CodeOOf
 uses short connected increments rather than requiring every artifact before implementation. This is

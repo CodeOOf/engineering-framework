@@ -19,7 +19,8 @@ or when connected architecture is needed to control implementation. Adopt one us
 2. Describe the observable outcome, main interaction and important alternatives or recovery behavior.
 3. Add requirements for genuine guardrails: safety, security, integrity, compatibility or operating limits.
 4. Compare feasible responsibilities and solutions; retain unresolved assumptions explicitly.
-5. Define subject, setup, action, method and observable pass criteria before implementation.
+5. Plan verification and validation together using the [V&V guidance](../docs/verification.md).
+   Define each purpose's subject, objective, trace targets, setup, action, method and observable pass criteria.
 
 Use SYSMOD v5 and Agile MBSE as tailored methods; expand detail when a decision requires it.
 Scale reviews and evidence to consequence. No fixed diagram inventory or whole-system design freeze is required.
@@ -27,7 +28,7 @@ Scale reviews and evidence to consequence. No fixed diagram inventory or whole-s
 ## Own the engineering meaning
 
 - For an adopted modeled scope, native SysML v2/KerML owns definitions, usages, behavior, obligations,
-  interfaces, allocations and verification intent. Stable identities connect these across views.
+  interfaces, allocations and verification/validation intent. Stable identities connect these across views.
 - Organize native sources by system/subsystem ownership using the
   [native layout conventions](../docs/native-mbse.md#organize-and-reuse-the-native-model).
   Keep explanations native; the architecture root provides the reader entry point.

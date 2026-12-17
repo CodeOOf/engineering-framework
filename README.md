@@ -27,14 +27,16 @@ python3 tools/check.py
 ## Maintenance and release
 
 - [Unreleased guidance follow-up](docs/scoped-engineering-guidance.md) records scoped application and
-  design-to-implementation additions developed separately from the signed v0.4.0 candidate.
+  design-to-implementation additions outside the published v0.4.0 assets.
 
 - [Governance](docs/governance.md), [verification](docs/verification.md) and
   [standards tailoring](docs/standards.md) define responsibilities, evidence and alignment limits.
 - [Publication review](distribution/publication.md) covers the whole public source and selected exports.
 - [Research summaries](docs/research/README.md), [roadmap](docs/roadmap.md) and
   [establishment record](docs/establishment.md) retain provenance and outstanding work.
-- [v0.4.0 preparation and acceptance](docs/releases/v0.4.0.md) records the connected-model increment and remaining release gates.
+- Published [v0.4.0](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.4.0):
+  [acceptance](docs/releases/v0.4.0.md) and [publication receipt](release/v0.4.0/publication.json)
+  record the connected-model method, verified assets and completed release gates.
 - Published [v0.3.0](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.3.0), its
   [preparation record](docs/releases/v0.3.0.md), [v0.2.0 acceptance](docs/releases/v0.2.0.md),
   [v0.1.0 history](docs/releases/v0.1.0.md) and [changelog](CHANGELOG.md) distinguish release baselines

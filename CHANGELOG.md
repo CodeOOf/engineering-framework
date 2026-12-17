@@ -2,8 +2,8 @@
 
 ## Unreleased follow-up
 
-These additions are developed separately from the signed v0.4.0 candidate and are not part of that
-candidate's release acceptance or assets. See the [follow-up scope](docs/scoped-engineering-guidance.md).
+These additions are unreleased and are not part of the published v0.4.0 release or its assets.
+The original signed candidate remains unchanged. See the [follow-up scope](docs/scoped-engineering-guidance.md).
 
 - Distinguish consultation, task-only application and persistent adoption, preserving accepted pins.
 - Report coverage from applicable obligations and inspect untraced changes and accepted retirements.
@@ -14,8 +14,14 @@ candidate's release acceptance or assets. See the [follow-up scope](docs/scoped-
 
 ## 0.4.0
 
-**Unreleased: connected system model.** Version metadata is prepared; final signed source,
-integration/CI, owner release acceptance, signed tag and published assets remain pending.
+Published 2026-12-16 as the stable
+[v0.4.0 release](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.4.0), from
+`f48f374b01701aeac73f536c7abb2656ac60f569`. PRs
+[#24](https://github.com/CodeOOf/engineering-framework/pull/24),
+[#25](https://github.com/CodeOOf/engineering-framework/pull/25) and
+[#26](https://github.com/CodeOOf/engineering-framework/pull/26) have verified signed squash integration.
+The [publication receipt](release/v0.4.0/publication.json) records signed source/tag, exact Linux CI,
+four verified anonymous downloads and the post-release hosted backlog reconciliation.
 
 ### Added
 
@@ -23,13 +29,20 @@ integration/CI, owner release acceptance, signed tag and published assets remain
   transitive root paths, recursive provider/consumer review and explicit connectivity acceptance.
 - Prefer `architecture/model/` for new single-system layouts while preserving existing layouts and
   consumer pins. No consumer migration, general-purpose connectivity checker or tool upgrade is included.
+- Organize native sources by system/subsystem ownership, preferring six applicable peer concerns;
+  combine small concerns, narrow child folders by responsibility and avoid empty placeholders or hard counts.
+- Plan verification and validation together throughout the lifecycle, verifying specified requirements
+  and validating stakeholder needs in the intended environment. Shared scenarios/evidence retain distinct
+  objectives, acceptance criteria, traceability and conclusions; the default cases file holds both purposes.
+- Retain the complete browsable guidance payload in manual snapshots, with regression checks for actual
+  linked guides and explicit separation of reference copies from activated profiles/agent integration.
 - Add a source-only synthetic native fixture with a 12-case Linux qualification, exact semantic/native
   refusal controls, corrected reruns, layout compatibility and a third-consumer configuration. Six
   runner regressions cover interruption, timeout, traversal and unrelated-finding refusal.
 - A bounded limited-projection check compares identical structural pictures with different native
   binding verdicts, retaining unsupported relationships and source/evidence integrity.
-- [Acceptance and evidence](docs/releases/v0.4.0.md) distinguish completed qualification from the
-  remaining release gates. This guidance is not part of the immutable v0.3.0 assets.
+- [Acceptance and evidence](docs/releases/v0.4.0.md) distinguish bounded qualification from final
+  signed publication. Historical preparation snapshots and prior release assets remain unchanged.
 
 ### Migration
 
