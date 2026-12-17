@@ -2,11 +2,14 @@
 
 ## 0.4.0
 
-**Unreleased: connected system model.** Signed guidance integration and Linux CI are verified through
-[PR #24](https://github.com/CodeOOf/engineering-framework/pull/24) and
-[PR #25](https://github.com/CodeOOf/engineering-framework/pull/25). The current release-record update
-still needs its signed source/CI and integration; final assets, owner release acceptance, signed tag
-and publication remain pending.
+Published 2026-12-16 as the stable
+[v0.4.0 release](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.4.0), from
+`f48f374b01701aeac73f536c7abb2656ac60f569`. PRs
+[#24](https://github.com/CodeOOf/engineering-framework/pull/24),
+[#25](https://github.com/CodeOOf/engineering-framework/pull/25) and
+[#26](https://github.com/CodeOOf/engineering-framework/pull/26) have verified signed squash integration.
+The [publication receipt](release/v0.4.0/publication.json) records signed source/tag, exact Linux CI,
+four verified anonymous downloads and the post-release hosted backlog reconciliation.
 
 ### Added
 
@@ -26,8 +29,8 @@ and publication remain pending.
   runner regressions cover interruption, timeout, traversal and unrelated-finding refusal.
 - A bounded limited-projection check compares identical structural pictures with different native
   binding verdicts, retaining unsupported relationships and source/evidence integrity.
-- [Acceptance and evidence](docs/releases/v0.4.0.md) distinguish completed qualification from the
-  remaining release gates. This guidance is not part of the immutable v0.3.0 assets.
+- [Acceptance and evidence](docs/releases/v0.4.0.md) distinguish bounded qualification from final
+  signed publication. Historical preparation snapshots and prior release assets remain unchanged.
 
 ### Migration
 

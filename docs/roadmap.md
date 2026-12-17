@@ -10,7 +10,7 @@ completion remain GitHub-owned. This plan has no invented due dates.
 - [Release increments](#release-increments)
 - [Public v0.2.0 scope decision](#public-v020-scope-decision)
 - [v0.3.0 scope decisions](#v030-scope-decisions)
-- [v0.4.0 connected-model preparation](#v040-connected-model-preparation)
+- [v0.4.0 connected-model release](#v040-connected-model-release)
 - [Bounded outcomes and deferred scope](#bounded-outcomes-and-deferred-scope)
 - [Maintenance](#maintenance)
 
@@ -21,7 +21,7 @@ completion remain GitHub-owned. This plan has no invented due dates.
 | Historical | v0.1.0 | Original private foundation; immutable source/tag and release evidence |
 | Released | v0.2.0 | Standalone public MIT framework, native modeling guidance, portable adoption and synthetic update/rollback evidence |
 | Released | v0.3.0 | Bounded tool and software reuse; accepted infrastructure source-copy tailoring with explicit limits |
-| Preparing, unreleased | v0.4.0 | One coherent semantic model per system, authoritative reuse and meaningful connectivity/impact checks |
+| Released | v0.4.0 | One coherent semantic model per system, authoritative reuse and meaningful connectivity/impact checks |
 
 ## Public v0.2.0 scope decision
 
@@ -67,17 +67,23 @@ The release was [published on 2026-12-12](https://github.com/CodeOOf/engineering
 Its immutable preparation record and release assets retain the accepted scope and final evidence;
 later method proposals do not change that baseline.
 
-## v0.4.0 connected-model preparation
+## v0.4.0 connected-model release
 
-[EF-017 in the versioned plan](../roadmap/plan.json) owns the connected-model increment under
-Architecture and model contracts. The [v0.4.0 acceptance record](releases/v0.4.0.md) records bounded
-native and presentation-independence qualification, migration limits and remaining release gates.
-`VERSION` is prepared at `0.4.0`; this is not a published release. The verified signed preparation
-commit and its CI cover their exact source only. Final preparation edits require their own signed
-push and exact hosted verification before integration.
+[EF-017 / #27](https://github.com/CodeOOf/engineering-framework/issues/27) owns the completed
+connected-model increment under Architecture and model contracts. The
+[v0.4.0 acceptance record](releases/v0.4.0.md) retains bounded native and presentation-independence
+qualification, compatible layouts and explicit limits.
 
-The plan remains local release intent; no hosted issue or milestone is claimed for this increment.
-Existing consumer and task pins retain precedence and are unchanged.
+[v0.4.0](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.4.0) was published
+2026-12-16 from `f48f374b01701aeac73f536c7abb2656ac60f569`. Its
+[publication receipt](../release/v0.4.0/publication.json) records verified source/tag signatures,
+exact Linux CI, reproducible final assets and fresh anonymous download hashes.
+[Milestone 4](https://github.com/CodeOOf/engineering-framework/milestone/4) is closed; its sole
+issue #27 is closed as completed with native Status Done and zero directly queried open issues.
+
+Hosted tracking was created after publication to reconcile the existing EF-017 plan, not to
+imply earlier hosted coverage. PR #22 remains separate. Existing consumer and task pins retain
+precedence; no migration or adoption is performed by this release or closeout.
 
 ## Bounded outcomes and deferred scope
 
