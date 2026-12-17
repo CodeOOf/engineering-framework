@@ -26,7 +26,9 @@ and all four anonymous Linux download hashes are verified.
 | Tag-triggered CI | [Run 49911580080](https://github.com/CodeOOf/engineering-framework/actions/runs/49911580080) |
 | Publication | Release ID `485504478`, published `2026-12-16T21:46:52Z` |
 
-GitHub and native OpenPGP source/tag verification passed. Exact main and tag CI passed Linux
+GitHub signature verification passed for source and tag; native OpenPGP verification passed for
+the tag. Source-local verification was unavailable because GitHub's public signing key was missing,
+as recorded separately in the publication receipt. Exact main and tag CI passed Linux
 foundation consistency, 55 regressions, 19 standalone checks and public preview. Final guidance
 builds from accepted source are byte-identical; their 24 payload files and embedded manifest
 match the signed Git source. Fresh anonymous Linux downloads of all four assets match prepared

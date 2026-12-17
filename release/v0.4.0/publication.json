@@ -22,7 +22,13 @@
     "pull_request": "https://github.com/CodeOOf/engineering-framework/pull/26",
     "merge_method": "squash",
     "github_signature_verified": true,
-    "local_OpenPGP_verified": true
+    "local_OpenPGP": {
+      "status": "unavailable_missing_public_key",
+      "checked_on": "2026-12-17",
+      "exit": 1,
+      "result": "NO_PUBKEY B5690EEEBB952194",
+      "scope": "The retained integration receipt establishes GitHub signature verification. Local source verification did not complete because the GitHub signing key is absent; this is not an invalid-signature verdict."
+    }
   },
   "tag": {
     "name": "v0.4.0",
