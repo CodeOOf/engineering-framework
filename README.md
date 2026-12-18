@@ -26,6 +26,9 @@ python3 tools/check.py
 
 ## Maintenance and release
 
+- [Unreleased guidance follow-up](docs/scoped-engineering-guidance.md) records scoped application and
+  design-to-implementation additions outside the published v0.4.0 assets.
+
 - [Governance](docs/governance.md), [verification](docs/verification.md) and
   [standards tailoring](docs/standards.md) define responsibilities, evidence and alignment limits.
 - [Publication review](distribution/publication.md) covers the whole public source and selected exports.

@@ -5,10 +5,13 @@ traceability and conclusions for verification and validation. Link shared scenar
 
 - Purpose (verification or validation) and objective:
 - Claim, responsible subject and accepted requirement/need/scenario/contract IDs:
-- Scope, operating mode and mandatory acceptance variants:
+- Scope, operating mode, selected configuration/usage and mandatory acceptance variants:
+- Applicable obligation source/selection and accepted exclusions or retirements (use owning IDs):
+- Change review: new/untraced behavior, removed/moved elements and affected consumers:
 - Input commit/material fingerprints and pinned tool/environment versions:
 - Check identity, setup, action, method and observable pass criteria:
-- Latest attempt ID/time and result:
+- Coverage per applicable obligation, including unbound/uncovered criteria:
+- Latest execution attempt ID/time and result (separate from coverage):
 - Evidence location, limitations and retained failure artifacts:
 - Intended environment and its representativeness (for validation):
 - Conclusion for this objective against its acceptance criteria:

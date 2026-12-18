@@ -1,16 +1,49 @@
 # Versioned adoption and distribution
 
-Use a reviewed snapshot of selected framework files in one project. The project keeps its own
-contracts, implementation, governance and checks. Adoption changes guidance only within the accepted
-scope and does not migrate unrelated work.
+Choose how the framework will help the selected work: consultation, task-only application or
+persistent adoption. The project keeps its own contracts, implementation, governance and checks.
+Applying guidance within one scope does not migrate unrelated work.
 
 ## Contents
 
+- [Choose how to use the framework](#choose-how-to-use-the-framework)
 - [Method, agents and tool independence](#method-agents-and-tool-independence)
 - [Selected snapshot](#selected-snapshot)
 - [Adopt, update and roll back](#adopt-update-and-roll-back)
 - [Export and verify](#export-and-verify)
 - [Historical baselines](#historical-baselines)
+
+## Choose how to use the framework
+
+| Mode | Record or agreement | Guidance installation |
+| --- | --- | --- |
+| Consultation | Identify the revision/status being reviewed and the question it helps answer | None implied; project policy is unchanged |
+| Task-only application | Exact released tag/full commit, authorized scope, selected profiles, applicable project policy and check route | No managed snapshot or agent-configuration change implied |
+| Persistent adoption | Reviewed managed selection, adoption record, source/hash lock, extensions and update/rollback route | Explicitly authorized project change |
+
+An existing project adoption or already accepted task pin keeps precedence. Do not select a floating
+`main`, `latest` or version range instead. If a proposed rule conflicts with accepted project policy,
+resolve that conflict before applying it. Candidate evaluation must be explicitly scoped and labelled
+unreleased; it does not replace a published or adopted baseline.
+
+For task-only application, use the existing task, issue or decision record rather than requiring a
+new adoption file. Record the selected release/full commit, profiles, outcome/boundary, responsible
+owner, relevant project instructions and local/CI check entry point. Read the selected core, profiles
+and verification guidance from the verified release source or bundle. The task's normal authorization
+still governs any implementation, model or configuration change.
+
+A human or agent can use this task instruction after filling in the selected values:
+
+> Apply CodeOOf Engineering Framework at release `<tag>` and full commit `<commit>` for this task.
+> Scope: `<outcome and boundary>`; profiles: `<selection>`; project check: `<entry point>`.
+> Preserve accepted project contracts and practices, trace affected implementation and consumers,
+> run applicable checks and report current gaps. Guidance installation or baseline updates need a
+> separately reviewed adoption change.
+
+This path works without a skill installation. Continue with the quick start's
+[design, implementation and checks](quick-start.md#design-implement-and-check). For persistent
+adoption, use the selected snapshot and manual procedure below. The optional project adapter reads
+that adopted snapshot; it does not turn consultation or task-only use into durable adoption.
 
 ## Method, agents and tool independence
 
@@ -30,9 +63,9 @@ required to copy or use framework guidance.
 
 ## Selected snapshot
 
-Keep selected framework files under the consumer-owned `.engineering/framework/` directory, retaining
-their relative paths. State scope, selected profiles, full source commit, release and local/CI check
-entry points in one adoption record. Keep project extensions outside the managed snapshot.
+For persistent adoption, keep selected files under the consumer-owned `.engineering/framework/`
+directory, retaining their relative paths. State scope, selected profiles, full source commit,
+release and local/CI check entry points in one adoption record. Keep project extensions outside the managed snapshot.
 
 Record a SHA-256 for every managed path and compare the actual inventory to the selection. The lock
 may be the checksum file in the quick start or a project-owned structured manifest containing the same

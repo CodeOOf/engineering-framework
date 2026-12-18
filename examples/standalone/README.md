@@ -6,8 +6,11 @@ Run from the framework root in Linux with Python 3.11 or later:
 python3 examples/standalone/rehearse.py --output artifacts/standalone-adoption.json
 ```
 
-The check creates a disposable synthetic project, copies the current public guidance selection,
-runs the project-owned [restore check](check_restore.py) against its [accepted contract](contract.md),
+The check first runs the project's normal restore check with no guidance snapshot, optional agent
+adapter, `AGENTS.md` or adoption record, and proves the project bytes unchanged. This demonstrates
+that the normal check can run without guidance installation; it does not verify a task's method
+selection or exercise an agent runtime. It then copies the current public guidance selection, runs
+the project-owned [restore check](check_restore.py) against its [accepted contract](contract.md),
 and verifies the snapshot's update/refusal/rollback procedure. It uses no personal instructions,
 agent runtime, credentials, network or modeling server.
 

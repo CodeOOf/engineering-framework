@@ -102,6 +102,13 @@ they share a type. Apply the [systems connectivity review](../profiles/systems.m
 to the resolved identities; select those same identities in views even when a tool cannot display
 every relevant relationship.
 
+Where configuration choices affect the accepted claim, preserve the reusable definition, selected
+configuration and contextual occurrence as distinct model concerns. Keep selected parameter values,
+structural choices and their origin with the configuration owner; bind the actual usages to that
+selection rather than copying the definition. Do not imply commissioning from a selected design.
+Apply the [conditional configuration checks](../profiles/systems.md#qualify-selected-configurations)
+only where variability matters; no additional configuration model is required for a fixed scope.
+
 ## Classify participants and bind their roles
 
 Keep the following layers distinct. They complement one another and support different checks [1][2].
@@ -183,6 +190,23 @@ reuse that identity; where a realization specializes or refines an earlier speci
 explicit relationship. Do not copy the subject into disconnected models to obtain different pictures.
 Upstream SYSMOD supplies context/implementation refinement patterns for this purpose [2][4].
 
+When a view displays a modeled obligation, project its owning required constraint or accepted
+criterion with the correct subject and configured usage. Label deliberately informal criteria as
+such. Rationale, general documentation, satisfaction assertions and observed results have separate
+roles; none replaces the obligation. Layout may select and present that content, not own another
+authored copy of its acceptance text. Follow [coverage and change review](verification.md#coverage-and-change-review).
+
+When the same selected engineering view is published in a repository and an optional modeling tool,
+keep one logical view identity, question, subject and native element/relationship selection. Qualify
+the declared shared scope in each presentation, recording unsupported content and its consequence.
+Different notation or layout may be appropriate; matching names or a successful import alone does
+not establish selection parity. This does not require dual publication or a particular renderer.
+
+Check representative reader routes from the entry view to an owning design or selected realization
+and back. Verify the reached subject, native identity and occurrence/type context, not only that a
+file or link exists. Navigation links do not create semantic relationships. Completeness belongs to
+the connected view set; each overview need not repeat every obligation, behavior or impact concern.
+
 ## Refine one useful increment
 
 1. Orient the reader to the whole system and select one goal, uncertainty or boundary contract.
@@ -236,6 +260,10 @@ For humans and agents, use these questions at the selected scope:
 - Do use cases and views reuse the correct subject and participant identities and typed relationships?
 - Do selected elements have meaningful paths to the system root, with provider and consumer impacts reviewed?
 - Are reused definitions, independent occurrences and shared-instance bindings distinguished without duplication?
+- Where variability matters, are configuration choices and occurrences distinct and their claimed variants checked?
+- Do obligation projections retain the owning criterion and correct subject/usage, separately from commentary and results?
+- Where views are published in several places, are shared selections, support limits and representative routes verified?
+- Are affected obligations retained, rebound or explicitly retired when elements or links change or disappear?
 - Does the selected view set explain the whole-system context and the affected detailed question?
 - Are library/tool pins, complete native validation, semantic review and presentation results current?
 - Are unsupported constructs, missing checks, failed attempts and unadopted scope visible?

@@ -121,6 +121,13 @@ def rehearse():
         project.mkdir()
         for name in ("restore.py", "check_restore.py", "contract.md"):
             shutil.copyfile(Path(__file__).parent / name, project / name)
+        # Exercise the task-only path before installing any guidance, adapter or adoption record.
+        task_only_inputs = inventory(project, set())
+        task_only_output = run_project_check(project)
+        assert inventory(project, set()) == task_only_inputs
+        assert not any((project / name).exists() for name in
+                       (".engineering", ".agents", "AGENTS.md", "docs/framework-adoption.md"))
+        results["task_only_check_without_guidance_installation"] = "passed"
         (project / "AGENTS.md").write_text(
             "# Synthetic project instructions\n\n"
             "Read contract.md and .engineering/framework/docs/core.md.\n"
@@ -248,7 +255,7 @@ def rehearse():
     results["rehearsal_and_metadata_inputs_preserved"] = "passed"
     return {
         "schema": 1,
-        "scope": "synthetic manual snapshot and restore rehearsal",
+        "scope": "synthetic task-only use, manual snapshot and restore rehearsal",
         "status": "passed",
         "source": {
             "repository": "CodeOOf/engineering-framework",
@@ -261,6 +268,7 @@ def rehearse():
         "checks": results,
         "recovery_record": recovery_record,
         "project_check_output": project_output,
+        "task_only_project_check_output": task_only_output,
         "personal_guidance_or_agent_runtime_used": False,
         "network_or_modeling_service_used": False,
         "general_installer_qualification": False,
