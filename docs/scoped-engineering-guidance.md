@@ -1,12 +1,14 @@
-# Unreleased scoped-engineering guidance follow-up
+# Scoped engineering guidance — v0.5.0 preparation
 
 This development increment is not part of published v0.4.0, its release source
 `f48f374b01701aeac73f536c7abb2656ac60f569` or its immutable assets. The original signed candidate
 `09f82c490f8ec62e4ab1d2ed473bfe8ab837e612` and historical qualification records retain their scope.
 
-The current integration review uses main commit `f201b7b0b726dc1b747520dfeb17a5523f59c540`.
-`VERSION` remains inherited at `0.4.0`; this follow-up is not a new release, a consumer update or
-an extension of the released native qualification. Select a release version and acceptance separately.
+[PR #22](https://github.com/CodeOOf/engineering-framework/pull/22) integrated this guidance as
+`ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d`, with valid GitHub signature and exact Linux CI.
+The owner selected intended version `0.5.0`; [release acceptance](releases/v0.5.0.md) and
+[preparation evidence](../release/v0.5.0/evidence.json) own the new release gates. Version preparation
+is not publication, a consumer update or an extension of existing native qualification.
 
 ## Owning guidance
 

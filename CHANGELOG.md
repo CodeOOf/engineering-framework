@@ -1,9 +1,13 @@
 # Changelog
 
-## Unreleased follow-up
+## 0.5.0
 
-These additions are unreleased and are not part of the published v0.4.0 release or its assets.
-The original signed candidate remains unchanged. See the [follow-up scope](docs/scoped-engineering-guidance.md).
+**Unreleased — release preparation, 2026-12-18.** This version packages the scoped guidance
+merged through [PR #22](https://github.com/CodeOOf/engineering-framework/pull/22) at
+`ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d`. The [acceptance record](docs/releases/v0.5.0.md)
+and [preparation evidence](release/v0.5.0/evidence.json) distinguish that verified baseline from
+this new version/evidence overlay and the remaining signed integration, tag and publication gates.
+Published v0.4.0 and its assets remain unchanged.
 
 - Distinguish consultation, task-only application and persistent adoption, preserving accepted pins.
 - Report coverage from applicable obligations and inspect untraced changes and accepted retirements.
@@ -11,6 +15,15 @@ The original signed candidate remains unchanged. See the [follow-up scope](docs/
 - Separate reusable designs from shared runtime/state/failure boundaries and qualify replaceability.
 - Clarify obligation/subject projection, conditional view identity/navigation and modeled configuration checks.
 - Exercise the normal project check before guidance installation in the standalone rehearsal.
+
+### Migration
+
+- Select consultation, task-only application or persistent adoption explicitly. Existing project pins,
+  authority and practices retain precedence; this release does not install guidance or update consumers.
+- Persistent snapshots retain the existing selection, hash, drift/refusal and update/rollback contract.
+  Review the full selected payload and project extensions before any separately authorized update.
+- The added coverage, configuration and navigation obligations need project-owned checks where applicable.
+  Neither the foundation checker nor existing native evidence supplies a general verification engine.
 
 ## 0.4.0
 

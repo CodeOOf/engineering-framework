@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "observed_on": "2026-12-18",
+  "repository": "CodeOOf/engineering-framework",
+  "visibility": "public",
+  "status": "verified_merged_guidance_baseline_only",
+  "commit": "ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d",
+  "tree": "436ae71e8339e693ca2215f02eb21d18b126679c",
+  "commit_url": "https://github.com/CodeOOf/engineering-framework/commit/ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d",
+  "VERSION_at_source": "0.4.0",
+  "pull_request": {
+    "number": 22,
+    "url": "https://github.com/CodeOOf/engineering-framework/pull/22",
+    "merged": true,
+    "merged_at": "2026-12-18T05:21:13Z",
+    "method": "squash"
+  },
+  "GitHub_signature": {
+    "verified": true,
+    "reason": "valid",
+    "verified_at": "2026-12-18T05:21:13Z",
+    "committer": "GitHub"
+  },
+  "local_OpenPGP_verification": "Not claimed for GitHub-signed source; existing local keyring lacks GitHub public signing key.",
+  "CI": {
+    "run": 50231581894,
+    "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/50231581894",
+    "event": "push",
+    "head_sha": "ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d",
+    "status": "completed",
+    "conclusion": "success",
+    "platform": "ubuntu-24.04",
+    "regression_tests": 55,
+    "standalone_checks": 20,
+    "public_preview": {
+      "files": 26,
+      "markdown_files": 22,
+      "local_links": 126
+    }
+  },
+  "scope": "This verifies only merged PR22 guidance. The current v0.5.0 version/evidence preparation overlay needs its own signed commit, exact hosted CI and reviewed integration."
+}

@@ -32,8 +32,8 @@ selected content and source-only links. Original framework material must carry t
 4. Compare the bundle and public preview independently with their selections. Retain the license
    and notices, check local links and verify the included quick start from the exported tree.
 5. Review the acceptance record for the intended release: current
-   [v0.4.0 preparation](../docs/releases/v0.4.0.md), published
-   [v0.3.0](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.3.0) and historical
+   [v0.5.0 preparation](../docs/releases/v0.5.0.md), published
+   [v0.4.0](../docs/releases/v0.4.0.md), [v0.3.0](https://github.com/CodeOOf/engineering-framework/releases/tag/v0.3.0) and historical
    [v0.2.0 evidence](../docs/releases/v0.2.0.md) remain distinct. Publish only after the reviewed
    signed source, hosted checks, immutable tag and release assets have been verified and accepted.
 

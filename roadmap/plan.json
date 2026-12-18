@@ -82,6 +82,18 @@
         "Complete Linux verification, public first-use/export review and separately accepted signed release gates"
       ],
       "githubUrl": "https://github.com/CodeOOf/engineering-framework/milestone/4"
+    },
+    {
+      "id": "v0.5.0",
+      "status": "preparing_unreleased",
+      "title": "v0.5.0 — Scoped engineering and design-to-delivery",
+      "goal": "Package the merged scoped-application and obligation-led delivery guidance without changing accepted project pins or extending native qualification.",
+      "exitCriteria": [
+        "Complete docs/releases/v0.5.0.md for the merged PR22 guidance and explicit migration boundaries",
+        "Pass Linux foundation, regression, task-only/manual adoption, public first-use and deterministic export checks",
+        "Verify current preparation signed source and exact hosted CI, reviewed integration, final assets and owner-approved signed tag/publication",
+        "Preserve v0.4.0 source/tag/assets, third-party notices and consuming projects"
+      ]
     }
   ],
   "work": [
@@ -368,6 +380,22 @@
         "Trace recursive providers and incoming affected consumers through explicit boundaries; retain connectivity-control and corrected results on a bounded synthetic native scope",
         "Prefer architecture/model/ for new single-system layouts while preserving existing layouts until separately authorized migration",
         "Keep tool implementation, personal guidance, consumer adoption and final release acceptance independently owned"
+      ]
+    },
+    {
+      "id": "EF-018",
+      "title": "Prepare and release scoped engineering guidance",
+      "capability": "C01",
+      "milestone": "v0.5.0",
+      "dependsOn": [
+        "EF-017"
+      ],
+      "issueUrl": null,
+      "acceptance": [
+        "Package consultation, task-only use and persistent adoption with accepted project pins and authority preserved",
+        "Retain obligation-led coverage, untraced/retired intent review, authoritative source/caller/update paths and bounded view/configuration responsibilities",
+        "Pass Linux checks and reviewed manual/public/export routes without personal-agent or live-modeling prerequisites",
+        "Verify signed release preparation, exact hosted CI, accepted integration, immutable tag and explicitly accepted public release with downloaded asset receipts"
       ]
     }
   ],

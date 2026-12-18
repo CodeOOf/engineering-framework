@@ -11,6 +11,7 @@ completion remain GitHub-owned. This plan has no invented due dates.
 - [Public v0.2.0 scope decision](#public-v020-scope-decision)
 - [v0.3.0 scope decisions](#v030-scope-decisions)
 - [v0.4.0 connected-model release](#v040-connected-model-release)
+- [v0.5.0 scoped-guidance preparation](#v050-scoped-guidance-preparation)
 - [Bounded outcomes and deferred scope](#bounded-outcomes-and-deferred-scope)
 - [Maintenance](#maintenance)
 
@@ -22,6 +23,7 @@ completion remain GitHub-owned. This plan has no invented due dates.
 | Released | v0.2.0 | Standalone public MIT framework, native modeling guidance, portable adoption and synthetic update/rollback evidence |
 | Released | v0.3.0 | Bounded tool and software reuse; accepted infrastructure source-copy tailoring with explicit limits |
 | Released | v0.4.0 | One coherent semantic model per system, authoritative reuse and meaningful connectivity/impact checks |
+| Preparing, unreleased | v0.5.0 | Scoped application, obligation-led review and complete design-to-delivery paths |
 
 ## Public v0.2.0 scope decision
 
@@ -84,6 +86,17 @@ issue #27 is closed as completed with native Status Done and zero directly queri
 Hosted tracking was created after publication to reconcile the existing EF-017 plan, not to
 imply earlier hosted coverage. PR #22 remains separate. Existing consumer and task pins retain
 precedence; no migration or adoption is performed by this release or closeout.
+
+## v0.5.0 scoped-guidance preparation
+
+EF-018 in the [versioned plan](../roadmap/plan.json) packages the merged
+[scoped guidance](scoped-engineering-guidance.md). [PR #22](https://github.com/CodeOOf/engineering-framework/pull/22)
+was signed-squash integrated as `ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d`; its exact main CI passed.
+The [v0.5.0 acceptance record](releases/v0.5.0.md) owns preparation and remaining release gates.
+
+The intended version is `0.5.0`; no v0.5.0 publication is claimed. This preparation creates no
+hosted issue or milestone. Existing accepted pins, v0.4.0 refs/assets and consumer layouts remain
+unchanged. New scope-selection and coverage obligations do not broaden previous native qualification.
 
 ## Bounded outcomes and deferred scope
 
