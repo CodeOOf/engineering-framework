@@ -7,6 +7,9 @@ This guidance is self-contained. Do not require a personal agent installation, p
 running modeling server. The optional [project adapter](.agents/skills/codeoof-project/SKILL.md)
 follows a consuming project's own adoption record and instructions.
 
+For modeled structure, [choose parts, references and variants](docs/native-mbse.md#choose-parts-references-and-variants)
+and check resolved ownership and bindings against the accepted design.
+
 Keep private inputs, credentials and personal machine details out of public content. Preserve the
 [license](LICENSE), [rights boundary](RIGHTS.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 Report unsupported constructs and missing evidence instead of marking affected claims complete.

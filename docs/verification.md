@@ -34,7 +34,8 @@ and library identities. Check these obligations against resolved model identitie
 | --- | --- |
 | Root connectivity | Every selected element has a justified path to the root, retaining each relationship's meaning, direction and contextual usage |
 | Reference resolution | Imports, qualified references, typing, specialization and bindings resolve to the intended owners and targets across the affected closure |
-| Reuse and identity | Reusable definitions have one authoritative owner; independent occurrences and shared-instance references retain their intended distinctions |
+| Reuse and identity | Verify one owner per reusable definition. Resolve each affected part's immediate whole, inherited features and actual reference targets. Check that a common change reaches every applicable use while a local setting stays local. |
+| Selected structure | Where variable, compare the effective member set, count, chosen variants and endpoints against the accepted selection. Check for extra copies and unintended sharing. |
 | Dependency and impact coverage | Recursive provider dependencies and incoming affected consumers/checks are covered, with cycles and declared external boundaries explicit |
 | Binding correctness | Selected types, endpoints, subjects and occurrences agree with accepted intent, including bindings that would otherwise resolve and type-check |
 
