@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "observed_on": "2026-12-20",
+  "repository": "CodeOOf/engineering-framework",
+  "visibility": "public",
+  "status": "verified_signed_inputs_only_combined_source_pending",
+  "commit": "ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d",
+  "tree": "436ae71e8339e693ca2215f02eb21d18b126679c",
+  "commit_url": "https://github.com/CodeOOf/engineering-framework/commit/ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d",
+  "VERSION_at_source": "0.4.0",
+  "pull_request": {
+    "number": 22,
+    "url": "https://github.com/CodeOOf/engineering-framework/pull/22",
+    "merged": true,
+    "merged_at": "2026-12-18T05:21:13Z",
+    "method": "squash"
+  },
+  "GitHub_signature": {
+    "verified": true,
+    "reason": "valid",
+    "verified_at": "2026-12-18T05:21:13Z",
+    "committer": "GitHub"
+  },
+  "local_OpenPGP_verification": "Not claimed for GitHub-signed source; existing local keyring lacks GitHub public signing key.",
+  "CI": {
+    "run": 50231581894,
+    "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/50231581894",
+    "event": "push",
+    "head_sha": "ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d",
+    "status": "completed",
+    "conclusion": "success",
+    "platform": "ubuntu-24.04",
+    "regression_tests": 55,
+    "standalone_checks": 20,
+    "public_preview": {
+      "files": 26,
+      "markdown_files": 22,
+      "local_links": 126
+    }
+  },
+  "scope": "Top-level commit/PR22/CI fields retain the merged main baseline. Signed topic inputs are verified separately. Full candidate input/report hashes belong to evidence.json; the new combined commit, exact CI and reviewed main integration remain pending.",
+  "signed_preparation": {
+    "commit": "95c947e579cd126ddec2c7698b2278a121cc516e",
+    "tree": "2fff8726c48550a62e213f8e902e0832167d1403",
+    "parent": "ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d",
+    "signature": {
+      "GitHub_verified": true,
+      "local_OpenPGP_verified": true
+    },
+    "CI": {
+      "run": 50235615679,
+      "head_sha": "95c947e579cd126ddec2c7698b2278a121cc516e",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/50235615679"
+    }
+  },
+  "signed_ownership_guidance": {
+    "commit": "25ece11b456f77d201296c892d2811847569f135",
+    "tree": "7f9f81ce30b75ce394dcbd0bb79e2db7e7684151",
+    "parent": "ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d",
+    "signature": {
+      "GitHub_verified": true,
+      "local_OpenPGP_verified": true
+    },
+    "reviewed_staged_tree_matches": true,
+    "CI": {
+      "run": 50639321681,
+      "head_sha": "25ece11b456f77d201296c892d2811847569f135",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/CodeOOf/engineering-framework/actions/runs/50639321681"
+    }
+  },
+  "combined_candidate": {
+    "branch": "codex/v0.5-ownership-integration",
+    "parents": [
+      "95c947e579cd126ddec2c7698b2278a121cc516e",
+      "25ece11b456f77d201296c892d2811847569f135"
+    ],
+    "overlapping_input_paths": [],
+    "status": "uncommitted_merge_preparation",
+    "signature_and_exact_CI": "Pending human signed integration commit/push; input proofs do not cover the combined tree."
+  }
+}

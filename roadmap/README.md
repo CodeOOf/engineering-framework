@@ -22,5 +22,6 @@ This is a dependency/release plan, not live issue Status or proof of completion.
 | v0.3.0 | Versioned adoption | EF-011: Pilot software and contract governance | EF-015 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/13) |
 | v0.3.0 | Backlog and configuration governance | EF-016: Qualify and release cross-domain v0.3.0 | EF-007, EF-008, EF-009, EF-010, EF-011 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/20) |
 | v0.4.0 | Architecture and model contracts | EF-017: Establish coherent system-model connectivity and reuse | EF-014, EF-016 | [Issue](https://github.com/CodeOOf/engineering-framework/issues/27) |
+| v0.5.0 | Common engineering practice | EF-018: Prepare and release scoped engineering guidance | EF-017 | Not created |
 
 See [adoption sequence and maintenance](../docs/roadmap.md).

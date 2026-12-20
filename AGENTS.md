@@ -10,6 +10,8 @@ editing. Select applicable profiles; do not generate every template for every ta
   modeling server or organization-specific agent installation is required. The bundled project
   skill is an optional adapter, not the method's owner.
 - Keep accepted intent independent of implementation observations. Read native models in modeled scope.
+  Before changing structure, [choose parts, references and variants](docs/native-mbse.md#choose-parts-references-and-variants)
+  and verify their resolved owners and bindings.
 - Trace changed contracts through consumers, configuration, operations and verification within scope.
 - Prefer established patterns. Give each fact one owner; generated reports cannot redefine inputs.
 - Human owners accept material architecture changes, risk exceptions, rights grants and releases.

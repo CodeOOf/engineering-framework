@@ -1,12 +1,17 @@
-# Unreleased scoped-engineering guidance follow-up
+# Scoped engineering guidance — v0.5.0 preparation
 
 This development increment is not part of published v0.4.0, its release source
 `f48f374b01701aeac73f536c7abb2656ac60f569` or its immutable assets. The original signed candidate
 `09f82c490f8ec62e4ab1d2ed473bfe8ab837e612` and historical qualification records retain their scope.
 
-The current integration review uses main commit `f201b7b0b726dc1b747520dfeb17a5523f59c540`.
-`VERSION` remains inherited at `0.4.0`; this follow-up is not a new release, a consumer update or
-an extension of the released native qualification. Select a release version and acceptance separately.
+[PR #22](https://github.com/CodeOOf/engineering-framework/pull/22) integrated this guidance as
+`ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d`, with valid GitHub signature and exact Linux CI.
+The v0.5 candidate also incorporates the signed
+[ownership-guidance contribution](https://github.com/CodeOOf/engineering-framework/commit/25ece11b456f77d201296c892d2811847569f135).
+Its method and routing changes remain unreleased until the combined release gates pass.
+The owner selected intended version `0.5.0`; [release acceptance](releases/v0.5.0.md) and
+[preparation evidence](../release/v0.5.0/evidence.json) own the new release gates. Version preparation
+is not publication, a consumer update or an extension of existing native qualification.
 
 ## Owning guidance
 
@@ -17,6 +22,8 @@ an extension of the released native qualification. Select a release version and 
 | Authoritative source/generator and normal caller/update path | [Pilot workflow](pilots.md#complete-the-implementation-path), [software](../profiles/software.md) and [infrastructure](../profiles/infrastructure.md) |
 | Reuse versus shared runtime and replaceability | [Software profile](../profiles/software.md#keep-contracts-and-ownership-clear) |
 | Native obligation projection, selected view identity/navigation and configurations | [Native conventions](native-mbse.md) and [systems profile](../profiles/systems.md) |
+| Composite ownership, shared references, repeated members, counts and structural alternatives | [Parts, references and variants](native-mbse.md#choose-parts-references-and-variants) |
+| Common-change propagation and local-setting isolation | [Resolved connectivity checks](verification.md#verify-model-connectivity) |
 
 ## Scope and separation
 

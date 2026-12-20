@@ -1,9 +1,14 @@
 # Changelog
 
-## Unreleased follow-up
+## 0.5.0
 
-These additions are unreleased and are not part of the published v0.4.0 release or its assets.
-The original signed candidate remains unchanged. See the [follow-up scope](docs/scoped-engineering-guidance.md).
+**Unreleased — integration preparation, 2026-12-20.** The candidate combines scoped guidance
+merged through [PR #22](https://github.com/CodeOOf/engineering-framework/pull/22) with the signed
+[ownership-guidance contribution](https://github.com/CodeOOf/engineering-framework/commit/25ece11b456f77d201296c892d2811847569f135).
+The [acceptance record](docs/releases/v0.5.0.md) and [preparation evidence](release/v0.5.0/evidence.json)
+distinguish verified input commits from the combined candidate and its pending signed integration,
+exact CI, final assets, tag and publication gates.
+Published v0.4.0 and its assets remain unchanged.
 
 - Distinguish consultation, task-only application and persistent adoption, preserving accepted pins.
 - Report coverage from applicable obligations and inspect untraced changes and accepted retirements.
@@ -11,6 +16,19 @@ The original signed candidate remains unchanged. See the [follow-up scope](docs/
 - Separate reusable designs from shared runtime/state/failure boundaries and qualify replaceability.
 - Clarify obligation/subject projection, conditional view identity/navigation and modeled configuration checks.
 - Exercise the normal project check before guidance installation in the standalone rehearsal.
+- Choose immediate composite ownership, reusable definitions and bound references to shared occurrences.
+- Distinguish independent repeated members, configuration-driven counts, local values and structural variants.
+- Verify resolved ownership and reference targets, common-change propagation and local-setting isolation;
+  route source, preview, template and optional project-adapter instructions to the same method.
+
+### Migration
+
+- Select consultation, task-only application or persistent adoption explicitly. Existing project pins,
+  authority and practices retain precedence; this release does not install guidance or update consumers.
+- Persistent snapshots retain the existing selection, hash, drift/refusal and update/rollback contract.
+  Review the full selected payload and project extensions before any separately authorized update.
+- The added coverage, ownership, configuration and navigation obligations need project-owned checks where applicable.
+  Neither the foundation checker nor existing native evidence supplies a general verification engine.
 
 ## 0.4.0
 
