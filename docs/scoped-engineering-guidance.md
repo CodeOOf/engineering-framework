@@ -6,6 +6,9 @@ This development increment is not part of published v0.4.0, its release source
 
 [PR #22](https://github.com/CodeOOf/engineering-framework/pull/22) integrated this guidance as
 `ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d`, with valid GitHub signature and exact Linux CI.
+The v0.5 candidate also incorporates the signed
+[ownership-guidance contribution](https://github.com/CodeOOf/engineering-framework/commit/25ece11b456f77d201296c892d2811847569f135).
+Its method and routing changes remain unreleased until the combined release gates pass.
 The owner selected intended version `0.5.0`; [release acceptance](releases/v0.5.0.md) and
 [preparation evidence](../release/v0.5.0/evidence.json) own the new release gates. Version preparation
 is not publication, a consumer update or an extension of existing native qualification.
@@ -19,6 +22,8 @@ is not publication, a consumer update or an extension of existing native qualifi
 | Authoritative source/generator and normal caller/update path | [Pilot workflow](pilots.md#complete-the-implementation-path), [software](../profiles/software.md) and [infrastructure](../profiles/infrastructure.md) |
 | Reuse versus shared runtime and replaceability | [Software profile](../profiles/software.md#keep-contracts-and-ownership-clear) |
 | Native obligation projection, selected view identity/navigation and configurations | [Native conventions](native-mbse.md) and [systems profile](../profiles/systems.md) |
+| Composite ownership, shared references, repeated members, counts and structural alternatives | [Parts, references and variants](native-mbse.md#choose-parts-references-and-variants) |
+| Common-change propagation and local-setting isolation | [Resolved connectivity checks](verification.md#verify-model-connectivity) |
 
 ## Scope and separation
 

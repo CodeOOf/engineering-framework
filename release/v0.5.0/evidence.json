@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "record_id": "FRAMEWORK-v0.5.0-PREPARATION-2026-12-18",
-  "observed_on": "2026-12-18",
+  "record_id": "FRAMEWORK-v0.5.0-INTEGRATION-2026-12-20",
+  "observed_on": "2026-12-20",
   "repository": "CodeOOf/engineering-framework",
-  "status": "local_release_preparation_verified_signed_handoff_pending",
+  "status": "local_integration_verified_signed_handoff_pending",
   "intended_release": "v0.5.0",
   "current_VERSION": "0.5.0",
   "released_baseline": {
@@ -20,21 +20,25 @@
     "tree": "436ae71e8339e693ca2215f02eb21d18b126679c",
     "signature": "GitHub verified",
     "exact_main_CI": "https://github.com/CodeOOf/engineering-framework/actions/runs/50231581894",
-    "scope": "Merged guidance only, not the current preparation overlay."
+    "scope": "PR22 main baseline only; signed preparation and ownership inputs are recorded separately."
   },
   "scope_record": "../../docs/releases/v0.5.0.md",
   "local_preparation_checks": {
-    "status": "passed_working_tree_preparation",
-    "platform": "Linux / AlmaLinux",
-    "base_commit": "ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d",
-    "input_manifest_sha256": "f2b11ee477cac021a24325579b778f038024aed138f4b97b09cda9bef25c8bc9",
-    "check_report_sha256": "8a5496e703ee30f42baa18c793b479240d88e3de91b21ed66c6985a0f6081c83",
-    "scope": "The suite checked the working preparation tree before this factual result summary was added. Final foundation consistency is checked again before handoff. No new signed source, hosted CI, tag or publication is claimed.",
+    "status": "passed_working_tree_integration",
+    "platform": "Linux / AlmaLinux 10.1",
+    "python": "3.12.11",
+    "parents": [
+      "95c947e579cd126ddec2c7698b2278a121cc516e",
+      "25ece11b456f77d201296c892d2811847569f135"
+    ],
+    "input_manifest_sha256": "fb0b500fddce4a90598322ea9425e2bd8abf5f6522873bd9340cf02b1adbfa6a",
+    "check_report_sha256": "a1e34b33ce82321866d409bc471c0173e0983343c2b127fc1e9158bf67e50970",
+    "scope": "The complete suite checked the uncommitted merged preparation before this factual result summary was added. Final foundation and selected-payload consistency are checked again before handoff. No signed combined source, hosted combined CI, tag or publication is claimed.",
     "foundation": {
       "result": "passed",
       "command": "python3 -B tools/check.py --tag v0.5.0",
       "markdown_files": 53,
-      "local_links": 383,
+      "local_links": 389,
       "json_files": 35,
       "work_items": 18,
       "export_files": 24,
@@ -48,41 +52,50 @@
     "standalone": {
       "result": "passed",
       "checks": 20,
-      "scope": "Normal project check without installation plus synthetic persistent adoption, refusal and rollback; not method-selection or agent-execution proof."
+      "scope": "Normal project check without installation plus synthetic persistent adoption, refusal and rollback; not method-selection, agent-execution or ownership/variant semantic qualification."
     },
     "public_preview": {
       "result": "passed",
       "files": 26,
       "markdown_files": 22,
-      "local_links": 126,
-      "source_destination_bytes_match": true
+      "local_links": 129,
+      "source_destination_bytes_match": true,
+      "first_use_review": "README, manual quick start, adoption/update/rollback and optional entry-point/adapter routes reviewed from the exported tree."
     },
     "roadmap": {
       "result": "passed"
     },
-    "public_source_review": "Whole current source and independent selected exports reviewed; bounded foundation checks do not establish history clearance.",
+    "public_source_review": "Whole integrated source diff and independently selected exports reviewed; public/synthetic method and provenance only. Foundation checks do not establish history clearance.",
     "protected_inputs": {
-      "byte_identical_files": 42,
-      "scope": "All v0.4 release records, v0.4 acceptance and native fixture/qualification inputs checked against merged Git source."
+      "byte_identical_files": 45,
+      "scope": "v0.4 release/acceptance, native fixture/qualification inputs and license/rights/notices checked against the unchanged PR22 main baseline."
     }
   },
   "development_exports": {
     "status": "passed_two_byte_identical_guidance_exports",
-    "version": "v0.5.0-preparation-dev",
-    "source_commit": "ea1df79f3c40f0dee2df9fbcf581ea4113ba3e8d",
-    "scope": "Development rehearsal only. The source field identifies merged guidance base; exact pre-summary overlay inputs are bound by input_manifest_sha256. Final four assets require accepted clean signed source.",
+    "version": "v0.5.0-integration-dev",
+    "source_commit": "25ece11b456f77d201296c892d2811847569f135",
+    "source_is_full_candidate": false,
+    "scope": "Every selected payload equals the signed ownership input. The full uncommitted integration, including release metadata, is separately bound by the pre-summary input manifest. These development exports are not final release assets; final exports must name the accepted clean integrated source.",
     "selected_files": 24,
     "bundle_bytes": 143360,
-    "bundle_sha256": "15a635e1e77362b73188a2051ac3922f45364faea231b42def6aeede5aa8bb45",
-    "manifest_sha256": "ff7a83baa4f572ddd1c09bbb993e3cfa01346c997ca518db1d3a34bf8be83eb8",
-    "all_payloads_match_merged_baseline": true,
+    "bundle_sha256": "d11e87c7929ae9199070f80c783d2409db995358903ed414ef37b63f39b1deb6",
+    "manifest_sha256": "afbe5ccd421fc92a55afdec14599a25e71edd8708a178b3c9562e81593af77ba",
+    "all_payloads_match_signed_ownership_source": true,
+    "all_payloads_match_merged_baseline": false,
+    "changed_payloads_from_main_baseline": [
+      ".agents/skills/codeoof-project/SKILL.md",
+      "docs/native-mbse.md",
+      "docs/verification.md",
+      "templates/AGENTS.md"
+    ],
     "required_notices_present": true,
     "repeat_bytes_identical": true
   },
   "native_qualification": {
     "status": "reused_unchanged_bounded_evidence",
     "new_native_gate_run": false,
-    "scope": "v0.4 static connectivity/projection fixtures only; no new model, execution, whole-library, product or project acceptance claim."
+    "scope": "Unchanged v0.4 static connectivity/projection fixtures retain their original scope; no new native validation or qualification of the added ownership/variant guidance."
   },
   "preservation": {
     "original_signed_candidate": "09f82c490f8ec62e4ab1d2ed473bfe8ab837e612",
@@ -90,13 +103,21 @@
     "v040_refs_and_assets_unchanged": true,
     "consuming_projects_changed": false,
     "personal_guidance_changed": false,
-    "shared_services_changed": false
+    "shared_services_changed": false,
+    "signed_preparation_input": "95c947e579cd126ddec2c7698b2278a121cc516e",
+    "signed_ownership_input": "25ece11b456f77d201296c892d2811847569f135"
   },
   "pending": [
-    "Human signed preparation commit/push and exact hosted CI",
+    "Human signed integration commit/push and exact hosted CI",
     "Reviewed integration and exact main signature/CI",
     "Final four assets rebuilt from accepted clean source and owner acceptance",
     "Owner-signed immutable tag and exact tag CI",
     "Authorized publication and verified fresh anonymous downloaded hashes"
-  ]
+  ],
+  "verified_inputs": {
+    "record": "source-verification.json",
+    "preparation": "95c947e579cd126ddec2c7698b2278a121cc516e",
+    "ownership_guidance": "25ece11b456f77d201296c892d2811847569f135",
+    "combined_source_signature_and_CI": "pending"
+  }
 }

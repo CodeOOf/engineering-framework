@@ -9,6 +9,7 @@ does not migrate consumers or establish that a methodology library or modeling t
 
 - [Start with the system and its boundary](#start-with-the-system-and-its-boundary)
 - [Organize and reuse the native model](#organize-and-reuse-the-native-model)
+  - [Choose parts, references and variants](#choose-parts-references-and-variants)
 - [Classify participants and bind their roles](#classify-participants-and-bind-their-roles)
 - [Connect stakeholders, needs and use cases](#connect-stakeholders-needs-and-use-cases)
 - [Select views for engineering questions](#select-views-for-engineering-questions)
@@ -84,14 +85,20 @@ architecture root supplies the README entry point; portable SVGs and generated m
 evidence have separate owners outside the native source tree. These are framework repository
 conventions, not SysML language requirements.
 
-Before adding an element, search existing owners, inherited members and relationships across files.
-Reuse resolved model elements according to their meaning:
+### Choose parts, references and variants
+
+Before declaring structure, identify the immediate whole, the resource each consumer needs and
+which changes should propagate to other uses. Search existing owners, inherited features and
+relationships across files. The following choices can apply together [1].
 
 | Need | Native mechanism and review |
 | --- | --- |
 | Refer to an existing declaration | Import its owning names or use a qualified reference; verify the resolved identity |
-| Describe independent occurrences of one concept | Type usages with the authoritative reusable definition; keep occurrence identities distinct |
+| Give each whole its own constituent | Nest a composite part usage under its immediate whole. Put common subparts, ports and connections on the reusable definition. |
+| Describe independent occurrences of one concept | Type distinct usages with the same definition. Retain their separate identities and local settings. |
 | Refer to the same actual occurrence | Bind the appropriately typed reference to that occurrence; type equality alone does not establish identity |
+| Change a value or quantity | Bind settings to their owner. Where count varies, drive collection multiplicity from the selected value and constrain admissible counts separately. |
+| Select alternative structures | Model a variation with variants and identify the selected alternative. Use optional multiplicity for presence alone. Members that coexist are separate usages or members of a collection. |
 | Refine a concept or inherited feature | Use applicable specialization or redefinition and review inherited obligations and local differences |
 | Connect responsibilities or boundary interactions | Reuse the appropriate typed relationships, subjects and endpoints; preserve their direction and context |
 
@@ -101,6 +108,19 @@ for display, copy a shared definition into each package, or merge distinct occur
 they share a type. Apply the [systems connectivity review](../profiles/systems.md#trace-connectivity-and-change-impact)
 to the resolved identities; select those same identities in views even when a tool cannot display
 every relevant relationship.
+
+A view can show a collection once or expand selected members to explain their identities, attachment,
+placement or failure behavior. Resolve named members against the collection so they count once.
+Follow references to the original provider for detail. A visual group cannot supply a missing owner,
+connection or deployment allocation.
+
+**Example.** A test bench owns several measurement channels and one recorder. Each channel owns
+its own sensor and references the bench's recorder. Wire each channel output to its intended input.
+Channel count and calibration are values. A wired or wireless sensor interface can be a structural
+choice if the alternatives require different parts. A design that includes both needs both paths.
+Adding a common diagnostic port should reach every channel. Recalibrating one sensor should leave
+its peers unchanged. Verify the [resolved ownership and bindings](verification.md#verify-model-connectivity)
+even if the drawing looks the same.
 
 Where configuration choices affect the accepted claim, preserve the reusable definition, selected
 configuration and contextual occurrence as distinct model concerns. Keep selected parameter values,
@@ -259,7 +279,8 @@ For humans and agents, use these questions at the selected scope:
 - Are participant types, actor/stakeholder roles, methodology tags and presentation distinguishable?
 - Do use cases and views reuse the correct subject and participant identities and typed relationships?
 - Do selected elements have meaningful paths to the system root, with provider and consumer impacts reviewed?
-- Are reused definitions, independent occurrences and shared-instance bindings distinguished without duplication?
+- Does each constituent resolve under its intended whole, and does each shared reference reach the intended occurrence?
+- Does a common change reach every applicable use while a local setting leaves its peers unchanged?
 - Where variability matters, are configuration choices and occurrences distinct and their claimed variants checked?
 - Do obligation projections retain the owning criterion and correct subject/usage, separately from commentary and results?
 - Where views are published in several places, are shared selections, support limits and representative routes verified?
@@ -273,7 +294,7 @@ failed, blocked, skipped, uncovered or stale mandatory result leaves its affecte
 
 ## References
 
-1. OMG, [SysML 2.0 language specification](https://www.omg.org/spec/SysML/2.0/Language/PDF), formal/2026-03-02: §§7.21, 7.22, 7.25–7.27, 8.3.21.2 and 8.3.21.12.
+1. OMG, [SysML 2.0 language specification](https://www.omg.org/spec/SysML/2.0/Language/PDF), formal/2026-03-02: §§7.6, 7.11, 7.21, 7.22, 7.25–7.27, 8.3.21.2 and 8.3.21.12.
 2. MBSE4U, [SYSMOD native definitions](https://github.com/MBSE4U/sysmod-sysmlv2/blob/34866a076ec17e7afc4607854562b041160b7226/SYSMOD.sysml), release 5.1.8; context, classification, stakeholder and semantic-metadata definitions.
 3. MBSE4U, [SYSMOD methodology and view definitions](https://github.com/MBSE4U/sysmod-sysmlv2/blob/34866a076ec17e7afc4607854562b041160b7226/SYSMODMethodology.sysml), same source pin; `Viewpoints` and `ViewDefinitions`.
 4. MBSE4U, [native use-case binding example](https://github.com/MBSE4U/sysmod-sysmlv2/blob/34866a076ec17e7afc4607854562b041160b7226/examples/microstories/use-cases.sysml) and [context refinement example](https://github.com/MBSE4U/sysmod-sysmlv2/blob/34866a076ec17e7afc4607854562b041160b7226/examples/DeliveryDroneSystemBrownfieldArchitecture.sysml), same source pin.

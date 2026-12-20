@@ -17,7 +17,9 @@ repository, global skill or live modeling service. The same workflow can be perf
    the task. Follow the project's approved adoption procedure when it has one.
 2. Read the pinned core, selected profiles and verification guide from the project's snapshot.
    Identify one observable outcome and the owning contract. For modeled scope, inspect affected
-   native SysML files and imports. Trace their obligations through the owning code or infrastructure,
+   native SysML files and imports. Use the snapshot's `docs/native-mbse.md` to choose parts, references
+   and variants before editing structure. Verify the resolved owners, member counts, selected alternatives
+   and reference targets. Trace their obligations through the owning code or infrastructure,
    changed consumers and verification. Ask the owner to resolve material changes to accepted intent.
 3. Carry the authorized change through the affected paths. Run the project's declared native
    validation where applicable and relevant project gate. Report the newest result, tested scope
